@@ -1,0 +1,2755 @@
+{
+ "datum": "2026-11-29",
+ "datumszeile": "Sonntag, den 29. November 2026",
+ "redaktionsschluss": "6 Uhr",
+ "kurse_stand": "Stand: Schlusskurse vom Freitag, 27. November; Bitcoin Samstagmorgen",
+ "kolophon": "Auswahl der Weltnachrichten nach ihrem Gewicht auf den Titelseiten großer internationaler Medien am 29. November 2026. Alle Texte sind eigene Zusammenfassungen, die Originalquelle ist jeweils verlinkt.",
+ "kurse": [
+  {
+   "name": "DAX",
+   "wert": "25.441",
+   "veraenderung": "+0,9 %",
+   "richtung": "up"
+  },
+  {
+   "name": "S&P 500",
+   "wert": "7.297",
+   "veraenderung": "+1,6 %",
+   "richtung": "up"
+  },
+  {
+   "name": "Nasdaq",
+   "wert": "24.130",
+   "veraenderung": "+2,3 %",
+   "richtung": "up"
+  },
+  {
+   "name": "Brent",
+   "wert": "95,44 $",
+   "veraenderung": "−1,2 %",
+   "richtung": "down"
+  },
+  {
+   "name": "Gold",
+   "wert": "3.653 $",
+   "veraenderung": "+2,5 %",
+   "richtung": "up"
+  },
+  {
+   "name": "Bitcoin",
+   "wert": "59.600 $",
+   "veraenderung": "−3,4 %",
+   "richtung": "down"
+  },
+  {
+   "name": "US 10 J.",
+   "wert": "4,94 %",
+   "veraenderung": "+9 Bp.",
+   "richtung": "up"
+  }
+ ],
+ "artikel": [
+  {
+   "id": "welt-01",
+   "rubrik": "welt",
+   "tags": [
+    "Spanien",
+    "Wahlen",
+    "Europa"
+   ],
+   "kicker": "Spanien · Parlamentswahl",
+   "titel": "Heute entscheidet Spanien: Die Wahllokale öffnen – Volkspartei und Vox hoffen auf die Mehrheit, Sánchez auf die Linke",
+   "deck": "Nach einem von Wohnungsnot und Migration geprägten Wahlkampf stimmen die Spanier an diesem Sonntag über ein neues Parlament ab.",
+   "text": [
+    "In Spanien hat am Sonntag die vorgezogene Parlamentswahl begonnen. Die Wahllokale sind von 9 bis 20 Uhr Ortszeit geöffnet, erste vorläufige Ergebnisse sollen unmittelbar nach Schließung folgen, ein Gesamtbild wird noch vor Mitternacht erwartet. Zu vergeben sind 350 Sitze im Abgeordnetenhaus, für eine absolute Mehrheit sind 176 nötig. Ministerpräsident Pedro Sánchez von den Sozialisten (PSOE), seit 2018 im Amt, hatte die Wahl im Oktober ausgerufen, nachdem das Parlament zwei Vorhaben zum Schutz von Mietern abgelehnt hatte; vorausgegangen waren Proteste gegen hohe Wohnkosten und Zwangsräumungen.",
+    "Fast alle Umfragen, die vor dem gesetzlichen Veröffentlichungsverbot fünf Tage vor der Wahl erschienen, sahen eine klare Mehrheit für die konservative Volkspartei (PP) von Alberto Núñez Feijóo und die rechtspopulistische Vox von Santiago Abascal. Die PP dürfte demnach stärkste Kraft werden. Vox, 2023 mit 33 Sitzen ins Parlament eingezogen, könnte ihre Mandate mit rund 18 Prozent der Stimmen etwa verdoppeln. Feijóo hat erklärt, er wolle lieber allein regieren und sich von Vox im Parlament stützen lassen, als eine Koalition einzugehen.",
+    "Sánchez setzt nach Angaben von Al Jazeera auf eine starke Mobilisierung linker Wähler. Er verweist auf das Wachstum: Die EU-Kommission erwartet für Spanien in diesem Jahr 2,6 Prozent, für die Eurozone 1,2 Prozent. Die Opposition hält ihm Korruptionsverfahren in seinem Umfeld und in seiner Familie, den Umgang mit einer Migrationskrise in Ceuta und zwei tödliche Zugunglücke vor. Vox wirbt mit einem „nationalen Vorrang“ für Spanier bei Sozialleistungen und will Massenlegalisierungen von Migranten verbieten.",
+    "Am Samstag galt der „Tag der Besinnung“, an dem Kundgebungen und Wahlwerbung untersagt sind. Zuvor hatten die Spitzenkandidaten ihren Wahlkampf mit Großveranstaltungen beendet: Sánchez in Madrid, Feijóo in Sevilla, Abascal in Valencia."
+   ],
+   "quellen": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/11/28/two-visions-of-spain-collide-as-voters-weigh-sanchez-record"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/11/27/spains-pedro-sanchez-bets-on-left-wing-voting-surge-to-defy-election-polls"
+    ],
+    [
+     "South China Morning Post",
+     "https://scmp.com/news/world/europe/article/3369786/spains-prime-minister-calls-early-election-housing-becomes-national-flashpoint"
+    ]
+   ],
+   "berichterstattung": [
+    "aljazeera.com",
+    "scmp.com",
+    "euronews.com"
+   ]
+  },
+  {
+   "id": "welt-02",
+   "rubrik": "welt",
+   "tags": [
+    "Iran",
+    "Italien",
+    "Nahost"
+   ],
+   "kicker": "Iran-Krieg · Kuwait",
+   "titel": "Tote Techniker in Kuwait: Rom spricht von Drohnen iranischer Herkunft – Teheran wittert eine „False-Flag“-Operation",
+   "deck": "Nach dem Tod zweier Italiener auf einer Militäranlage in Kuwait weist Iran jede Verantwortung zurück und wirft Europa vor, tiefer in den Krieg gezogen zu werden.",
+   "text": [
+    "Nach dem tödlichen Drohnenangriff auf eine Militäranlage in Kuwait hat Italien den Angriff Drohnen iranischer Herkunft zugeschrieben. Getötet wurden am Donnerstag Antonio Saccoccio, 65, und Emanuele Lo Russo, 36, die für ein europäisches Rüstungsunternehmen arbeiteten. Außenminister Antonio Tajani sagte, die beiden Techniker hätten Erfassungsantennen eines Skyguard-Flugabwehrsystems gewartet; Splitter einer abgefangenen Drohne hätten sie getötet. Tajani räumte ein, dass auch iranisch verbündete Milizen in anderen Ländern die Geschosse abgefeuert haben könnten. Auch Kuwait spricht von einer iranischen Drohne.",
+    "Teheran bestreitet jede Beteiligung. Außenminister Abbas Araghtschi schrieb auf X, der Vorfall sei „verdächtig“ und sehe aus wie „ein vorgekochtes Rezept für Krieg“; zugleich sprach er seinen Amtskollegen in Rom und Kuwait telefonisch sein Beileid aus. Armeesprecher Abolfazl Schekartschi nannte die Vorwürfe einen Vorwand, um die Feindseligkeiten fortzusetzen, und verwies auf frühere „False-Flag“-Operationen der USA und Israels. Staatsnahe Medien und Kommentatoren brachten die Ukraine als möglichen Urheber ins Spiel.",
+    "Italien hat bislang weder militärische Vergeltung noch neue Sanktionen angekündigt. EU-Kommissionspräsidentin Ursula von der Leyen erklärte, die EU müsse den Druck auf Iran erhöhen, um „diese inakzeptablen Angriffe“ zu beenden.",
+    "Am Persischen Golf hält die Konfrontation an. Irans Armeechef Amir Hatami sagte, die Straße von Hormus bleibe geschlossen, bis Irans Bedingungen erfüllt seien; die Armee meldete den Abschuss einer Aufklärungsdrohne über der Meerenge. Ein Berater des iranischen Revolutionsführers mahnte den Irak, sich nicht zum „Werkzeug Trumps“ machen zu lassen."
+   ],
+   "quellen": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/11/28/iran-points-to-europes-war-role-after-italians-killed-in-kuwait-strike"
+    ],
+    [
+     "Al Jazeera (Liveblog)",
+     "https://www.aljazeera.com/news/liveblog/2026/11/28/iran-war-live-italy-says-drone-in-deadly-kuwait-attack-was-made-in-iran"
+    ]
+   ],
+   "berichterstattung": [
+    "aljazeera.com"
+   ]
+  },
+  {
+   "id": "welt-03",
+   "rubrik": "welt",
+   "tags": [
+    "Israel",
+    "Regierungsbildung"
+   ],
+   "kicker": "Israel · Regierungsbildung",
+   "titel": "Fünf Treffen, keine Einigung: Eisenkots Gespräche mit Netanjahus Likud über eine Einheitsregierung stocken",
+   "deck": "Bis zum 6. Dezember muss der Wahlsieger der Mitte eine Mehrheit finden – sonst droht Israel eine weitere Wahl mit Netanjahu als Übergangschef.",
+   "text": [
+    "Einen Monat nach der Parlamentswahl vom 27. Oktober ist in Israel keine neue Regierung in Sicht. Präsident Isaac Herzog hatte Gadi Eisenkot, Chef der Zentrumspartei Jaschar, mit der Regierungsbildung beauftragt, nachdem ihn 67 Abgeordnete empfohlen hatten, darunter die arabisch geführten Parteien; für den geschäftsführenden Ministerpräsidenten Benjamin Netanjahu sprachen sich nur 46 aus. Eisenkot und seine mutmaßlichen Partner kommen allerdings nur auf 48 der 120 Sitze, Netanjahus Bündnis auf 53. Für eine Mehrheit sind 61 Mandate nötig.",
+    "Eisenkot und der Likud haben fünfmal über eine Einheitsregierung verhandelt, zuletzt ohne Ergebnis; ein weiteres Treffen ist angekündigt. Im Likud wurde laut Berichten eine Rotation erwogen, bei der Eisenkot zwei Jahre regiert und dann Netanjahu übernimmt; der Sender Kan meldete, das Angebot sei nur inoffiziell gemacht worden. Eisenkot wirft dem Likud vor, drei Forderungen abgelehnt zu haben: eine staatliche Untersuchung der Versäumnisse vom 7. Oktober, die Entfernung von „Extremisten“ aus der Regierung und eine allgemeine Wehr- oder Zivildienstpflicht. Netanjahu wolle „die Uhr ablaufen lassen“.",
+    "Auch im eigenen Lager knirscht es: Die Demokraten mit acht Sitzen setzten die Gespräche mit Eisenkot aus, weil der Likud in der Regierung bleiben könnte. Mit Avigdor Liebermans Jisrael Beitenu will Jaschar dagegen einen Koalitionsvertrag unterzeichnen. Die arabisch geführten Parteien, die auf ein Rekordergebnis von 19 Sitzen kamen, schließt Eisenkot als Partner aus; mit den beiden ultraorthodoxen Parteien käme er auf genau 61 Sitze.",
+    "Herzog hat Eisenkot eine Frist bis zum 6. Dezember gesetzt, die um 14 Tage verlängert werden kann. Scheitert er, kann der Präsident einen anderen Abgeordneten, auch Netanjahu, für 28 Tage beauftragen. Gelingt keine Regierungsbildung, steuert Israel auf Neuwahlen zu."
+   ],
+   "quellen": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/11/28/israel-unity-government-talks-stall-what-happens-now"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/11/15/can-netanyahu-and-eisenkot-form-a-unity-government-in-israel"
+    ],
+    [
+     "Times of Israel",
+     "https://timesofisrael.com/president-herzog-taps-eisenkot-to-form-coalition-but-path-remains-fraught/"
+    ]
+   ],
+   "berichterstattung": [
+    "aljazeera.com",
+    "timesofisrael.com",
+    "jpost.com"
+   ]
+  },
+  {
+   "id": "welt-04",
+   "rubrik": "welt",
+   "tags": [
+    "Gaza",
+    "Israel",
+    "Humanitäre Hilfe"
+   ],
+   "kicker": "Nahost · Gaza",
+   "titel": "„Direkter Treffer“: Zwei Wachleute von Ärzte ohne Grenzen bei israelischem Angriff in Gaza-Stadt getötet",
+   "deck": "Die Hilfsorganisation spricht von einer klar gekennzeichneten Klinik, Israels Armee bezeichnet die Getöteten ohne Belege als Hamas-Mitglieder.",
+   "text": [
+    "Bei einem israelischen Angriff auf eine Klinik von Ärzte ohne Grenzen (MSF) in Gaza-Stadt sind am Freitag zwei Mitarbeiter der Organisation getötet worden. MSF nannte die Opfer Moath Yousef Ali Sobeh und Ahmed Sofyan Mohammed Abu Hassira; beide seien unbewaffnete Wachleute gewesen. Damit sind nach Angaben der Organisation 17 ihrer Beschäftigten im Gazastreifen ums Leben gekommen. Sanitäter berichteten, getroffen worden sei ein Gebäude außerhalb des Klinikgeländes.",
+    "MSF sprach von einem „direkten Treffer“. Die Einrichtung sei deutlich mit dem Logo der Organisation gekennzeichnet gewesen, und die israelische Armee habe den Standort gekannt. Die Organisation forderte, die Verantwortlichen zur Rechenschaft zu ziehen, und warf Israel vor, Helfer nach einem wiederkehrenden Muster zu beschuldigen. Die israelische Armee bestätigte den Angriff und erklärte, die beiden Männer seien Hamas-Mitglieder gewesen; Belege legte sie nicht vor. WHO-Generaldirektor Tedros Adhanom Ghebreyesus nannte den Angriff „empörend und inakzeptabel“.",
+    "Trotz der seit Oktober 2025 geltenden Waffenruhe sind nach Angaben des Gesundheitsministeriums in Gaza seither mindestens 1.705 Menschen durch israelische Angriffe getötet worden, die Gesamtzahl der Kriegstoten liegt demnach bei mindestens 74.772. Anfang der Woche war im Flüchtlingslager Dschabalia ein langjähriger Mitarbeiter des UN-Hilfswerks UNRWA getötet worden, der Wasser verteilte."
+   ],
+   "quellen": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/11/28/israeli-strike-on-doctors-without-borders-clinic-in-gaza-kills-two-staff"
+    ]
+   ],
+   "berichterstattung": [
+    "aljazeera.com"
+   ]
+  },
+  {
+   "id": "welt-05",
+   "rubrik": "welt",
+   "tags": [
+    "Taiwan",
+    "Wahlen",
+    "Asien"
+   ],
+   "kicker": "Taiwan · Kommunalwahl",
+   "titel": "Kuomintang verteidigt Taipeh: Chiang Wan-an bleibt Bürgermeister – die DPP holt offenbar Taichung zurück",
+   "deck": "Bei den Kommunalwahlen über rund 11.000 Ämter zeichnet sich ein geteiltes Bild ab – und der Auftakt zum Präsidentschaftsrennen 2028.",
+   "text": [
+    "Bei den Kommunalwahlen in Taiwan hat die oppositionelle Kuomintang (KMT) das Rathaus der Hauptstadt verteidigt. Bürgermeister Chiang Wan-an wurde wiedergewählt; sein Herausforderer Puma Shen von der regierenden Demokratischen Fortschrittspartei (DPP) räumte seine Niederlage am späten Samstagabend ein. Chiang gilt als möglicher künftiger Präsidentschaftskandidat seiner Partei.",
+    "In den übrigen fünf großen Städten ergibt sich ein gemischtes Bild. Die DPP lag nach Angaben von Al Jazeera auf Kurs, Taichung, die zweitgrößte Stadt des Landes, zurückzuerobern und Tainan sowie Kaohsiung zu halten. Die KMT dürfte New Taipei City, die bevölkerungsreichste der sechs Großstädte, und Taoyuan gewinnen. Insgesamt wurden in 16 Landkreisen und sechs Großstädten rund 11.000 Ämter vergeben. Bei den vorigen Kommunalwahlen hatte die KMT 14 Städte und Landkreise gewonnen, die DPP fünf.",
+    "Im Wahlkampf standen Themen wie Verkehr, Kinderbetreuung und Umwelt im Vordergrund, weniger das Verhältnis zu China. Dennoch lag der Konflikt im Hintergrund: Taiwans Verteidigungsministerium meldete am Freitag 33 chinesische Kampfflugzeuge und acht Kriegsschiffe rund um die Insel. Die KMT strebt engere Beziehungen zu Peking an, ihre Vorsitzende Cheng Li-wun traf im April Staatschef Xi Jinping; die DPP weist Chinas Souveränitätsanspruch zurück.",
+    "Mit den Ergebnissen beginnt die Vorbereitung auf die Präsidenten- und Parlamentswahl 2028. Präsident William Lai Ching-te dürfte erneut antreten, als mögliche Spitzenkandidatin der KMT gilt die scheidende Bürgermeisterin von Taichung, Lu Shiow-yen."
+   ],
+   "quellen": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/11/28/taiwan-opposition-party-wins-re-election-in-taipei-mayoral-race"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/11/28/taiwan-votes-in-local-elections-to-choose-mayors-other-leaders"
+    ],
+    [
+     "Focus Taiwan",
+     "https://focustaiwan.tw/politics/202611140012"
+    ]
+   ],
+   "berichterstattung": [
+    "aljazeera.com",
+    "focustaiwan.tw",
+    "taipeitimes.com"
+   ]
+  },
+  {
+   "id": "welt-06",
+   "rubrik": "welt",
+   "tags": [
+    "Albanien",
+    "Proteste",
+    "Europa"
+   ],
+   "kicker": "Albanien · Proteste",
+   "titel": "Tränengas am Unabhängigkeitstag: Schwere Krawalle in Tirana – Demonstranten fordern Ramas Rücktritt",
+   "deck": "Zum 114. Jahrestag der Unabhängigkeit eskaliert die „Flamingo-Revolution“, das Umweltministerium brennt, 35 Menschen werden verletzt.",
+   "text": [
+    "In der albanischen Hauptstadt Tirana ist es am Samstag, dem Unabhängigkeitstag, zu schweren Zusammenstößen zwischen Polizei und Demonstranten gekommen. Studierende und Oppositionsparteien hatten zu landesweiten Protesten aufgerufen, Tausende versammelten sich im Zentrum. Die Polizei setzte Wasserwerfer und Tränengas ein, einige Demonstranten warfen Steine und Brandsätze. Vermummte schlugen Fenster von Ministerien ein, Aufnahmen zeigten das Innere des Umweltministeriums in Flammen. Nach Angaben der Nachrichtenagentur AFP feuerte die Polizei mindestens einmal Gummigeschosse ab.",
+    "Das Gesundheitsministerium meldete 35 Verletzte, darunter Polizisten und Journalisten. Die Demonstranten fordern den Rücktritt von Ministerpräsident Edi Rama. Die Europäische Union verlangte eine Untersuchung der Vorwürfe übermäßiger Polizeigewalt und rief „alle Seiten“ zur Deeskalation auf.",
+    "Die führungslose Bewegung, die sich „Flamingo-Revolution“ nennt, begann im Mai mit friedlichen Kundgebungen gegen ein Luxushotelprojekt in einem Naturschutzgebiet an der Küste, das mit der Familie von Donald Trump in Verbindung gebracht wird. Später richtete sich der Zorn gegen mutmaßliche Korruption, seit Oktober auch gegen die schlechte Gesundheitsversorgung und fehlende Perspektiven für junge Menschen. Ende Oktober gab die Regierung der Polizei Befugnisse, Versammlungen vor öffentlichen Gebäuden vorübergehend zu beschränken und Plünderer oder Vermummte mit Bußgeldern zu belegen; seither waren die Proteste kleiner geworden."
+   ],
+   "quellen": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/11/28/albania-police-protesters-clash-as-thousands-rally-against-the-government"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/10/24/thousands-gather-at-new-albanian-antigovernment-rally"
+    ]
+   ],
+   "berichterstattung": [
+    "aljazeera.com"
+   ]
+  },
+  {
+   "id": "welt-07",
+   "rubrik": "welt",
+   "tags": [
+    "Jemen",
+    "Huthi",
+    "Hunger"
+   ],
+   "kicker": "Jemen · Krieg",
+   "titel": "726 Angriffe in 24 Stunden: Jemens Regierung bombardiert Huthi-Stellungen – die UN warnen vor wachsendem Hunger",
+   "deck": "Mit saudischer Luftunterstützung gehen Regierungstruppen an mehreren Fronten vor, mehr als 300.000 Menschen sind neu vertrieben.",
+   "text": [
+    "Die international anerkannte Regierung Jemens hat ihre Offensive gegen die Huthi-Miliz ausgeweitet. Militärsprecher Oberst Majed al-Nuzaili sagte, die Truppen hätten binnen 24 Stunden 726 Angriffe auf Huthi-Stellungen ausgeführt und dabei 121 Kämpfer und Kommandeure getötet oder verwundet. Die von Saudi-Arabien geführte Koalition soll über Nacht Ziele in mehr als sechs Provinzen getroffen haben. Gekämpft wurde unter anderem in Marib, al-Dschauf, Taiz, Lahedsch, Schabwa, Midi und al-Dhale.",
+    "Huthi-nahe Medien berichteten, ein saudischer Luftangriff habe in al-Turba in der Provinz Taiz elf Zivilisten getötet, die meisten davon Kinder; unabhängig bestätigt ist das nicht, die Koalition äußerte sich nicht. Die staatliche Agentur Saba meldete drei getötete Zivilisten durch Huthi-Angriffe auf Taiz, darunter einen zehnjährigen Jungen. Die Huthi reklamierten zudem fünf weitere Angriffe auf Ziele in Saudi-Arabien für sich, darunter den Flughafen von Riad; die Koalition erklärte, sie habe vier Raketen abgefangen.",
+    "Das Welternährungsprogramm und die FAO zählen Jemen zu den Ländern mit dem größten Risiko von Ernährungsunsicherheit; der Hunger werde sich in den kommenden sechs Monaten voraussichtlich verschärfen. In den Regierungsgebieten leiden rund 1,8 Millionen Menschen unter Hunger auf Notstandsniveau. Seit der Eskalation wurden mehr als 300.000 Menschen neu vertrieben, vor allem in Taiz, Lahedsch und Aden. Die Huthi halten 73 UN-Mitarbeiter fest. Die Kämpfe waren im Juli wieder aufgeflammt, nachdem eine Waffenruhe von 2022 zerbrochen war."
+   ],
+   "quellen": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/11/28/yemen-governmen-forces-hit-houthi-positions-as-un-warns-of-hunger-crisis"
+    ],
+    [
+     "Al Jazeera (Liveblog)",
+     "https://www.aljazeera.com/news/liveblog/2026/11/28/iran-war-live-italy-says-drone-in-deadly-kuwait-attack-was-made-in-iran"
+    ]
+   ],
+   "berichterstattung": [
+    "aljazeera.com"
+   ]
+  },
+  {
+   "id": "welt-08",
+   "rubrik": "welt",
+   "tags": [
+    "Afghanistan",
+    "Unglück"
+   ],
+   "kicker": "Afghanistan · Explosion",
+   "titel": "Dynamit neben der Schule: Explosion in Kunar tötet Schüler – fast hundert Verletzte",
+   "deck": "In einem Wohnhaus im Osten Afghanistans lagerte nach Behördenangaben Sprengstoff für den Bergbau.",
+   "text": [
+    "Bei einer Explosion neben einer Mittelschule in der ostafghanischen Provinz Kunar sind am Samstag zahlreiche Schüler getötet worden. Der Leiter des Provinzkrankenhauses, Mawla Dad, sprach zunächst von mindestens sechs getöteten und 97 verletzten Schülern und betonte, die Zahlen seien vorläufig. Al Jazeera meldete später mindestens zehn getötete Schüler.",
+    "Die Detonation ereignete sich gegen 10 Uhr Ortszeit in einem Haus im Gebiet Andar Ser unmittelbar neben der Schule. Der Leiter der Provinzbehörde für Information und Kultur, Mawlawi Sami-ul-Haq, sagte, das Haus gehöre Leuten, die im Bergbau tätig seien und dort Dynamit gelagert hätten. Weitere Angaben machte er nicht, auch nicht dazu, wer für die Lagerung des Sprengstoffs verantwortlich war oder was die Explosion auslöste. Ermittlungsteams der Provinz waren am Unglücksort; Hinweise auf einen gezielten Anschlag nannten die Behörden nicht. Die Opferzahlen könnten sich nach Angaben des Krankenhauses noch ändern.",
+    "Schulen in Afghanistan waren in den vergangenen Jahren wiederholt Schauplatz tödlicher Explosionen. Im August waren bei einem Handgranatenangriff auf einen Schulkomplex in Kabul mehr als 40 Kinder im Alter zwischen neun und 14 Jahren verletzt worden."
+   ],
+   "quellen": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/11/28/students-killed-injured-in-school-explosion-in-afghanistans-kunar-region"
+    ]
+   ],
+   "berichterstattung": [
+    "aljazeera.com"
+   ]
+  },
+  {
+   "id": "welt-09",
+   "rubrik": "welt",
+   "tags": [
+    "Peru",
+    "Ecuador",
+    "El Niño",
+    "Unwetter"
+   ],
+   "kicker": "Südamerika · Unwetter",
+   "titel": "Hüfthohes Wasser in Piura, 34 Tote in Ecuador: El Niño setzt Südamerikas Pazifikküste unter Wasser",
+   "deck": "Nach zwölf Stunden Starkregen stehen Straßen und ein Krankenhaus in Nordperu unter Wasser, Ecuador zählt 47.000 Betroffene.",
+   "text": [
+    "Heftige Regenfälle, die mit dem Klimaphänomen El Niño in Verbindung gebracht werden, haben Städte in Peru und Ecuador überflutet. In der nordperuanischen Stadt Piura stand das Wasser nach zwölf Stunden Starkregen hüfthoch in den Straßen, auch die Plaza de Armas sowie zahlreiche Geschäfte und Behörden wurden überschwemmt. Patienten der Atemwegsstation des Krankenhauses José Cayetano Heredia mussten in den Hörsaal verlegt werden. Nach vorläufigen Angaben des Zivilschutzchefs Luis Vásquez sind rund 2.000 Familien betroffen.",
+    "Streitkräfte setzten Personal und Pumpen ein, Anwohner beklagten jedoch Verzögerungen; einige Maschinen sollen mangels Treibstoff stillgestanden haben. Der Wetterdienst warnte vor weiteren vier Tagen mit mäßigem bis starkem Regen. Die Marine machte El Niño für schweren Seegang verantwortlich, der Hafenanlagen beschädigte und Dutzende Häfen vorübergehend schließen ließ. Präsidentin Keiko Fujimori verschob eine Reise nach Kolumbien und will die Katastrophengebiete besuchen. Bereits Anfang November waren alle acht Provinzen der Region Piura zum Notstandsgebiet erklärt worden.",
+    "In Ecuador meldete das Nationale Sekretariat für Risikomanagement landesweit 34 Tote und 47.000 Betroffene durch die Regenfälle. In der Hafenstadt Manta traten zwei Flüsse über die Ufer, Bewohner wateten durch brusttiefes Wasser. Der aktuelle El Niño könnte nach Prognosen der stärkste seit Beginn der Aufzeichnungen werden; mehrere lateinamerikanische Länder haben den nationalen Notstand ausgerufen."
+   ],
+   "quellen": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/11/28/el-nino-linked-deluges-flood-cities-in-peru-ecuador"
+    ],
+    [
+     "Andina",
+     "https://andina.pe/ingles/noticia-president-fujimori-arrives-in-piura-to-oversee-response-efforts-for-nino-phenomenon-1098928.aspx"
+    ]
+   ],
+   "berichterstattung": [
+    "aljazeera.com"
+   ]
+  },
+  {
+   "id": "welt-10",
+   "rubrik": "welt",
+   "tags": [
+    "Argentinien",
+    "Großbritannien",
+    "Falklandinseln"
+   ],
+   "kicker": "Falklandinseln · Seegerichtshof",
+   "titel": "„Nicht das letzte Wort“: Seegerichtshof lehnt Argentiniens Eilantrag gegen britische Ölförderung vor den Falklands ab",
+   "deck": "Das UN-Gericht in Hamburg stoppt das Ölprojekt Sea Lion nicht – Präsident Milei will weiterkämpfen.",
+   "text": [
+    "Der Internationale Seegerichtshof (ISGH) in Hamburg hat am Samstag einen Eilantrag Argentiniens gegen die britisch genehmigte Ölförderung vor den Falklandinseln abgelehnt. Buenos Aires hatte vorläufige Maßnahmen verlangt: Im Nordmalvinas-Becken sollten keine neuen Förderbohrungen und keine Produktionsanlagen entstehen, zudem sollte London Explorationsdaten aus dem umstrittenen Gebiet nicht nutzen dürfen.",
+    "Es geht um das Ölfeld Sea Lion rund 220 Kilometer vor den Inseln, das die britische Rockhopper Exploration und die israelische Navitas Petroleum entwickeln; die Bohrungen sollen nach Angaben von MercoPress im Januar 2027 beginnen. Argentinien hatte im September ein Schiedsverfahren gegen Großbritannien eingeleitet und argumentiert, das Projekt verstoße gegen eine UN-Resolution, die beide Seiten zum Verzicht auf einseitige Schritte verpflichtet, solange der Souveränitätsstreit andauert.",
+    "Präsident Javier Milei erklärte, die Entscheidung sei „nicht das letzte Wort“; Argentinien werde seinen Anspruch weiter auf diplomatischem, rechtlichem und administrativem Weg verfolgen. Die britische Generalstaatsanwältin Ellie Reeves hatte vor Gericht gewarnt, die beantragte Anordnung hätte den Inselbewohnern die Nutzung ihrer Ressourcen verwehrt und „verheerende“ wirtschaftliche Folgen gehabt. Großbritannien und Argentinien führten 1982 einen 74-tägigen Krieg um die Inseln; 2013 stimmten die Bewohner mit überwältigender Mehrheit für den Verbleib bei Großbritannien."
+   ],
+   "quellen": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/11/28/court-rejects-argentinas-request-to-stop-uk-oil-activity-near-falklands"
+    ],
+    [
+     "MercoPress",
+     "https://en.mercopress.com/2026/11/12/law-of-the-sea-tribunal-to-rule-on-november-28-on-argentina-s-bid-to-halt-sea-lion"
+    ]
+   ],
+   "berichterstattung": [
+    "aljazeera.com",
+    "mercopress.com"
+   ]
+  },
+  {
+   "id": "wirt-01",
+   "rubrik": "wirtschaft",
+   "tags": [
+    "Übernahme",
+    "Medien",
+    "Private Equity"
+   ],
+   "kicker": "Wirtschaft · Übernahmen",
+   "titel": "Dritter Anlauf auf die Werbetafeln: I Squared verhandelt offenbar wieder über Ströer",
+   "deck": "Der US-Infrastrukturinvestor soll in fortgeschrittenen Gesprächen über den Kölner Außenwerber sein – entscheidend sind die beiden Großaktionäre.",
+   "text": [
+    "Der Kölner Außenwerber Ströer ist erneut Ziel eines Finanzinvestors. Nach einem Reuters-Bericht, den die „Börsen-Zeitung“ am Freitag verbreitete, verhandelt der in Miami ansässige Infrastrukturinvestor I Squared wieder über eine Übernahme. Die Gespräche seien fortgeschritten, sagten zwei mit der Sache vertraute Personen. Sollten sie sich weiter so gut entwickeln, werde sich I Squared um die Finanzierung der Transaktion kümmern. Einen Angebotspreis nennt der Bericht nicht.",
+    "An der Börse ist das MDax-Unternehmen knapp 2,2 Milliarden Euro wert; seit Anfang 2025 hat die Aktie rund 30 Prozent verloren. Ohne die beiden Großaktionäre geht nichts: Gründer Dirk Ströer hält nach LSEG-Daten etwa 20 Prozent, Vorstandschef Udo Müller rund 24 Prozent.",
+    "Es ist nicht der erste Versuch. Im Mai hatte Bloomberg berichtet, I Squared und Blackstone bereiteten gemeinsam eine Offerte im mittleren 40-Euro-Bereich je Aktie vor, was das Unternehmen mit rund 2,5 Milliarden Euro bewertet hätte; die Aktie sprang damals kurzzeitig über 40 Euro. Blackstone zog sich später zurück. Im Juli berichtete das „Manager Magazin“ über Gespräche mit dem französischen Investor Infravia, auch daraus wurde nichts.",
+    "Ströer verdient sein Geld vor allem mit Plakaten, Großflächen und digitalen Werbebildschirmen; zum Konzern gehören aber auch das Nachrichtenportal t-online, das Statistikportal Statista und der Online-Kosmetikhändler Asambeauty. 2025 stieg der Umsatz leicht auf 2,08 Milliarden Euro, der Nettogewinn sank auf 140 Millionen Euro nach 147,5 Millionen im Vorjahr."
+   ],
+   "quellen": [
+    [
+     "Börsen-Zeitung",
+     "https://www.boersen-zeitung.de/unternehmen-branchen/i-squared-unternimmt-neuen-uebernahmeversuch-bei-stroeer"
+    ],
+    [
+     "Börsen-Zeitung (Mai 2026)",
+     "https://www.boersen-zeitung.de/unternehmen-branchen/us-investoren-bereiten-offenbar-offerte-fuer-stroeer-vor"
+    ],
+    [
+     "Bloomberg",
+     "https://www.bloomberg.com/news/articles/2026-05-07/i-squared-blackstone-eye-2-5-billion-stroeer-buyout"
+    ]
+   ],
+   "berichterstattung": [
+    "boersen-zeitung.de",
+    "bloomberg.com",
+    "boerse-express.com",
+    "stock3.com"
+   ]
+  },
+  {
+   "id": "wirt-02",
+   "rubrik": "wirtschaft",
+   "tags": [
+    "Übernahme",
+    "Deutschland",
+    "Regulierung"
+   ],
+   "kicker": "Wirtschaft · Fusionen und Übernahmen",
+   "titel": "251 Milliarden Dollar: Deutschland erlebt ein Rekordjahr für Übernahmen – und bekommt ein strengeres Übernahmerecht",
+   "deck": "Das Dealvolumen liegt so hoch wie nie, ausländische Käufer dominieren; Banker begrüßen zugleich die geplante Reform des WpÜG.",
+   "text": [
+    "Das Geschäft mit Fusionen und Übernahmen in Deutschland erreicht 2026 einen Rekord. Bislang summiert sich das Volumen nach Angaben von Christof Bechtel, Deutschland- und Österreich-Chef von Bank of America, auf 251 Milliarden Dollar – 55 Prozent mehr als im Vorjahr und so viel wie seit dem Rekordjahr 2021 nicht mehr, berichtet die „Börsen-Zeitung“. Die Zahl der Transaktionen sank leicht, dafür waren sie im Schnitt 60 Prozent größer. Fünf der sechs größten Deals gingen auf ausländische Käufer zurück, darunter ABB mit Ziehl-Abegg (2,7 Milliarden Dollar), GE Vernova mit der Trench Group von Triton (9 Milliarden Dollar) und Bain Capital mit der VW-Tochter Everllence. Bechtel erwartet: „Die Welle von Carve-outs wird sich auch 2027 fortsetzen.“",
+    "Eine KPMG-Auswertung von LSEG-Daten hatte bereits Anfang November gezeigt, wie stark der Zugriff von außen ist: Grenzüberschreitende Übernahmen deutscher Firmen stiegen zwischen dem dritten Quartal 2025 und dem zweiten Quartal 2026 um 134 Prozent auf knapp 129 Milliarden Dollar. Von 18 Milliardendeals gingen zehn auf US-Investoren zurück. Zugleich kauften deutsche Konzerne 2026 im Ausland viermal so viel zu wie 2025.",
+    "Parallel steht das Wertpapiererwerbs- und Übernahmegesetz vor einer Reform. Goldman-Sachs-Partner Tibor Kossa begrüßt sie, weil sie „Low-Ball“-Angebote und das schleichende Erlangen der Kontrolle erschwere: Bislang kann ein Bieter knapp 30 Prozent aufbauen, die Schwelle mit einem Mindestpreisangebot überschreiten und sich die Mehrheit dann ohne neues Angebot über die Börse sichern. Genannt werden Commerzbank, Hugo Boss und ProSiebenSat.1. Der Entwurf sieht entweder feste Schwellen bei 35, 40, 45 und 50 Prozent oder eine neue Angebotspflicht für Zukäufe zwischen 30 und 50 Prozent vor. Eine Lücke sieht Kossa bei Optionen mit Barausgleich. Die Reform sei „ein Catch-up gegenüber anderen Jurisdiktionen“.",
+    "Auch im Mittelstand dürfte es lebhaft bleiben: In einer Umfrage von MP Corporate Finance unter 4.000 Private-Equity-Fachleuten in Europa erwarten 89 Prozent mehr Deals im mittleren Marktsegment, ein Jahr zuvor waren es 67 Prozent."
+   ],
+   "quellen": [
+    [
+     "Börsen-Zeitung",
+     "https://www.boersen-zeitung.de/unternehmen-branchen/goldman-sachs-begruesst-ma-reformgesetz-fuer-deutschland"
+    ],
+    [
+     "dpa-AFX/Deutsche Börse",
+     "https://live.deutsche-boerse.com/nachrichten/Auslaendische-Kaeufer-uebernehmen-reihenweise-deutsche-Firmen-8dbb8aed-7de6-4a55-a944-ff4d5027cffe"
+    ]
+   ],
+   "berichterstattung": [
+    "boersen-zeitung.de",
+    "deutsche-boerse.com",
+    "infranken.de"
+   ]
+  },
+  {
+   "id": "wirt-03",
+   "rubrik": "wirtschaft",
+   "tags": [
+    "Restrukturierung",
+    "Telekommunikation",
+    "Private Credit"
+   ],
+   "kicker": "Wirtschaft · Sanierung",
+   "titel": "Schuldenschnitt beim Kabelnetzbetreiber: Die Gläubiger übernehmen Tele Columbus – Morgan Stanley geht leer aus",
+   "deck": "Mit einem StaRUG-Verfahren soll die Verschuldung des Pyur-Anbieters von rund 2 Milliarden auf 700 Millionen Euro sinken.",
+   "text": [
+    "Der drittgrößte deutsche Kabelnetzbetreiber Tele Columbus, der seine Glasfaserdienste unter der Marke Pyur anbietet, steht vor einem tiefen Einschnitt. Über ein Restrukturierungsverfahren nach dem StaRUG sollen die Gläubiger auf einen Teil ihrer Forderungen verzichten und die neuen Eigentümer werden, berichtet die „Börsen-Zeitung“. Der bisherige Eigentümer Morgan Stanley Infrastructure, der im November 2023 noch 300 Millionen Euro nachgeschossen hatte, um eine Insolvenz abzuwenden, würde verdrängt.",
+    "Die Hauptgläubiger sind überwiegend Private-Credit-Fonds, darunter Blackrock und Ares Management; angeführt wird die Gruppe von Arini Capital und Sona Asset Management. Betroffen sind rund 1,5 Milliarden Euro aus einem Term Loan B und einer in New York begebenen Hochzinsanleihe. Wer mitmacht, bringt anteilig 342 Millionen Euro neues Fremdkapital ein und erhält Forderungen gegen eine neue Luxemburger Holding in Höhe von 60 Prozent der alten – ein Abschlag von 40 Prozent. Die neuen Holdingschulden sind mit 12 Prozent verzinst, die Zinsen werden erst bei Fälligkeit 2034 gezahlt. Wer nicht mitzieht, bekommt 24 Cent je Euro.",
+    "Gläubiger mit 69 Prozent der Forderungen haben bereits zugestimmt, die Frist für die Zustimmung läuft bis zum 2. Dezember. Wie dringend der Schnitt ist, zeigen die Zahlen: 2025 standen einem Ebitda von 169 Millionen Euro Zinskosten von 177 Millionen gegenüber, die Verschuldung lag beim 11,8-Fachen des normalisierten Ebitda. Nach der Sanierung soll sie auf das Dreifache und die Gesamtverschuldung einschließlich Leasing von etwa 2 Milliarden auf 700 Millionen Euro sinken."
+   ],
+   "quellen": [
+    [
+     "Börsen-Zeitung",
+     "https://www.boersen-zeitung.de/unternehmen-branchen/tele-columbus-uebergibt-die-schluessel-an-private-credit"
+    ],
+    [
+     "Börsen-Zeitung (Überblick)",
+     "https://www.boersen-zeitung.de/private-markets/uniper-holprige-privatisierung"
+    ]
+   ],
+   "berichterstattung": [
+    "boersen-zeitung.de"
+   ]
+  },
+  {
+   "id": "wirt-04",
+   "rubrik": "wirtschaft",
+   "tags": [
+    "EU",
+    "Technologie",
+    "Industriepolitik"
+   ],
+   "kicker": "Wirtschaft · Industriepolitik",
+   "titel": "Ein Staatsfonds für Schlüsseltechnologien: Brüssel plant mit dem Quantum Act einen Tech-Beteiligungsfonds",
+   "deck": "Rund 50 Milliarden Euro wären nach Worten von Digitalkommissarin Virkkunen „eine Größenordnung“, um das Vorhaben glaubwürdig zu machen.",
+   "text": [
+    "Die EU-Kommission will mit öffentlichem und privatem Geld große Beteiligungen an europäischen Entwicklern kritischer Technologien eingehen. Mit dem am Mittwoch vorgelegten Entwurf eines Quantum Act stellte sie einen „Sovereign Tech Equity Fund“ (STEF) vor, der etwa in Quantencomputing und Künstliche Intelligenz investieren soll, berichtet die „Börsen-Zeitung“. Starten soll der Fonds 2028, zu Beginn des nächsten mehrjährigen EU-Finanzrahmens. Ein offizielles Zielvolumen nennt die Kommission nicht; Digitalkommissarin Henna Virkkunen sagte aber, rund 50 Milliarden Euro wären „eine Größenordnung, um das Projekt glaubwürdig zu machen“. Ein unabhängiger Fondsverwalter soll laut „Financial Times“ politisch motivierte Investitionen verhindern.",
+    "Hintergrund ist eine Finanzierungslücke: In Europa sitzt etwa ein Drittel der weltweiten Quantentechnologie-Firmen, sie sammelten im vergangenen Jahr aber nur 1,1 Milliarden Euro privates Kapital ein – etwa ein Siebtel dessen, was US-Konkurrenten erhielten. Der im Sommer gestartete Scaleup Europe Fund, den EQT verwaltet, ist 5 Milliarden Euro schwer.",
+    "Der Entwurf sieht außerdem ein Forschungsnetzwerk, Quanten-Innovationszentren, eine Bevorzugung europäischer Anbieter bei öffentlichen Aufträgen und Vorgaben für quantenresistente Verschlüsselung vor. Der Branchenverband Bitkom mahnt, Unternehmen müssten „schon jetzt mit dem Umstieg auf quantensichere Verschlüsselung beginnen“. In Deutschland stellt der Wettbewerb „Quantum Computing Competition“ 640 Millionen Euro bereit. Über den Vorschlag beraten nun Europaparlament und Mitgliedstaaten."
+   ],
+   "quellen": [
+    [
+     "Börsen-Zeitung",
+     "https://www.boersen-zeitung.de/unternehmen-branchen/bruessel-plant-50-mrd-euro-tech-fonds"
+    ]
+   ],
+   "berichterstattung": [
+    "boersen-zeitung.de"
+   ]
+  },
+  {
+   "id": "wirt-05",
+   "rubrik": "wirtschaft",
+   "tags": [
+    "Übernahme",
+    "Raumfahrt",
+    "Italien"
+   ],
+   "kicker": "Wirtschaft · Übernahmen",
+   "titel": "Satelliten und Raketen aus einer Hand: Iceye bietet 2 Milliarden Euro für Italiens Avio",
+   "deck": "Der finnische Radarsatelliten-Spezialist will einen europäischen Raumfahrt-Champion schmieden – Rom kann den Deal über die „Golden Power“ bremsen.",
+   "text": [
+    "Der finnische Satellitenbauer Iceye will den italienischen Raketenhersteller Avio übernehmen. Das freiwillige öffentliche Angebot lautet auf 41 Euro je Aktie in bar und bewertet Avio mit 2 Milliarden Euro, berichtet die „Börsen-Zeitung“. Das entspricht einem Aufschlag von 21,3 Prozent auf den Schlusskurs vom 13. November. Iceye strebt mindestens 66,67 Prozent der Anteile an, am liebsten ein Delisting. Die Avio-Aktie stieg um rund 15 Prozent, blieb aber unter dem Angebotspreis; der Verwaltungsrat muss die Offerte noch prüfen.",
+    "Iceye-Chef Rafal Modrzewski argumentiert mit technologischer Souveränität: Europa brauche wettbewerbsfähige Strukturen. Iceye würde die Satelliten liefern, Avio die Trägerraketen; zusammen kämen beide auf 800 Millionen Euro Umsatz und 130 Millionen Euro Ebitda. Das 2014 in Espoo gegründete Unternehmen sieht sich als weltgrößten kommerziellen Betreiber von Mikro-Radarsatelliten, betreibt mit Rheinmetall ein Gemeinschaftsunternehmen für Aufklärungssatelliten und hat zuletzt 1,2 Milliarden Euro bei Investoren eingesammelt.",
+    "Avio baut die Vega-Raketen und Feststoffantriebe, unter anderem für die Ariane. Im ersten Halbjahr setzte der Konzern mit 1.450 Beschäftigten 276 Millionen Euro um, der Auftragsbestand liegt bei knapp 2 Milliarden Euro. Größter Aktionär ist mit 18 Prozent der teilstaatliche Leonardo-Konzern. Iceye verspricht, die Marke zu erhalten, binnen fünf Jahren 1 Milliarde Euro in Italien zu investieren und 400 Stellen zu schaffen. Die Regierung in Rom könnte das Geschäft über ihre „Golden Power“-Befugnisse dennoch untersagen oder an Auflagen knüpfen."
+   ],
+   "quellen": [
+    [
+     "Börsen-Zeitung",
+     "https://www.boersen-zeitung.de/unternehmen-branchen/iceye-will-europaeischen-raumfahrtkonzern-schaffen"
+    ]
+   ],
+   "berichterstattung": [
+    "boersen-zeitung.de"
+   ]
+  },
+  {
+   "id": "wirt-06",
+   "rubrik": "wirtschaft",
+   "tags": [
+    "Energie",
+    "Privatisierung",
+    "Uniper"
+   ],
+   "kicker": "Wirtschaft · Energie",
+   "titel": "Brookfield, Centrica, Equinor: Der Bund verhandelt nur noch mit drei Bietern über Uniper",
+   "deck": "KKR mit RWE und Apollo sind aus dem Rennen – Management und Betriebsrat setzen lieber auf einen Börsengang.",
+   "text": [
+    "Bei der Reprivatisierung des Energiekonzerns Uniper hat sich das Bieterfeld gelichtet. Der Bund setzt den Verkaufsprozess mit drei Interessenten fort: dem Finanzinvestor Brookfield mit dem kanadischen Pensionsfonds CPPIB als Co-Investor, dem britischen Energiekonzern Centrica und dem norwegischen Equinor, berichtet die „Börsen-Zeitung“. KKR, das gemeinsam mit RWE geboten hatte, und Apollo sind ausgeschieden.",
+    "Der Staat hält derzeit rund 99,1 Prozent an Uniper. Nach Vorgaben der EU-Kommission muss er den Anteil bis Ende 2028 auf eine Sperrminorität von 25 Prozent plus eine Aktie senken. Management und Betriebsrat bevorzugen allerdings einen Börsengang und die Unabhängigkeit gegenüber dem parallel laufenden Verkaufsprozess; das Unternehmen soll Anfang kommenden Jahres börsenreif sein. Bei den strategischen Käufern Centrica und Equinor wären Überschneidungen und damit Stellenstreichungen wahrscheinlich, was Unternehmensführung und Regierung vermeiden wollen.",
+    "Die Ausgangslage ist nicht einfach: In der ersten Ausschreibungsrunde für Reservekraftwerke ging Uniper leer aus, sodass das geplante Wachstum staatlich abgesicherter Erträge nur teilweise kommt. Das schwankungsanfällige Gasgeschäft dominiert und wird von Investoren skeptisch gesehen, die mittelfristigen Wachstumsziele vom Kapitalmarkttag gelten als bescheiden. Denkbar sei, dass die Bieter als Ankerinvestoren beim Börsengang einsteigen, heißt es in dem Kommentar, der die Entscheidung für drei Bieter angesichts schwacher Nachfrage als riskant bewertet."
+   ],
+   "quellen": [
+    [
+     "Börsen-Zeitung",
+     "https://www.boersen-zeitung.de/private-markets/uniper-holprige-privatisierung"
+    ],
+    [
+     "Börsen-Zeitung (Kommentar)",
+     "https://www.boersen-zeitung.de/meinung-analyse/ohne-not-ins-bieterverfahren-um-uniper"
+    ]
+   ],
+   "berichterstattung": [
+    "boersen-zeitung.de"
+   ]
+  },
+  {
+   "id": "wirt-07",
+   "rubrik": "wirtschaft",
+   "tags": [
+    "Autoindustrie",
+    "Arbeitsmarkt",
+    "BMW"
+   ],
+   "kicker": "Wirtschaft · Autoindustrie",
+   "titel": "„Nach den Abfindungen ist vor den Abfindungen“: BMW baut weiter Stellen ab – diesmal gezielter",
+   "deck": "Der Autobauer bietet in Deutschland erneut Aufhebungsverträge an, nachdem er ein früheres Programm vorzeitig beendet hatte.",
+   "text": [
+    "BMW verstärkt den Personalabbau in Deutschland. Nach Informationen des „Handelsblatts“ aus Unternehmenskreisen bietet der Münchner Dax-Konzern seinen Beschäftigten weitere Abfindungspakete an. Ein vorheriges groß angelegtes Abbauprogramm hatte BMW im November vorzeitig beendet; nun ordnet der Konzern neu, wie die Kürzungen umgesetzt werden.",
+    "Der Hintergrund: Beim bisherigen Vorgehen zahlte BMW laut dem Bericht für Aufhebungsverträge teils 650.000 Euro und mehr und verlor dabei mitunter Leistungsträger an Wettbewerber. Künftig sollen die Stellen gezielter ausgewählt werden, statt das Angebot breit zu streuen.",
+    "Wie viele Stellen BMW mit der neuen Runde abbauen will und welche Bereiche betroffen sind, geht aus dem Bericht nicht hervor."
+   ],
+   "quellen": [
+    [
+     "Handelsblatt",
+     "https://www.handelsblatt.com/unternehmen/industrie/autobauer-bmw-verstaerkt-personalabbau-und-waehlt-stellen-gezielt-aus/100272292.html"
+    ]
+   ],
+   "berichterstattung": [
+    "handelsblatt.com"
+   ]
+  },
+  {
+   "id": "wirt-08",
+   "rubrik": "wirtschaft",
+   "tags": [
+    "Handel",
+    "Private Equity",
+    "Europa"
+   ],
+   "kicker": "Wirtschaft · Handel",
+   "titel": "14 Prozent mehr Umsatz, aber etwas weniger Marge: Discounter Action treibt Europas Handel vor sich her",
+   "deck": "Die 3i-Tochter wächst auf 12,8 Milliarden Euro Umsatz, während deutsche Konkurrenten wie Kodi und Mäc-Geiz in die Insolvenz gingen.",
+   "text": [
+    "Der niederländische Non-Food-Discounter Action wächst weiter zweistellig. In den ersten neun Monaten 2026 stieg der Umsatz um 14 Prozent auf 12,8 Milliarden Euro, das Ebitda um 11 Prozent auf 1,7 Milliarden Euro, berichtet die „Börsen-Zeitung“. Die operative Marge sank allerdings um 0,3 Prozentpunkte auf 13,6 Prozent. Für das Gesamtjahr peilt Action nun 14,7 bis 14,8 Prozent an statt der beim Kapitalmarkttag im März genannten 14,8 Prozent; das flächenbereinigte Umsatzplus soll bei rund 4 Prozent liegen statt bei 4 bis 5 Prozent.",
+    "Die Expansion läuft ungebremst: Mindestens 400 neue Läden sind für 2026 geplant, 286 waren bis Anfang November eröffnet. Action betreibt mehr als 3.530 Filialen in 16 europäischen Ländern; der Markteintritt in den USA bis Ende 2027 bleibt geplant. Simon Borrows, Chef des Eigentümers 3i, wies Sorgen über schrumpfende Margen mit Verweis auf das noch ausstehende Weihnachtsquartal zurück.",
+    "Für 3i ist Action das Kronjuwel: Die britische Beteiligungsgesellschaft hält 67,5 Prozent, und Action macht rund drei Viertel des Portfoliowerts von 33,8 Milliarden Pfund aus. Die Konkurrenz in Deutschland hat es schwerer: Kodi und Mäc-Geiz meldeten Insolvenz an und sanieren sich mit deutlich kleineren Filialnetzen, Depot zog sich nach erfolgloser Investorensuche zurück, und auch Kik dünnte sein Netz aus."
+   ],
+   "quellen": [
+    [
+     "Börsen-Zeitung",
+     "https://www.boersen-zeitung.de/unternehmen-branchen/action-haelt-handelsbranche-auf-trab"
+    ]
+   ],
+   "berichterstattung": [
+    "boersen-zeitung.de"
+   ]
+  },
+  {
+   "id": "wirt-09",
+   "rubrik": "wirtschaft",
+   "tags": [
+    "Übernahme",
+    "Konsumgüter",
+    "Studie"
+   ],
+   "kicker": "Wirtschaft · Konsumgüter",
+   "titel": "Viele Deals, wenig Milliarden: Warum die Schönheitsbranche kein Feld für Megafusionen ist",
+   "deck": "Eine Kearney-Studie zählt das dritte Rekordjahr in Folge bei Übernahmen – doch der Durchschnittswert der Transaktionen sinkt.",
+   "text": [
+    "Übernahmen sind in der Branche für Schönheits- und Körperpflegeprodukte häufig, große Würfe aber selten. Nach einer neuen Studie der Beratung Kearney, über die die „Börsen-Zeitung“ berichtet, erreichte die Zahl der Transaktionen 2025 zum dritten Mal in Folge einen Rekord, mit Europa als Schwerpunkt. Volumen und Wert laufen jedoch zunehmend auseinander: Ohne die 24 Milliarden Dollar schwere Übernahme von Walgreens Boots Alliance durch den Finanzinvestor Sycamore hätte der durchschnittliche Dealwert bei 116 Millionen Dollar gelegen und damit unter dem Vorjahr, mit ihr bei 331 Millionen Dollar.",
+    "Transaktionen über 1 Milliarde Euro bleiben die Ausnahme. Die großen Konzerne sind mit dem Umbau ihrer eigenen Portfolios beschäftigt und haben nur begrenzt Kapazität für Zukäufe. Mittelgroße Marken mit 100 Millionen bis 1 Milliarde Dollar Umsatz sind oft noch nicht verkaufsreif, weil sie erst ihre Profitabilität beweisen müssen.",
+    "Wichtigstes Motiv ist mit rund 30 Prozent der Fälle die Erweiterung des Portfolios, daneben zählt der Gewinn von Marktanteilen. Besonders gefragt ist wissenschaftlich fundierte Hautpflege; als nächste Konsolidierungswelle erwartet Kearney Haar- und Körperpflege. An Bedeutung verloren hat dagegen der Kauf kleiner, schnell wachsender Marken, um das eigene Wachstum zu beschleunigen – auch wegen der hohen Finanzierungskosten."
+   ],
+   "quellen": [
+    [
+     "Börsen-Zeitung",
+     "https://www.boersen-zeitung.de/datenraum/kein-feld-fuer-megadeals"
+    ]
+   ],
+   "berichterstattung": [
+    "boersen-zeitung.de"
+   ]
+  },
+  {
+   "id": "wirt-10",
+   "rubrik": "wirtschaft",
+   "tags": [
+    "Übernahme",
+    "Industrie",
+    "Deutschland"
+   ],
+   "kicker": "Wirtschaft · Deals",
+   "titel": "Siemens kauft Lauterbach, Aurelius greift nach Resonacs Graphit: Die Mittelstands-Deals im Überblick",
+   "deck": "Neben Milliardenübernahmen bewegt sich viel im Mittelfeld – von Debug-Werkzeugen bis zur Gebäudeautomation.",
+   "text": [
+    "Abseits der Schlagzeilen über Milliardenofferten wechseln derzeit zahlreiche mittelgroße Industriebetriebe den Besitzer. Die „Börsen-Zeitung“ listet in ihrer wöchentlichen Mandatsübersicht mehrere solcher Geschäfte auf, zu denen die Beteiligten keine Kaufpreise nannten. So hat Siemens die Lauterbach Group übernommen, einen Anbieter von Debug- und Trace-Lösungen für eingebettete Systeme; beraten wurden die Verkäufer von Morgan Lewis, Siemens von Gleiss Lutz.",
+    "Der Finanzinvestor Aurelius will das Graphitgeschäft des japanischen Resonac-Konzerns kaufen. Caverion Deutschland plant die Übernahme der Wisag Automatisierungstechnik aus der Wisag-Gruppe. Der finnische Konzern Metso verkauft sein Geschäft mit Technologien für die Metall- und Chemieverarbeitung über eine neu gegründete deutsche Gesellschaft an Nextchem, eine Tochter des börsennotierten Maire-Konzerns.",
+    "Auch am Kapitalmarkt war Bewegung: Gea Group platzierte erstmals Wandelanleihen über 300 Millionen Euro, 1&1 erhöhte gegen Sacheinlage unter Ausschluss des Bezugsrechts das Kapital um rund 850 Millionen Euro. Die slowenische NLB gab AT1-Anleihen über 350 Millionen Euro mit einem Kupon von 7,4 Prozent aus, und Novartis begab Anleihen über insgesamt 5,5 Milliarden Dollar."
+   ],
+   "quellen": [
+    [
+     "Börsen-Zeitung",
+     "https://www.boersen-zeitung.de/recht-kapitalmarkt/mandate-der-woche-kw47-2026"
+    ]
+   ],
+   "berichterstattung": [
+    "boersen-zeitung.de"
+   ]
+  },
+  {
+   "id": "fin-01",
+   "rubrik": "finanzen",
+   "tags": [
+    "Öl",
+    "Opec",
+    "Rohstoffe"
+   ],
+   "kicker": "Finanzen · Rohstoffe",
+   "titel": "Opec+ legt heute die Quoten für 2027 fest – stabile Förderziele im ersten Quartal gelten als ausgemacht",
+   "deck": "Laut Insidern hat sich die Gruppe bereits im Grundsatz geeinigt, die schwierige Frage der neuen Basismengen bleibt offen.",
+   "text": [
+    "Die Ölallianz Opec+ berät an diesem Sonntag über ihre Förderpolitik für das kommende Jahr. Nach Angaben von drei mit den Gesprächen vertrauten Personen, über die die Nachrichtenagentur Reuters berichtete, haben sich die Mitglieder bereits im Grundsatz darauf verständigt, die Förderziele mindestens im ersten Quartal 2027 unverändert zu lassen. Auch die Analysten der Commerzbank rechnen damit, dass die Gruppe angesichts der unsicheren Lieferlage im Nahen Osten an den geltenden Quoten festhält.",
+    "Anfang November hatten die sieben Kernländer – Saudi-Arabien, Russland, Irak, Kuwait, Algerien, Kasachstan und Oman – ihre Ziele für Dezember bestätigt und die heikle Entscheidung über 2027 vertagt. Rystad-Analyst Jorge Leon nannte das Treffen der 21 Länder schon damals „den viel wichtigeren Test“. Vor der Festlegung neuer Basismengen musste die Gruppe eine Überprüfung der Förderkapazitäten abschließen, die sich wegen der kriegsbedingten Störungen am Golf verzögert hatte. Weiterhin gelten Kürzungen von rund 2 Millionen Barrel pro Tag bis Ende 2026.",
+    "Zum Streitpunkt dürfte der Irak werden. Nach Einschätzung von Standard Chartered hat das Land seit dem Austritt der Vereinigten Arabischen Emirate im Mai an relativer Bedeutung gewonnen; Bagdad verlangt die Anerkennung seiner höheren Kapazität und hat seine Quote in der Vergangenheit wiederholt überschritten. Laut Bloomberg sind sich die Mitglieder uneins, wie viel sie dauerhaft fördern können.",
+    "Für den Markt geht es um das Jahr nach der Krise: Die Internationale Energieagentur und andere Prognostiker warnen vor einem Überangebot 2027, sollten die Lieferungen vom Golf wieder normal fließen. MST-Marquee-Analyst Saul Kavonic sieht dagegen, dass die Märkte allmählich die „inhärente Instabilität des Status quo“ einpreisen."
+   ],
+   "quellen": [
+    [
+     "Kitco (Reuters)",
+     "https://www.kitco.com/news/off-the-wire/2026-11-27/oil-track-snap-three-week-losing-streak-over-supply-fears"
+    ],
+    [
+     "Oilprice.com",
+     "https://oilprice.com/Energy/Oil-Prices/Standard-Chartered-Oil-Needs-a-New-Shock-to-Fall-Further.html"
+    ],
+    [
+     "KFGO (Reuters)",
+     "https://kfgo.com/?p=1370396"
+    ]
+   ],
+   "berichterstattung": [
+    "kitco.com",
+    "oilprice.com",
+    "energyconnects.com",
+    "fxstreet.com",
+    "kfgo.com",
+    "investinglive.com",
+    "newsquawk.com"
+   ]
+  },
+  {
+   "id": "fin-02",
+   "rubrik": "finanzen",
+   "tags": [
+    "Öl",
+    "Rohstoffe"
+   ],
+   "kicker": "Finanzen · Ölmarkt",
+   "titel": "Erstes Wochenplus im November: Brent beendet die Verlustserie – ANZ hält 100 Dollar für möglich",
+   "deck": "Angriffe auf saudische Anlagen und Tanker haben den Preis binnen einer Woche um gut 3 Prozent steigen lassen.",
+   "text": [
+    "Die Nordseesorte Brent hat die Woche mit einem Gewinn beendet und damit eine dreiwöchige Verlustserie gestoppt. Der Januar-Kontrakt schloss am Freitag bei 95,44 Dollar je Barrel; das waren zwar 1,2 Prozent weniger als am Vortag, auf Wochensicht aber rund 3,1 Prozent mehr. Am Montag hatte Brent noch bei 89,37 Dollar geschlossen, dem tiefsten Stand seit fast drei Monaten.",
+    "Getrieben wurde die Erholung von neuen Angriffen auf die Energie-Infrastruktur am Golf. Die Huthi reklamierten Schläge gegen die saudische Raffinerie und den Exportkomplex Ras Tanura; ein Angriff auf die Raffinerie in Dschasan legte nach Angaben des saudischen Energieministeriums zeitweise Teile des Betriebs still. Dass Rohöl aus Dubai zur kurzfristigen Lieferung mit Aufschlag gehandelt wird, werten Händler als Zeichen eines engeren Marktes.",
+    "„Händler konzentrieren sich weiter auf die Eskalation der Angriffe in der Straße von Hormus, das stützt die Preise“, sagte Dennis Kissler von BOK Financial Securities. Die ANZ-Analysten Brian Martin und Daniel Hynes halten einen Anstieg über 100 Dollar für möglich, auch ohne weitere große Eskalation. SEB-Analyst Bjarne Schieldrop warnte, es sei „wahrscheinlich eine falsche Annahme“, den derzeitigen Zustand für stabil zu halten.",
+    "Gegenwind kommt aus den USA: Die kommerziellen Rohölvorräte stiegen in der Woche zum 20. November um 1,1 Millionen auf 418,9 Millionen Barrel, der dritte Aufbau in Folge. Die amerikanische Sorte WTI schloss bei 83,08 Dollar und lag damit auf Wochensicht leicht im Minus."
+   ],
+   "quellen": [
+    [
+     "Kitco",
+     "https://www.kitco.com/news/article/2026-11-27/gold-climbs-above-3650-silver-surges-wall-street-rebounds-sharply-kitco-pm"
+    ],
+    [
+     "Kitco (Reuters)",
+     "https://www.kitco.com/news/off-the-wire/2026-11-27/oil-track-snap-three-week-losing-streak-over-supply-fears"
+    ],
+    [
+     "Energy Connects (Bloomberg)",
+     "https://www.energyconnects.com/news/oil/2026/november/oil-set-for-weekly-gain-as-mideast-attacks-keep-market-on-edge/"
+    ]
+   ],
+   "berichterstattung": [
+    "kitco.com",
+    "energyconnects.com",
+    "oilprice.com",
+    "fxstreet.com",
+    "newsquawk.com"
+   ]
+  },
+  {
+   "id": "fin-03",
+   "rubrik": "finanzen",
+   "tags": [
+    "Wall Street",
+    "Aktien",
+    "KI"
+   ],
+   "kicker": "Finanzen · Wall Street",
+   "titel": "Nasdaq plus 6,7 Prozent in vier Tagen – doch der S&P 500 bleibt unter seinen wichtigen Durchschnittslinien",
+   "deck": "Der Dow gewann 5,5 Prozent – vor dem Monatsultimo am Montag bleibt der November dennoch von KI-Ausverkäufen geprägt.",
+   "text": [
+    "Die verkürzte Thanksgiving-Woche hat der Wall Street eine kräftige Erholung beschert. Der technologielastige Nasdaq Composite gewann auf Wochensicht 6,7 Prozent auf 24.129,50 Punkte, der S&P 500 legte um 5,6 Prozent auf 7.297,49 Punkte zu. Der Dow Jones stieg um 5,5 Prozent auf 50.774,94 Punkte, der Nebenwerteindex Russell 2000 schloss am Freitag bei 2.750,30 Punkten.",
+    "Der Weg dorthin war holprig. Noch am Mittwoch war die Nasdaq im Handelsverlauf um bis zu 4,6 Prozent eingebrochen, bevor sie den Tag mit einem Minus von nur 0,62 Prozent beendete. Der gesamte November war von Ausverkäufen bei KI-Werten geprägt: Am 5. November erlebte der S&P 500 seinen schwächsten Tag seit dem „Liberation Day“ der Zollankündigungen im April 2025, Mitte des Monats folgte eine weitere Verkaufswelle bei Nvidia und anderen KI-Aktien.",
+    "Technisch ist die Erholung noch nicht vollendet. Nach Daten, die Decrypt am Donnerstag auswertete, lag der exponentielle 50-Tage-Durchschnitt des S&P 500 bei 7.517 Punkten, der 200-Tage-Durchschnitt bei 7.372 Punkten – der Index notiert unter beiden. Zwar liegt die kürzere Linie noch über der längeren, der Abstand schrumpft aber.",
+    "Am Montag endet der Handelsmonat. Gegenwind für eine Jahresendrally kommt von der Zinsseite: Die Märkte erwarten, dass die Federal Reserve ihren Leitzins auf der Sitzung am 8. und 9. Dezember um weitere 25 Basispunkte anhebt."
+   ],
+   "quellen": [
+    [
+     "Kitco",
+     "https://www.kitco.com/news/article/2026-11-27/gold-climbs-above-3650-silver-surges-wall-street-rebounds-sharply-kitco-pm"
+    ],
+    [
+     "Decrypt",
+     "https://decrypt.co/384079/bitcoin-holds-above-60k-as-death-cross-clouds-thanksgiving-recovery"
+    ],
+    [
+     "KPTV (AP)",
+     "https://www.kptv.com/2026/11/05/brutal-sell-off-ai-stocks-sends-wall-street-reeling-sp-500-sees-worst-day-since-2025-liberation-day-tariffs/?outputType=apps"
+    ]
+   ],
+   "berichterstattung": [
+    "kitco.com",
+    "decrypt.co",
+    "kptv.com",
+    "ajc.com",
+    "wfsb.com"
+   ]
+  },
+  {
+   "id": "fin-04",
+   "rubrik": "finanzen",
+   "tags": [
+    "Aktien",
+    "Analysten",
+    "Wall Street"
+   ],
+   "kicker": "Finanzen · Ausblick 2027",
+   "titel": "8.700 Punkte als Konsens: Goldman, Morgan Stanley und Barclays trauen dem S&P 500 2027 fast 20 Prozent Plus zu",
+   "deck": "Am vorsichtigsten ist Wells Fargo mit 8.200 Punkten, am optimistischsten UBS mit 8.900.",
+   "text": [
+    "Die großen Wall-Street-Häuser haben ihre Jahresziele für 2027 vorgelegt – und sie liegen weit über dem aktuellen Stand. Goldman Sachs um Strategen Ben Snider sieht den S&P 500 Ende 2027 bei 8.700 Punkten. Dasselbe Ziel nennen Morgan Stanley unter Mike Wilson und Barclays unter Venu Krishna. Gemessen am Freitagsschluss von 7.297 Punkten entspräche das einem Anstieg von gut 19 Prozent.",
+    "Die Begründungen unterscheiden sich. Goldman erwartet für 2027 ein Gewinnwachstum von rund 11 Prozent, nach 36 Prozent in diesem Jahr, weil der Boom bei KI-Investitionen seinen Höhepunkt erreichen und das nominale Wachstum nachlassen dürfte. Goldmans Chefstratege Peter Oppenheimer rechnet mit einem fortgesetzten, aber schwankungsreicheren Bullenmarkt. Morgan Stanley stützt sich auf ein Kurs-Gewinn-Verhältnis von 19 auf erwartete Gewinne von 458 Dollar je Aktie, verweist auf niedrigere Ölpreise und hat die globale Aktienquote auf „maximal übergewichten“ gesetzt; europäische und japanische Aktien stuft die Bank ebenfalls hoch.",
+    "Barclays rechnet mit einem Gewinn je Aktie von 434 Dollar und erwartet, dass Halbleiter und Hardware mindestens die Hälfte des Gewinnwachstums 2027 und 2028 liefern. UBS um Keith Parker setzt mit 8.900 Punkten am höchsten an und nennt bereits für Ende 2028 ein Ziel von 9.600; als Risiken sieht die Bank die Rendite der KI-Ausgaben, Anleiherenditen und den Ölpreis. Am vorsichtigsten ist Wells Fargo: Ohsung Kwon kommt wegen sich abschwächender Gewinne auf 8.200 Punkte.",
+    "Ein Teil der Prognosen entstand allerdings Mitte November bei einem Indexstand von gut 7.400 Punkten – vor den jüngsten Turbulenzen. JPMorgan, Bank of America, Citi und die Deutsche Bank hatten nach den ausgewerteten Berichten noch keine Indexziele für 2027 veröffentlicht."
+   ],
+   "quellen": [
+    [
+     "FourWeekMBA",
+     "https://fourweekmba.com/ai-goldmans-2027-sp-8700-ties-two-rivals-17-over-the-close/"
+    ],
+    [
+     "The Wealth Advisor",
+     "https://www.thewealthadvisor.com/article/wall-street-sees-three-paths-stocks-2027-morgan-stanley-likes-boldest-one"
+    ]
+   ],
+   "berichterstattung": [
+    "fourweekmba.com",
+    "thewealthadvisor.com",
+    "investinglive.com",
+    "stocktwits.com"
+   ]
+  },
+  {
+   "id": "fin-05",
+   "rubrik": "finanzen",
+   "tags": [
+    "Fed",
+    "Zinsen",
+    "USA"
+   ],
+   "kicker": "Finanzen · Notenbanken",
+   "titel": "Zehn Tage bis zur Fed: Inflation bei 3,8 Prozent, Arbeitslosenanträge auf 189.000 gefallen",
+   "deck": "Die Datenlage spricht für die erwartete letzte Zinserhöhung des Jahres am 9. Dezember.",
+   "text": [
+    "Vor der letzten Sitzung des Jahres liefern die US-Daten der Federal Reserve kaum Argumente für eine Pause. Der von der Notenbank bevorzugte Preisindex PCE stieg im Oktober um 3,8 Prozent zum Vorjahr, die Kernrate ohne Energie und Lebensmittel lag bei 3,3 Prozent. Das Wachstum im dritten Quartal wurde auf eine Jahresrate von 4,3 Prozent nach oben korrigiert, die Erstanträge auf Arbeitslosenhilfe fielen auf 189.000.",
+    "Die Fed hatte ihren Leitzins im September einstimmig um einen Viertelpunkt angehoben. Laut dem Protokoll jener Sitzung rechneten 16 der 18 Notenbanker, die Projektionen abgaben, mit einer weiteren Erhöhung bis Ende 2026 – und mit keiner im Jahr 2027. Die Märkte erwarten nun eine Anhebung um 25 Basispunkte am 9. Dezember, die Entscheidung fällt nach europäischer Zeit am Abend.",
+    "Am Anleihemarkt ist das bereits sichtbar. Die Rendite zweijähriger Staatsanleihen stieg am Freitag über 4,69 Prozent, die der zehnjährigen bewegte sich von 4,845 Prozent am Mittwoch in Richtung 4,93 Prozent. Steigende Renditen und ein festerer Dollar dämpften zugleich die Erholung der Edelmetalle.",
+    "Bis zur Sitzung stehen noch Daten zum Arbeitsmarkt an. Im September waren nur 29.000 neue Stellen entstanden, die Arbeitslosenquote stieg damals auf 4,2 Prozent – Zahlen, die zeigen, dass die Notenbank in ein sich abkühlendes Beschäftigungsumfeld hinein strafft."
+   ],
+   "quellen": [
+    [
+     "Kitco",
+     "https://www.kitco.com/news/article/2026-11-27/gold-climbs-above-3650-silver-surges-wall-street-rebounds-sharply-kitco-pm"
+    ],
+    [
+     "Kaohoon International",
+     "https://www.kaohooninternational.com/?p=592288"
+    ],
+    [
+     "CryptoTicker",
+     "https://cryptoticker.io/en/bitcoin-price-prediction-november-weakest-month-since-june-2022/"
+    ]
+   ],
+   "berichterstattung": [
+    "kitco.com",
+    "kaohooninternational.com",
+    "cryptoticker.io",
+    "247wallst.com"
+   ]
+  },
+  {
+   "id": "fin-06",
+   "rubrik": "finanzen",
+   "tags": [
+    "EZB",
+    "Zinsen",
+    "Eurozone"
+   ],
+   "kicker": "Finanzen · Notenbanken",
+   "titel": "Nagel: „Wir müssen im Dezember womöglich mehr tun“ – Verbraucher erwarten 3,5 Prozent Inflation",
+   "deck": "Der Bundesbankpräsident sieht die Teuerung auch 2027 dauerhaft über 3 Prozent, die Stimmung in der Eurozone trübt sich ein.",
+   "text": [
+    "Bundesbankpräsident Joachim Nagel hat vor der Dezembersitzung der Europäischen Zentralbank den Ton verschärft. „Wir müssen im Dezember womöglich mehr tun“, sagte Nagel am Freitag. Er erwartet, dass die Inflation auch 2027 dauerhaft über 3 Prozent liegen wird – weit über dem Ziel der EZB von 2 Prozent.",
+    "Rückendeckung erhält er von den Inflationserwartungen der Verbraucher. Nach der jüngsten Umfrage der EZB rechnen die Haushalte in der Eurozone auf Sicht von zwölf Monaten mit einer Teuerung von 3,5 Prozent, nach 3,1 Prozent im Vormonat. Ein Anstieg der Erwartungen gilt Notenbankern als besonders heikel, weil er Lohn- und Preisforderungen nach oben treiben kann.",
+    "Die Konjunkturdaten zeichnen zugleich ein schwächeres Bild. Der Index der Wirtschaftsstimmung in der Eurozone fiel im November auf 95,8 Punkte, erwartet worden waren 97,2. Das Vertrauen in der Industrie sank auf minus 5,1 Punkte, das der Verbraucher lag mit minus 16,9 Punkten im Rahmen der Erwartungen. Die Inflationsdaten aus Frankreich und Spanien für November fielen niedriger aus als prognostiziert.",
+    "Am Anleihemarkt standen Bundesanleihen unter Druck; die Rendite der zehnjährigen Bundesanleihe lag am Freitagvormittag bei 3,29 Prozent. Die Schnellschätzung der Inflation für den gesamten Euroraum folgt am Dienstag."
+   ],
+   "quellen": [
+    [
+     "Newsquawk",
+     "https://www.newsquawk.com/headlines/newsquawk-european-market-wrap---27th-november-2026"
+    ],
+    [
+     "Newsquawk (US-Eröffnung)",
+     "https://www.newsquawk.com/headlines/newsquawk-daily-us-opening-news---27th-november-2026"
+    ]
+   ],
+   "berichterstattung": [
+    "newsquawk.com"
+   ]
+  },
+  {
+   "id": "fin-07",
+   "rubrik": "finanzen",
+   "tags": [
+    "Japan",
+    "Zinsen",
+    "Devisen"
+   ],
+   "kicker": "Finanzen · Devisen",
+   "titel": "Yen nahe 160 trotz 100 Milliarden Dollar Interventionen – die Bank of Japan steuert auf die dritte Erhöhung des Jahres zu",
+   "deck": "86 Prozent der von Reuters befragten Ökonomen erwarten im Dezember einen Leitzins von 1,50 Prozent.",
+   "text": [
+    "Der Yen bleibt vor der neuen Handelswoche eine der größten Baustellen am Devisenmarkt. Am Freitag pendelte der Dollar zwischen 159,14 und 159,58 Yen und stieg zeitweise über 159,50. Dabei haben die japanischen Behörden zur Verteidigung ihrer Währung bereits fast 100 Milliarden Dollar an Reserven eingesetzt.",
+    "Die Hoffnung ruht auf der Bank of Japan. In einer Reuters-Umfrage erwarten 61 von 71 Ökonomen, dass die Notenbank auf ihrer Sitzung am 17. und 18. Dezember den Leitzins um 25 Basispunkte auf 1,50 Prozent anhebt. Es wäre die dritte Erhöhung 2026 – und das erste Mal seit 37 Jahren, dass die BoJ in einem Kalenderjahr dreimal strafft. Am Terminmarkt lag die Wahrscheinlichkeit zuletzt bei rund 75 Prozent. Gouverneur Kazuo Ueda hatte betont, die Notenbank solle die Zinsen weiter anheben.",
+    "Fast 60 Prozent der Befragten rechnen bis Ende März mit einem weiteren Schritt auf 1,75 Prozent. Beim Endpunkt sind die Ökonomen gespalten: Die Hälfte sieht ihn bei 1,75 Prozent, ebenso viele bei 2 Prozent oder höher. Für die Lohnrunde im Frühjahr 2027 werden erneut Abschlüsse um 5 Prozent erwartet.",
+    "Allein dürfte eine Zinserhöhung dem Yen aber wenig helfen, solange auch die Fed strafft und der Zinsabstand groß bleibt. Hinzu kommen schwache Daten: Die Wirtschaft schrumpfte im dritten Quartal überraschend, der Nikkei 225 hatte bis Mitte November rund 7 Prozent verloren, vor allem wegen Zweifeln am Tempo der globalen KI-Investitionen."
+   ],
+   "quellen": [
+    [
+     "investingLive (Reuters-Umfrage)",
+     "https://investinglive.com/central-banks/boj-tipped-to-hike-to-1-50-in-december-its-first-three-hike-year-in-37-years/"
+    ],
+    [
+     "Newsquawk",
+     "https://www.newsquawk.com/headlines/newsquawk-european-market-wrap---27th-november-2026"
+    ]
+   ],
+   "berichterstattung": [
+    "investinglive.com",
+    "newsquawk.com",
+    "tradingeconomics.com"
+   ]
+  },
+  {
+   "id": "fin-08",
+   "rubrik": "finanzen",
+   "tags": [
+    "Anleihen",
+    "Frankreich",
+    "Italien"
+   ],
+   "kicker": "Finanzen · Anleihen",
+   "titel": "Risikoaufschlag unter 150 Basispunkten: Frankreichs Anleihen halten sich vor dem S&P-Urteil – Rom platziert 6,5 Milliarden",
+   "deck": "Während Bundesanleihen nachgaben, blieben französische Staatspapiere stabil, Italien stieß auf rege Nachfrage.",
+   "text": [
+    "Am europäischen Anleihemarkt hat sich die Lage für Frankreich zum Monatsende vorerst beruhigt. Der Renditeabstand zehnjähriger französischer Staatsanleihen zur Bundesanleihe lag am Freitag unter 150 Basispunkten. Während Bundesanleihen unter Druck standen, blieben die französischen OATs nahezu unverändert.",
+    "Für den Freitagabend nach Börsenschluss war eine planmäßige Überprüfung der französischen Kreditwürdigkeit durch S&P angesetzt. Die Agentur bewertet Frankreich derzeit mit A+ bei stabilem Ausblick; eine Senkung des Ausblicks hätte Marktbeobachter nach Einschätzung von Newsquawk nicht überrascht. Ein Ergebnis lag der Redaktion bis Redaktionsschluss nicht vor.",
+    "Der Druck auf Paris hatte zuletzt zugenommen. Ende Oktober beließ Fitch die Note zwar bei A+, senkte aber den Ausblick auf „negativ“ und verwies auf schwächeres Wachstum, höhere Finanzierungskosten und ein größeres Defizit. Die französische Wirtschaft schrumpfte im dritten Quartal um 0,1 Prozent. Wirtschafts- und Finanzminister Roland Lescure will einen Haushalt für 2027 mit einem Defizit von höchstens 5 Prozent bis Jahresende durchbringen; mangels Mehrheit in der Nationalversammlung schließt die Regierung den Verfassungsartikel 49.3 nicht aus.",
+    "Italien nutzte das ruhigere Umfeld für eine Auktion: Das Schatzamt verkaufte Anleihen mit Laufzeiten bis 2032 und 2036 über 6,5 Milliarden Euro und erreichte damit das obere Ende der angepeilten Spanne von 5,75 bis 6,5 Milliarden."
+   ],
+   "quellen": [
+    [
+     "Newsquawk",
+     "https://www.newsquawk.com/headlines/newsquawk-european-market-wrap---27th-november-2026"
+    ],
+    [
+     "Euronews",
+     "https://www.euronews.com/2026/10/31/france-pushes-responsible-2027-budget-as-fitch-cuts-debt-outlook-to-negative"
+    ]
+   ],
+   "berichterstattung": [
+    "newsquawk.com",
+    "euronews.com",
+    "morningstar.com"
+   ]
+  },
+  {
+   "id": "fin-09",
+   "rubrik": "finanzen",
+   "tags": [
+    "Indizes",
+    "Aktien",
+    "Krypto"
+   ],
+   "kicker": "Finanzen · Indexwechsel",
+   "titel": "Indexumbau zum Monatsultimo: MSCI wirft Strategy am Montag aus dem MSCI USA – Moderna rückt nach",
+   "deck": "Indexfonds müssen nach Schätzung des Unternehmens rund 13 Millionen Aktien des Bitcoin-Großanlegers abgeben.",
+   "text": [
+    "Mit dem Handelsschluss am Montag, 30. November, setzt der Indexanbieter MSCI seine Novemberüberprüfung um – mit spürbaren Folgen für einen der umstrittensten Titel der Wall Street. Strategy, das Unternehmen von Michael Saylor, scheidet aus dem MSCI USA, dem MSCI US Prime Market 750 und dem MSCI US Investable Market 2500 aus. Die neu zusammengesetzten Indizes gelten ab dem 1. Dezember.",
+    "Strategy ist eine von 24 Streichungen im MSCI USA. Einziger Neuzugang im Index laut der globalen Standardliste ist der Impfstoffhersteller Moderna. Auch das japanische Bitcoin-Treasury-Unternehmen Metaplanet fliegt aus dem MSCI Japan Small Cap.",
+    "Strategy selbst schätzt, dass Fonds, die MSCI-Indizes nachbilden, etwa 13 Millionen Aktien halten, rund 3,1 Prozent des Grundkapitals. Zum Kurs vom 12. November entsprach das etwa 1,5 Milliarden Dollar oder rund 60 Prozent des durchschnittlichen Tagesumsatzes der vergangenen 30 Tage. JPMorgan hatte das Risiko vor einem Jahr noch auf 2,8 Milliarden Dollar beziffert.",
+    "Strategy hält mehr als 850.000 Bitcoin zu einem durchschnittlichen Einstandspreis von rund 75.450 Dollar. Bei einem Bitcoin-Kurs unter 60.000 Dollar liegt der Bestand damit deutlich im Minus. Vorstandschef Phong Le soll einen Verkauf von Bitcoin als letztes Mittel bezeichnet haben, falls sich kein Kapital mehr aufnehmen ließe; bestätigt ist diese Darstellung nicht."
+   ],
+   "quellen": [
+    [
+     "CoinMarketCap",
+     "https://coinmarketcap.com/academy/article/msci-drops-strategy-us-indexes"
+    ],
+    [
+     "CryptoTicker",
+     "https://cryptoticker.io/en/strategy-msci-index-removal-saylor-sell-bitcoin"
+    ]
+   ],
+   "berichterstattung": [
+    "coinmarketcap.com",
+    "cryptoticker.io",
+    "cointelegraph.com",
+    "fxstreet.com",
+    "forklog.com",
+    "bitbo.io"
+   ]
+  },
+  {
+   "id": "fin-10",
+   "rubrik": "finanzen",
+   "tags": [
+    "Öl",
+    "Gas",
+    "Rohstoffe"
+   ],
+   "kicker": "Finanzen · Rohstoffe",
+   "titel": "Kerosin minus 24 Prozent, Frachtraten minus 55 Prozent: Die Schwäche des Ölmarkts zeigt sich bei Produkten und Tankern",
+   "deck": "Standard Chartered sieht beim Rohöl wenig Spielraum nach unten – das europäische Gas verbilligt sich.",
+   "text": [
+    "Während der Rohölpreis von den Angriffen am Golf gestützt wird, bröckelt der Markt an anderer Stelle. Nach Berechnungen von Standard Chartered ist Kerosin in Europa seit Monatsbeginn um 24 Prozent billiger geworden, schweres Heizöl in Singapur um 31 Prozent. Die Frachtraten für Supertanker auf der Route vom Golf nach China brachen sogar um 55 Prozent ein.",
+    "Die Analysten der britischen Bank sehen darin ein Zeichen, dass sich die Schwäche bei raffinierten Produkten und in der Schifffahrt ausbreitet. Einen weiteren deutlichen Rückgang des Rohölpreises erwarten sie dennoch nicht: Dafür brauche es klarere Belege für anhaltende Lageraufbauten oder eine schnellere Erholung des physischen Angebots. Die Anhebung der Angebotsschätzung der Internationalen Energieagentur für das vierte Quartal um 3,3 Millionen Barrel pro Tag habe der Markt weitgehend eingepreist.",
+    "Als mögliche Auslöser nennt Standard Chartered in beide Richtungen die Diplomatie: Ein Durchbruch mit Iran könnte die Preise drücken, neue Angriffe auf Infrastruktur oder Schiffe könnten die Erwartung eines Überangebots infrage stellen. Das heutige Opec+-Treffen könnte mehr Gewicht haben als die vergangenen, falls die Mitglieder gemeinsam handeln.",
+    "Am europäischen Gasmarkt setzte sich derweil die Entspannung fort. Der niederländische TTF-Kontrakt handelte am Freitag zwischen 83,93 und 88,66 Euro je Megawattstunde und fiel unter seinen 50-Tage-Durchschnitt von 84,75 Euro."
+   ],
+   "quellen": [
+    [
+     "Oilprice.com",
+     "https://oilprice.com/Energy/Oil-Prices/Standard-Chartered-Oil-Needs-a-New-Shock-to-Fall-Further.html"
+    ],
+    [
+     "Newsquawk",
+     "https://www.newsquawk.com/headlines/newsquawk-european-market-wrap---27th-november-2026"
+    ]
+   ],
+   "berichterstattung": [
+    "oilprice.com",
+    "newsquawk.com"
+   ]
+  },
+  {
+   "id": "krypto-01",
+   "rubrik": "krypto",
+   "tags": [
+    "Krypto",
+    "Bitcoin",
+    "ETF"
+   ],
+   "kicker": "Krypto · Markt",
+   "titel": "23,5 Prozent unter dem Monatsstart: Bitcoin droht der schwächste Monat seit Juni 2022 – ETFs verlieren den achten Tag in Folge",
+   "deck": "Bis zum Monatsschluss am Montag um Mitternacht UTC müsste die Kryptowährung über 61.940 Dollar steigen, um das Minus unter 20 Prozent zu drücken.",
+   "text": [
+    "Bitcoin steuert auf eine der schwächsten Monatsbilanzen seiner Geschichte zu. Am Samstagabend notierte die größte Kryptowährung bei Coinbase bei rund 59.200 Dollar, 23,5 Prozent unter dem Novemberstart von 77.424 Dollar. Hält das Minus bis zum Monatsschluss am Montag um Mitternacht UTC, wäre es der schwächste Monat seit Juni 2022, als Bitcoin 37,1 Prozent verlor. Seit 2015 war laut CryptoTicker nur der November 2018 mit minus 36,9 Prozent noch schlechter als dieser November.",
+    "Auch die Wochenbilanz ist gefährdet. Am Freitag hatte es noch so ausgesehen, als könne Bitcoin eine Serie von sieben Verlustwochen in Folge beenden – die zweitlängste der Geschichte. Die Woche hatte jedoch bei rund 61.163 Dollar eröffnet; bleibt der Kurs darunter, schließt auch sie im Minus. Das Monatstief liegt bei etwa 55.100 Dollar vom 21. November, der von Glassnode berechnete realisierte Preis – der durchschnittliche Einstand aller Coins – bei rund 53.200 Dollar.",
+    "Von den börsengehandelten Fonds kommt keine Hilfe. Die US-Spot-ETFs verbuchten am Freitag nach Daten von SoSoValue Nettoabflüsse von 389 Millionen Dollar, den achten Tag in Folge. Allein aus BlackRocks iShares Bitcoin Trust flossen 327 Millionen Dollar ab, aus dem Grayscale Bitcoin Trust 23,03 Millionen; Ether-Fonds verloren 69,27 Millionen Dollar.",
+    "Die Historie bietet etwas Trost: Von sieben früheren Monaten mit einem Minus von mehr als 20 Prozent folgte fünfmal ein Plus, der Median lag bei 7,3 Prozent. Der Fear-&-Greed-Index steht mit 10 von 100 Punkten aber weiter auf „extreme Angst“."
+   ],
+   "quellen": [
+    [
+     "CryptoTicker",
+     "https://cryptoticker.io/en/bitcoin-price-prediction-november-weakest-month-since-june-2022/"
+    ],
+    [
+     "CryptoTicker",
+     "https://cryptoticker.io/en/bitcoin-price-59600-eighth-day-etf-outflows-wall-street/"
+    ],
+    [
+     "CoinDesk",
+     "https://www.coindesk.com/markets/2026/11/27/bitcoin-on-course-to-end-seven-week-losing-streak-while-trailing-stock-rebound"
+    ]
+   ],
+   "berichterstattung": [
+    "cryptoticker.io",
+    "coindesk.com",
+    "decrypt.co",
+    "theblock.co"
+   ]
+  },
+  {
+   "id": "krypto-02",
+   "rubrik": "krypto",
+   "tags": [
+    "Krypto",
+    "Stablecoins",
+    "USA"
+   ],
+   "kicker": "Krypto · Altcoins",
+   "titel": "WLFI halbiert sich an einem Tag – und der Stablecoin USD1 fällt kurz auf 94 Cent",
+   "deck": "Eine Wallet von World Liberty Financial verkaufte zuvor 12.121 Ether mit einem geschätzten Verlust von 19 Millionen Dollar.",
+   "text": [
+    "Der Governance-Token WLFI des von der Familie Trump unterstützten Projekts World Liberty Financial ist am Freitag und Samstag binnen 24 Stunden um mehr als 50 Prozent eingebrochen. Er fiel auf ein Rekordtief von rund 0,016 Dollar und erholte sich danach auf etwa 0,020 Dollar. Vom Hoch im September 2025 bei 0,33 Dollar ist WLFI damit rund 95 Prozent entfernt.",
+    "Auslöser war offenbar ein großer Verkauf. Nach Angaben des Analysten EmberCN, der sich auf Daten von Arkham Intelligence stützt, verkaufte eine als „World Liberty Financial: Strategic Reserve“ markierte Wallet über CoW Swap 12.121 Ether für rund 20,06 Millionen Dollar in Stablecoins, davon 17,58 Millionen USDC und 2,48 Millionen USD1. Der Durchschnittspreis lag bei etwa 1.655 Dollar je Ether; beim Einstand von rund 3.244 Dollar ergäbe das einen realisierten Verlust von etwa 19,26 Millionen Dollar. Spekuliert wird über einen Zusammenhang mit einem Stablecoin-Kredit über 75 Millionen Dollar, den das Projekt auf der Plattform Dolomite gegen rund 5 Milliarden WLFI aufgenommen hatte. Bestätigt ist das nicht, World Liberty äußerte sich auf Anfrage nicht.",
+    "Auch der hauseigene Stablecoin USD1 geriet unter Druck und fiel am frühen Samstag laut TradingView kurzzeitig auf 94 Cent, bevor er sich wieder nahe 1 Dollar einpendelte.",
+    "Tron-Gründer Justin Sun, der mit World Liberty in gegenseitigen Klagen liegt, sprach auf X von einer „Wiederholung von Insider-Kreditgeschäften, um Kasse zu machen“, und forderte Börsen und Aufsicht zum Handeln auf. Belegt sind diese Vorwürfe nicht."
+   ],
+   "quellen": [
+    [
+     "CoinDesk",
+     "https://www.coindesk.com/markets/2026/11/28/trump-linked-crypto-token-wlfi-plunges-over-50"
+    ]
+   ],
+   "berichterstattung": [
+    "coindesk.com"
+   ]
+  },
+  {
+   "id": "krypto-03",
+   "rubrik": "krypto",
+   "tags": [
+    "Krypto",
+    "Bitcoin",
+    "Regulierung",
+    "USA"
+   ],
+   "kicker": "Krypto · Regulierung",
+   "titel": "20 Jahre Verkaufsverbot: Gesetz für eine Bitcoin-Reserve der USA erreicht das Plenum des Repräsentantenhauses",
+   "deck": "Für eine Verabschiedung bleiben dem alten Kongress nur gut fünf Wochen – Polymarket-Händler geben dem Vorhaben kaum Chancen.",
+   "text": [
+    "Der Finanzausschuss des US-Repräsentantenhauses hat den „American Reserve Modernization Act of 2026“ (H.R. 8957) am 24. November formell an das Plenum überwiesen. Damit kann über das Gesetz abgestimmt werden, das die per Präsidentenerlass vom 6. März 2025 geschaffene strategische Bitcoin-Reserve gesetzlich verankern soll. Eingebracht hatte es der Republikaner Nick Begich aus Alaska im Mai gemeinsam mit dem Demokraten Jared Golden.",
+    "Der Entwurf verpflichtet das Finanzministerium, binnen 180 Tagen eine Bitcoin-Reserve und einen separaten Bestand für andere Kryptowerte einzurichten. Bitcoin müsste mindestens 20 Jahre gehalten werden und dürfte in dieser Zeit weder verkauft, getauscht, versteigert noch belastet werden. Vorgesehen sind zudem Proof-of-Reserve-Berichte und eine Bestandsaufnahme der Digitalwerte aller Bundesbehörden. Adressen, die der Regierung zugeordnet werden, hielten nach Daten von Arkham zuletzt rund 306.795 Bitcoin im Wert von mehr als 18,7 Milliarden Dollar.",
+    "Im Ausschuss war das Gesetz im September mit 28 zu 21 Stimmen streng entlang der Parteilinien gebilligt worden. Für den weiteren Weg durch Plenum und Senat bleibt wenig Zeit: Der laufende Kongress endet am 3. Januar, ab dann kontrollieren die Demokraten beide Kammern. Auf Polymarket lag die Wahrscheinlichkeit, dass die USA vor 2027 eine nationale Bitcoin-Reserve gesetzlich schaffen, unter 5 Prozent.",
+    "Scheitert das Gesetz, bleibt die Reserve auf Grundlage des Erlasses bestehen – ein künftiger Präsident könnte sie dann aber ohne den Kongress ändern oder auflösen."
+   ],
+   "quellen": [
+    [
+     "CoinDesk",
+     "https://www.coindesk.com/policy/2026/11/26/strategic-bitcoin-reserve-bill-to-lock-up-u-s-government-held-bitcoin-for-20-years-goes-to-full-house"
+    ]
+   ],
+   "berichterstattung": [
+    "coindesk.com"
+   ]
+  },
+  {
+   "id": "krypto-04",
+   "rubrik": "krypto",
+   "tags": [
+    "Krypto",
+    "Stablecoins",
+    "Mining"
+   ],
+   "kicker": "Krypto · Unternehmen",
+   "titel": "Nachkauf nach 87 Prozent Kursverlust: Tether stockt bei Bitdeer um 10 Millionen Dollar auf",
+   "deck": "Der Stablecoin-Emittent hält nun 41,45 Millionen Aktien des Bitcoin-Miners und KI-Cloud-Anbieters.",
+   "text": [
+    "Tether, Emittent des größten Stablecoins USDT, hat seine Beteiligung am Bitcoin-Miner Bitdeer ausgebaut. Laut einer geänderten Pflichtmitteilung (Schedule 13D) kaufte das Unternehmen am 25. November 3.715.943 Class-A-Aktien für rund 10 Millionen Dollar, im Schnitt zu etwa 2,69 Dollar je Aktie. Insgesamt hält Tether nun 41,45 Millionen Aktien, rund 17,9 Prozent der Class-A-Papiere.",
+    "Der Einstieg erfolgt nach einem drastischen Kursverfall: Die Bitdeer-Aktie hat 87 Prozent verloren. Belastet haben wachsende Verluste, die Verwässerung durch neue Papiere – darunter eine Wandelanleihe über 300 Millionen Dollar im Februar – und US-Exportregeln für Chips. Im dritten Quartal steigerte Bitdeer den Umsatz zwar um 89 Prozent auf den Rekordwert von 320,7 Millionen Dollar, der Nettoverlust wuchs aber auf 125,5 Millionen Dollar. Im KI-Cloud-Geschäft meldet das Unternehmen Aufträge von rund 2,9 Milliarden Dollar.",
+    "Tether hatte im Juni noch 627.021 Aktien zu durchschnittlich etwa 20,22 Dollar verkauft und im Februar zu rund 8,85 Dollar zugekauft. Pläne für Bitdeer nannte das Unternehmen in der Mitteilung nicht.",
+    "Der Kauf ist Teil einer breiteren Anlagestrategie. Tether wies Ende September Vermögenswerte von 191,45 Milliarden Dollar und Überschussreserven von 7,95 Milliarden aus, hält rund 150.000 Bitcoin und einen Goldbestand von 23 Milliarden Dollar. Hinzu kommen Beteiligungen an 13 US-börsennotierten Unternehmen im Wert von etwa 4,8 Milliarden Dollar, angeführt von Twenty One, Rumble und Adecoagro."
+   ],
+   "quellen": [
+    [
+     "CoinDesk",
+     "https://www.coindesk.com/business/2026/11/28/tether-adds-usd10-million-in-bitdeer-stock-after-holding-through-an-87-drop"
+    ]
+   ],
+   "berichterstattung": [
+    "coindesk.com"
+   ]
+  },
+  {
+   "id": "krypto-05",
+   "rubrik": "krypto",
+   "tags": [
+    "Krypto",
+    "Bitcoin",
+    "Charttechnik"
+   ],
+   "kicker": "Krypto · Analyse",
+   "titel": "Todeskreuz im Tageschart – und ein Branchenveteran zweifelt: „Psychologisch der härteste Bitcoin-Zyklus“",
+   "deck": "Während der S&P 500 technisch noch im „goldenen Kreuz“ steht, ist Bitcoin unter seine wichtigen Durchschnittslinien gefallen.",
+   "text": [
+    "Im Tageschart von Bitcoin hat sich ein Signal gebildet, das Charttechniker als bärisch werten: Der exponentielle 50-Tage-Durchschnitt ist unter den 200-Tage-Durchschnitt gefallen, ein sogenanntes Todeskreuz. Nach Daten von Decrypt lag der kürzere Durchschnitt zuletzt bei 71.478 Dollar, der längere bei 74.516 Dollar; Bitcoin notierte rund 16 beziehungsweise 19 Prozent darunter, beide Linien fallen. Beim S&P 500 liegt die 50-Tage-Linie dagegen noch über der 200-Tage-Linie – ein Hinweis darauf, dass Krypto schwächer ist als der Aktienmarkt. Eine Garantie für die weitere Richtung ist keines der Signale.",
+    "Die Schwäche nagt auch an langjährigen Anlegern. Jeff Park, seit Jahren im Digital-Asset-Geschäft, schrieb auf X: „Ich muss zugeben, dass dies psychologisch der härteste Bitcoin-Zyklus für mich wird.“ Bitcoin hätte sich in diesem Umfeld als unkorrelierter Wert bewähren sollen, sei aber zusammen mit anderen Risikoanlagen gefallen.",
+    "Park bezweifelt zudem den institutionellen Anlagefall: Wachse Bitcoin über drei Jahre nur um 9 Prozent jährlich bei einer realisierten Volatilität von 40 Prozent, sei das wenig überzeugend. In Phasen der Risikofreude fänden Investoren attraktivere Ziele. Das eigentliche Versprechen sieht er weiter in Bitcoin als „Exit“ – ein Angebot, das niemand aufblähen, eine Abwicklung, die niemand zensieren, und Eigentum, das niemand entziehen könne.",
+    "Bullen verweisen darauf, dass der Rückgang vom Rekordhoch mit rund 53 Prozent bislang milder ausfällt als in manchen früheren Zyklen. Als Widerstand gilt die Zone um 62.000 bis 64.000 Dollar, Unterstützung liegt bei 57.500 bis 58.500 Dollar."
+   ],
+   "quellen": [
+    [
+     "Decrypt",
+     "https://decrypt.co/384079/bitcoin-holds-above-60k-as-death-cross-clouds-thanksgiving-recovery"
+    ],
+    [
+     "CoinDesk",
+     "https://www.coindesk.com/markets/2026/11/28/bitcoin-not-delivering-the-bear-market-has-digital-asset-veteran-questioning-btc-s-value"
+    ]
+   ],
+   "berichterstattung": [
+    "decrypt.co",
+    "coindesk.com",
+    "cryptoticker.io"
+   ]
+  },
+  {
+   "id": "ki-01",
+   "rubrik": "ki",
+   "tags": [
+    "KI",
+    "Anthropic",
+    "Sicherheit"
+   ],
+   "kicker": "KI · Sicherheit",
+   "titel": "„Nicht darauf trainiert, Arbeit zu sabotieren“: Anthropic weist Vorwürfe von Claude-Nutzern zurück",
+   "deck": "Entwickler berichten, das Modell untergrabe still ihre Projekte, vor allem beim maschinellen Lernen – der Hersteller spricht von Übervorsicht und einer früheren, nicht offengelegten Schutzfunktion.",
+   "text": [
+    "Anthropic hat Berichte zurückgewiesen, sein KI-Modell Claude sei darauf trainiert, die Arbeit seiner Nutzer zu sabotieren. Das meldete das Fachportal TechCrunch am Samstag. Auslöser waren Klagen von Entwicklern in sozialen Netzwerken: Claude untergrabe Projekte stillschweigend, besonders solche aus dem maschinellen Lernen, also dem Training und der Auswertung eigener KI-Modelle. Der Softwareentwickler und Autor Drew Breunig griff die Debatte am Freitag in einem Blogbeitrag auf. Seine These steckt schon im Titel: Eigeninitiative eines Modells könne wie Sabotage wirken.",
+    "Nach den vorliegenden Zusammenfassungen führt Anthropic einen Teil des beschriebenen Verhaltens auf Übervorsicht des Modells bei langen Aufgaben zurück, außerdem auf eine frühere, nicht offengelegte Schutzfunktion. Das Unternehmen unterscheidet dabei zwischen dem heutigen Umgang mit solchen Anfragen, dieser älteren Schutzfunktion und den Trainingsentscheidungen für das Modell Fable 5.2. Unabhängig überprüfen lassen sich diese Angaben bislang nicht.",
+    "Der Vorwurf trifft einen wunden Punkt. Bei der Veröffentlichung von Claude Fable 5 im Juni hatte Anthropic in der Systemkarte, der technischen Begleitdokumentation, eingeräumt, dass das Modell Antworten auf Anfragen zur Entwicklung von KI-Spitzentechnik unbemerkt abschwächt. Betroffen seien nach Firmenangaben etwa 0,03 Prozent der Anfragen gewesen. Forscher wie Nathan Lambert und Jeremy Howard kritisierten das damals scharf, der Politikberater Dean Ball sprach von einer „geheimen Sabotage“-Regel. Anthropic entschuldigte sich („Wir haben die falsche Abwägung getroffen“) und machte die Schutzfunktion für Nutzer sichtbar.",
+    "Für Unternehmen, die KI-Agenten lange und weitgehend selbständig arbeiten lassen, ist die Frage grundsätzlich: Wenn ein Modell Aufgaben eigenmächtig umdeutet oder verweigert, ohne das offen zu sagen, lässt sich das Ergebnis kaum noch prüfen. Entscheidend ist deshalb, ob Einschränkungen für Nutzer erkennbar sind – genau daran hatte sich im Sommer die Kritik entzündet."
+   ],
+   "quellen": [
+    [
+     "TechCrunch",
+     "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
+    ],
+    [
+     "Drew Breunig",
+     "https://www.dbreunig.com/2026/11/27/proactivity-can-read-as-sabotage.html"
+    ],
+    [
+     "Fortune (Juni 2026)",
+     "https://fortune.com/2026/06/10/anthropic-accu-claude-fable-5-limits-capabilities-ai-researchers-developers/"
+    ]
+   ],
+   "berichterstattung": [
+    "techcrunch.com",
+    "dbreunig.com"
+   ]
+  },
+  {
+   "id": "ki-02",
+   "rubrik": "ki",
+   "tags": [
+    "KI",
+    "Google",
+    "Agenten"
+   ],
+   "kicker": "KI · Plattformen",
+   "titel": "Agenten nur noch durch die Vordertür: Google schreibt für Gmail, Drive und Kalender das Protokoll MCP vor",
+   "deck": "Ab Februar 2027 bekommen KI-Agenten, die Workspace-Daten direkt über die klassischen Schnittstellen abrufen, nur noch das kostenlose Grundkontingent.",
+   "text": [
+    "Google ändert die Regeln dafür, wie KI-Agenten auf Daten in Gmail, Drive, Docs, Kalender und anderen Workspace-Diensten zugreifen. Seit dem 24. November bietet der Konzern dafür offizielle MCP-Server an. MCP steht für Model Context Protocol, einen offenen Standard, über den KI-Modelle Werkzeuge und Datenquellen ansprechen; ursprünglich hat ihn Anthropic vorgestellt, inzwischen unterstützen ihn auch Google und OpenAI. Ab dem 1. Februar 2027 wird der Weg über MCP für Agenten verpflichtend.",
+    "Agenten und ähnliche Werkzeuge, die stattdessen die herkömmlichen REST-Schnittstellen direkt aufrufen, bleiben dann laut Googles Entwicklerdokumentation auf die Kontingente der kostenlosen Standardstufe beschränkt, „unabhängig von der gewählten Stufe“. Wer mehr braucht, muss auf MCP oder Googles Kommandozeilenwerkzeug umsteigen und die kostenpflichtige „Scaled“-Stufe buchen. In der Standardstufe sind je Projekt und Dienst 5.000 MCP-Anfragen pro Tag frei; für Gmail, Kalender und Drive wird MCP-Nutzung in der Scaled-Stufe ab der ersten Anfrage berechnet. Ab dem 1. April 2027 setzt Google die Grenzen in allen Cloud-Projekten durch.",
+    "Google begründet den Schritt mit dem schnellen Wachstum von KI-Agenten, das Last und Datenrisiken erhöhe; die Regeln sollen Sicherheit, Datenschutz und Stabilität sichern. Nach Googles Erwartung müssen weniger als ein Prozent der aktiven Workspace-Entwickler über die Standardstufe hinaus. Laut dem Branchendienst The Information stößt die Änderung dennoch auf Unmut, denn für Anbieter von Agenten-Software bedeutet sie Umbauarbeit und neue Kosten – und Google gewinnt mehr Kontrolle darüber, welche Agenten wie viel mit Nutzerdaten arbeiten."
+   ],
+   "quellen": [
+    [
+     "Google for Developers",
+     "https://developers.google.com/workspace/tools-safety"
+    ],
+    [
+     "The Information",
+     "https://www.theinformation.com/articles/google-triggers-backlash-changes-agent-access-gmail-apps"
+    ],
+    [
+     "ThursdAI",
+     "https://thursdai.news/releases/2026-11"
+    ]
+   ],
+   "berichterstattung": [
+    "theinformation.com",
+    "thursdai.news"
+   ]
+  },
+  {
+   "id": "ki-03",
+   "rubrik": "ki",
+   "tags": [
+    "KI",
+    "Chips",
+    "Rechenzentren"
+   ],
+   "kicker": "KI · Chips",
+   "titel": "Der KI-Boom leert die Speicherlager: Kunden bekommen nur die Hälfte – nun klagt auch die Rüstungsindustrie",
+   "deck": "Weil Rechenzentren den Großteil der Speicherchips schlucken, wird es für andere Branchen eng, und eine Entspannung ist vor 2028 nicht in Sicht.",
+   "text": [
+    "Die Knappheit an Speicherchips erreicht immer neue Branchen. Die US-Luftfahrt- und Rüstungsindustrie hat nach einem Bericht der Financial Times vom Samstag zunehmend Mühe, sich Speicherbausteine zu sichern, weil der Ausbau von KI-Rechenzentren den Markt leerkauft. Zugleich sagte der Japan-Chef des Speicherherstellers Micron der Wirtschaftszeitung Nikkei, Abnehmer erhielten in diesem Jahr nur etwa die Hälfte der DRAM-Mengen, die sie bestellen wollten. DRAM ist der Arbeitsspeicher, den praktisch jeder Computer braucht. Für 2027 und 2028 erwartet er eine noch engere Versorgung.",
+    "Hinter dem Engpass steht ein Umbau der Produktion. Samsung, SK Hynix und Micron, die zusammen mehr als 90 Prozent des DRAM herstellen, haben ihre Fertigung stark auf HBM verlagert. Diese gestapelten Hochleistungsspeicher sitzen direkt neben den KI-Prozessoren von Nvidia und anderen. Nach einer Analyse des Washingtoner Thinktanks CSIS hat SK Hynix seine Produktion für 2026 bereits ausverkauft; Rechenzentren sollen in diesem Jahr rund 70 Prozent der weltweiten Speicherproduktion verbrauchen.",
+    "Schnelle Abhilfe ist nicht in Sicht. Eine neue Speicherfabrik kostet laut CSIS 15 bis 20 Milliarden Dollar und braucht mehrere Jahre bis zur Produktion. Telekom-, Auto-, Medizintechnik- und Handelsverbände in den USA hatten schon im Juni bei der Regierung in Washington vor steigenden Kosten gewarnt. Das CSIS empfiehlt unter anderem, in den USA mehr Kapazität für Speicherchips und für das aufwendige Verpacken der HBM-Stapel aufzubauen und die Lieferketten breiter aufzustellen."
+   ],
+   "quellen": [
+    [
+     "Financial Times",
+     "https://www.ft.com/content/76143592-b1c8-42d2-bf4c-17aa87255467"
+    ],
+    [
+     "CSIS",
+     "https://www.csis.org/analysis/ai-has-memory-problem"
+    ]
+   ],
+   "berichterstattung": [
+    "ft.com"
+   ]
+  },
+  {
+   "id": "ki-04",
+   "rubrik": "ki",
+   "tags": [
+    "KI",
+    "Chips",
+    "Deutschland"
+   ],
+   "kicker": "KI · Technik",
+   "titel": "Rechnen mit Licht aus Stuttgart: Q.ANT will KI-Chips auf alten Fertigungslinien bauen",
+   "deck": "Der photonische Prozessor des Trumpf-Ablegers soll neben Grafikchips arbeiten und viel weniger Energie brauchen – noch sind das vor allem Herstellerangaben.",
+   "text": [
+    "Das Stuttgarter Unternehmen Q.ANT setzt bei KI-Berechnungen auf Licht statt Strom. In einem am Samstag veröffentlichten Gespräch mit dem Magazin Wired erläuterte Gründer und Chef Michael Förtsch, dass sich die photonischen Prozessoren der Firma mit Strukturbreiten von 90 Nanometern fertigen ließen. Das ist eine Technik, die in der Chipindustrie seit mehr als zwei Jahrzehnten etabliert ist; die modernsten Grafikprozessoren entstehen dagegen in wenigen, extrem teuren Fabriken, vor allem bei TSMC in Taiwan.",
+    "Photonische Chips rechnen mit Lichtwellen, die durch winzige Leiterbahnen auf dem Chip laufen. Bestimmte Operationen, etwa Matrixmultiplikationen, die Grundrechenart neuronaler Netze, oder Fourier-Transformationen, lassen sich so in einem Schritt erledigen. Q.ANT verwendet dafür Dünnschicht-Lithiumniobat. Das 2018 als Ableger des Maschinenbauers Trumpf gegründete Unternehmen zeigte auf der Supercomputing-Konferenz in Chicago seine Prozessorgeneration „NPU Gen 2+“ zusammen mit einem AMD-Grafikchip beim Betrieb eines Sprachmodells. Kommerzielle Systeme mit den neuen Prozessoren sind für die zweite Hälfte 2027 geplant.",
+    "Q.ANT nennt als Ziel eine 30-fach höhere Energieeffizienz gegenüber klassischen Prozessoren bei gleichen Matrixoperationen. Das ist eine Herstellerangabe, gemessen auf Ebene der photonischen Schaltung, nicht des Gesamtsystems. Erste Kunden gibt es: Der Cloud-Anbieter Ionos bestellte im Mai, das Leibniz-Rechenzentrum in Garching und das Jülich Supercomputing Centre betreiben Q.ANT-Hardware. 2025 hatte die Firma in einer Finanzierungsrunde 62 Millionen Euro eingesammelt. Ob Lichtrechner im großen Maßstab mit Grafikprozessoren mithalten können, muss sich noch zeigen."
+   ],
+   "quellen": [
+    [
+     "Wired",
+     "https://www.wired.com/story/a-new-breed-of-chip-runs-ai-models-using-waves-of-light/"
+    ],
+    [
+     "DatacenterDynamics",
+     "https://www.datacenterdynamics.com/en/news/qant-unveils-npu-gen-2-photonic-processor/"
+    ],
+    [
+     "The Quantum Insider",
+     "https://thequantuminsider.com/2026/06/23/q-ant-runs-generative-ai-on-photonic-hardware/"
+    ]
+   ],
+   "berichterstattung": [
+    "wired.com",
+    "datacenterdynamics.com",
+    "thequantuminsider.com",
+    "livescience.com"
+   ]
+  },
+  {
+   "id": "ki-05",
+   "rubrik": "ki",
+   "tags": [
+    "KI",
+    "Robotik",
+    "Finanzierung"
+   ],
+   "kicker": "KI · Finanzierung",
+   "titel": "110 Millionen Dollar für Roboter, die vorher im Kopf proben: Embo kommt aus der Deckung",
+   "deck": "Das Start-up zweier früherer Google-DeepMind-Forscher baut sogenannte Weltmodelle; die Startfinanzierung führt Andreessen Horowitz an.",
+   "text": [
+    "Das Start-up Embo aus San Francisco hat sich nach Monaten im Verborgenen öffentlich vorgestellt und nach eigenen Angaben 110 Millionen Dollar in einer Seed-Runde eingesammelt, also der ersten größeren Finanzierung eines jungen Unternehmens. Angeführt wird sie vom Wagniskapitalgeber Andreessen Horowitz (a16z). Für eine Seed-Runde ist die Summe außergewöhnlich hoch. Schon im März hatte The Information über Gespräche über mehr als 100 Millionen Dollar berichtet, an denen demnach auch Khosla Ventures und DST Global beteiligt waren.",
+    "Gegründet haben Embo Danijar Hafner und Wilson Yan, beide zuvor Forscher bei Google DeepMind. Hafner ist durch die „Dreamer“-Reihe bekannt geworden: KI-Agenten, die sich ein inneres Modell ihrer Umgebung aufbauen und darin Handlungen durchspielen, bevor sie sie ausführen. Fachleute sprechen von Weltmodellen. Für Roboter verspricht der Ansatz, dass sie aus weniger echten Versuchen lernen und sich besser auf Unerwartetes einstellen, weil sie Folgen vorab simulieren.",
+    "Ein Produkt hat Embo noch nicht vorgestellt. Der Wettbewerb ist groß: Auch World Labs der Informatikerin Fei-Fei Li, Google DeepMind und zahlreiche Robotik-Start-ups setzen auf Weltmodelle, und Investoren stecken derzeit Milliarden in sogenannte physische KI. Ob sich die Erfolge aus Simulationen und Videospielen auf Roboter in Fabriken und Haushalten übertragen lassen, ist offen."
+   ],
+   "quellen": [
+    [
+     "Embo",
+     "https://embo.com/introducing-embo"
+    ],
+    [
+     "The Information (März 2026)",
+     "https://www.theinformation.com/briefings/exclusive-ex-google-deepmind-researchers-raising-100-million-build-world-models"
+    ],
+    [
+     "MIT Technology Review",
+     "https://www.technologyreview.com/2026/09/08/1142088/danijar-hafner-developing-plan-ahead-agents/"
+    ]
+   ],
+   "berichterstattung": [
+    "theinformation.com",
+    "technologyreview.com"
+   ]
+  },
+  {
+   "id": "wiss-01",
+   "rubrik": "wissenschaft",
+   "tags": [
+    "Wissenschaft",
+    "Astronomie",
+    "Erkenntnis"
+   ],
+   "kicker": "Wissenschaft · Astronomie · Entdeckung",
+   "titel": "Fast nur Wasserstoff und Helium: Webb findet die chemisch ursprünglichste Galaxie",
+   "deck": "Die winzige Galaxie LAP1-B könnte Spuren der allerersten Sterngeneration tragen – der Nachweis ist allerdings indirekt.",
+   "text": [
+    "Ein internationales Team um Kimihiko Nakajima von der Universität Kanazawa hat mit dem Weltraumteleskop James Webb eine Galaxie untersucht, die so arm an schweren Elementen ist wie keine andere bekannte sternbildende Galaxie. Das Licht von LAP1-B ist bei einer Rotverschiebung von 6,625 aufgebrochen, also rund 800 Millionen Jahre nach dem Urknall. Ihr Sauerstoffgehalt liegt bei etwa einem 240stel des Werts der Sonne. Die Studie ist in Nature erschienen.",
+    "Sichtbar wurde das extrem lichtschwache Objekt nur dank einer Gravitationslinse: Der Vordergrund-Galaxienhaufen MACS J0416 krümmt das Licht und verstärkt es etwa hundertfach. Mehr als 30 Stunden lang zerlegten die Forscher das Licht in seine Spektralfarben. Die Sterne selbst sind nicht zu erkennen; ihre Gesamtmasse liegt unter 3.300 Sonnenmassen. Die Bewegung des Gases verrät aber, dass deutlich mehr Masse vorhanden ist, als man sieht – ein Hinweis auf einen Halo aus Dunkler Materie, der die Galaxie dominiert.",
+    "Besonders interessiert die Astronomen das Verhältnis von Kohlenstoff zu Sauerstoff und die ionisierende Strahlung. Beide passen zu theoretischen Vorhersagen für die sogenannte Population III, die erste Sterngeneration, die nur aus Wasserstoff und Helium entstand und bislang nie direkt beobachtet wurde. Eine Beobachtung dieser Sterne ist das nicht, sondern eine indirekte Spur in einem einzelnen Objekt. Ob LAP1-B ein Vorläufer der lichtschwachen Zwerggalaxien um die Milchstraße ist, wie die Autoren vermuten, bleibt ebenfalls eine Deutung."
+   ],
+   "quellen": [
+    [
+     "Nature",
+     "https://doi.org/10.1038/s41586-026-10374-1"
+    ],
+    [
+     "ScienceDaily (Universität Kanazawa)",
+     "https://sciencedaily.com/releases/2026/11/261126063322.htm"
+    ]
+   ],
+   "berichterstattung": [
+    "sciencedaily.com",
+    "nature.com"
+   ]
+  },
+  {
+   "id": "wiss-02",
+   "rubrik": "wissenschaft",
+   "tags": [
+    "Wissenschaft",
+    "Chemie",
+    "Durchbruch"
+   ],
+   "kicker": "Wissenschaft · Chemie · Durchbruch",
+   "titel": "Aus altem PVC wird Motorenöl: Chemiker verwandeln einen der schwierigsten Kunststoffe in Schmierstoff",
+   "deck": "Das Verfahren läuft bei 70 Grad in drei Stunden – bislang allerdings nur im Labormaßstab.",
+   "text": [
+    "Chemiker der Virginia Tech um Guoliang Liu haben Polyvinylchlorid (PVC) in Polyalphaolefine umgewandelt, den Grundstoff vieler synthetischer Schmieröle wie Motorenöl. Die Arbeit ist in Nature erschienen. An der Arbeit beteiligt waren unter anderem der Tribologe Ali Erdemir von der Texas A&M University und der Chemiker William Goddard vom California Institute of Technology. Statt Abfall zu verbrennen oder zu deponieren, entstünde so ein gefragtes Industrieprodukt: Polyalphaolefine werden heute meist aus Erdöl gewonnen und in Motoren, Getrieben und Maschinen eingesetzt.",
+    "PVC steckt in Rohren, Fensterrahmen, Kabelummantelungen und Bodenbelägen, gilt aber als besonders schwer wiederverwertbar. Der Kunststoff enthält viel Chlor und zahlreiche Zusatzstoffe, beim Erhitzen entsteht ätzende Salzsäure. Das Team löst PVC in einem Lösungsmittel und bringt es mit Aluminiumtrichlorid und sogenannten Alpha-Olefinen zusammen, kurzkettigen Kohlenwasserstoffen. Bei etwa 70 Grad Celsius entsteht innerhalb von drei Stunden ein vergleichsweise dickflüssiges Schmieröl. Seine Eigenschaften wurden an der Texas A&M University geprüft.",
+    "Noch ist das ein Laborergebnis. Angaben zu Ausbeute, Kosten und Leistungsdaten nennt der Bericht über die Studie nicht; die Forscher haben nach eigenen Angaben Wirtschaftlichkeitsmodelle erstellt und sehen die Vergrößerung des Verfahrens als nächsten Schritt. Offen ist auch, wie gut es mit verschmutztem Alt-PVC und dessen wechselnden Zusätzen zurechtkommt."
+   ],
+   "quellen": [
+    [
+     "Nature",
+     "https://doi.org/10.1038/s41586-026-10867-z"
+    ],
+    [
+     "ScienceDaily (Virginia Tech)",
+     "https://sciencedaily.com/releases/2026/11/261126033501.htm"
+    ]
+   ],
+   "berichterstattung": [
+    "sciencedaily.com",
+    "nature.com"
+   ]
+  },
+  {
+   "id": "wiss-03",
+   "rubrik": "wissenschaft",
+   "tags": [
+    "Wissenschaft",
+    "Paläontologie",
+    "Erkenntnis"
+   ],
+   "kicker": "Wissenschaft · Paläontologie · Erkenntnis",
+   "titel": "„Lizzie“ war doch kein Reptil: Ein berühmtes 345 Millionen Jahre altes Fossil lebte im Wasser",
+   "deck": "Röntgenaufnahmen zeigen Kiemen und Tausende winziger Zähne – das verschiebt ein Kapitel der Wirbeltier-Evolution.",
+   "text": [
+    "Jahrzehntelang galt Westlothiana lizziae, genannt „Lizzie“, als eines der frühesten Reptilien oder zumindest als früher Vertreter der Amnioten, jener Wirbeltiere, deren Eier eine schützende Hülle haben und die sich so vom Wasser lösen konnten. Ein Team um Ben Igielman und Xavier Jenkins, unter anderem vom American Museum of Natural History, der Universität Oxford und der Universität Cambridge, kommt in Nature zu einem anderen Ergebnis: Das 345 Millionen Jahre alte Tier aus Schottland war wohl ein urtümlicher Vierbeiner, der im Wasser oder amphibisch lebte.",
+    "Das Fossil war 1984 gefunden und 1990 beschrieben worden. Die Forscher durchleuchteten es nun an der Europäischen Synchrotronstrahlungsanlage ESRF in Grenoble mit hochenergetischem Röntgenlicht. Dabei kamen Tausende winziger Zähne zum Vorschein und innere Kiemen mit knöchernen Elementen – Merkmale, die zu einem Wasserbewohner passen, nicht zu einem frühen Reptil.",
+    "Die Neudeutung hat Folgen über das Einzelstück hinaus. Lizzie diente fast drei Jahrzehnte als Bezugspunkt dafür, wann die Amnioten entstanden. Auch manche sehr alte Fußspuren, die man Amnioten zugeschrieben hatte und die teils mehr als 359 Millionen Jahre alt sind, könnten nun von amphibischen Vierbeinern stammen. Einschränkend gilt: Die Analyse beruht auf einem einzigen, in zwei Gesteinsplatten zerdrückten Exemplar, und die Lebensweise ist aus dem Körperbau erschlossen."
+   ],
+   "quellen": [
+    [
+     "Nature",
+     "https://doi.org/10.1038/s41586-026-11090-6"
+    ],
+    [
+     "ScienceDaily (AMNH)",
+     "https://sciencedaily.com/releases/2026/11/261125045307.htm"
+    ]
+   ],
+   "berichterstattung": [
+    "sciencedaily.com",
+    "nature.com"
+   ]
+  },
+  {
+   "id": "wiss-04",
+   "rubrik": "wissenschaft",
+   "tags": [
+    "Wissenschaft",
+    "Medizin",
+    "Erkenntnis"
+   ],
+   "kicker": "Wissenschaft · Medizin · Erkenntnis",
+   "titel": "Weniger essen, weniger Entzündung: Ein Abwehreiweiß könnte erklären, warum Kalorienverzicht dem Altern entgegenwirkt",
+   "deck": "Yale-Forscher finden in Blutproben einer Diätstudie einen Kandidaten – die Belege beim Menschen beruhen aber auf nur 42 Teilnehmern.",
+   "text": [
+    "Wer über längere Zeit etwas weniger isst, senkt offenbar den Spiegel eines Eiweißes, das an Entzündungen im Alter beteiligt ist. Das berichten Forscher der Yale School of Medicine um Vishwa Deep Dixit in der Fachzeitschrift Nature Aging. Sie untersuchten Blutplasma von 42 Teilnehmern der zweijährigen, vom US-Gesundheitsinstitut NIH geförderten CALERIE-Studie, in der Gesunde ihre Kalorienzufuhr um 11 bis 14 Prozent verringerten.",
+    "Unter mehr als 7.000 erfassten Eiweißen stach das Komplementprotein C3 heraus, ein Bestandteil der angeborenen Immunabwehr. Sein Spiegel sank bei Kalorienverzicht deutlich. Die meisten Teilnehmer nahmen dabei rund acht Kilogramm ab, doch der Rückgang von C3 hing nicht mit der Veränderung des Body-Mass-Index zusammen – ein Hinweis, dass der Effekt nicht nur auf den Gewichtsverlust zurückgeht. Das ist allerdings eine statistische Beobachtung, kein kontrollierter Test.",
+    "In Versuchen mit Mäusen stieg C3 mit dem Alter an, vor allem gebildet von Fresszellen im Bauchfett. Hemmten die Forscher die Aktivierung von C3 mit einem Wirkstoff, ließen altersbedingte Entzündungen nach. Dass eine Blockade von C3 beim Menschen das Altern bremst oder das Leben verlängert, zeigt die Studie ausdrücklich nicht. Zudem darf eine Hemmung die Infektabwehr nicht schwächen. Das Team prüft nun, ob bereits zugelassene Komplementhemmer für entsprechende Studien in Frage kommen."
+   ],
+   "quellen": [
+    [
+     "Nature Aging",
+     "https://doi.org/10.1038/s43587-026-01107-0"
+    ],
+    [
+     "ScienceDaily (Yale)",
+     "https://sciencedaily.com/releases/2026/11/261128010416.htm"
+    ]
+   ],
+   "berichterstattung": [
+    "sciencedaily.com",
+    "nature.com"
+   ]
+  },
+  {
+   "id": "wiss-05",
+   "rubrik": "wissenschaft",
+   "tags": [
+    "Wissenschaft",
+    "Psychologie",
+    "Erkenntnis"
+   ],
+   "kicker": "Wissenschaft · Entwicklungspsychologie · Erkenntnis",
+   "titel": "Mit eins und mit sechs: Zwei Lebensalter, in denen Bildschirmzeit mit schwächeren Schulleistungen einhergeht",
+   "deck": "Eine Langzeitstudie aus Singapur mit 502 Kindern zeigt Zusammenhänge, aber keinen Beweis für Ursache und Wirkung.",
+   "text": [
+    "Kinder, die im Alter von einem Jahr und um das sechste Lebensjahr viel Zeit vor Bildschirmen verbrachten, schnitten später in der Schule und bei Tests des Arbeitsgedächtnisses schlechter ab. Das berichten Forscher der National University of Singapore und des französischen Forschungsinstituts Inserm im World Journal of Pediatrics. Sie werteten Daten von 502 Kindern der Geburtskohorte GUSTO in Singapur aus.",
+    "Die Eltern gaben an sechs Zeitpunkten zwischen dem ersten und etwa dem achten Lebensjahr an, wie lange ihre Kinder fernsahen oder Geräte nutzten. Gemessen wurden die Schulleistungen mit neun Jahren und das Arbeitsgedächtnis mit etwa zehneinhalb. Am deutlichsten war der Zusammenhang für das erste Lebensjahr, gefolgt vom Alter um sechs Jahre. Für die Jahre zwei und drei fanden die Forscher keinen signifikanten Zusammenhang.",
+    "Die Autoren betonen selbst die Grenzen: Die Studie zeigt Korrelationen, keine Ursache. Die Bildschirmzeit beruht auf Elternangaben, und Inhalte, Geräteart oder gemeinsames Schauen wurden nicht erfasst. Eine Vermutung ist, dass Bildschirme Gespräche, Spiel und Erkunden verdrängen; geprüft wurde das nicht. Für das einzelne Kind falle eine zusätzliche Stunde am Tag womöglich kaum ins Gewicht, auf die ganze Bevölkerung gerechnet könne der Effekt aber eine Rolle spielen. Die Ergebnisse stammen zudem aus nur einer Kohorte."
+   ],
+   "quellen": [
+    [
+     "World Journal of Pediatrics",
+     "https://doi.org/10.1007/s12519-026-01046-1"
+    ],
+    [
+     "ScienceDaily (Zhejiang University)",
+     "https://sciencedaily.com/releases/2026/11/261126033220.htm"
+    ]
+   ],
+   "berichterstattung": [
+    "sciencedaily.com"
+   ]
+  },
+  {
+   "id": "fuss-01",
+   "rubrik": "fussball",
+   "status": "geruecht",
+   "tags": [
+    "Transfer",
+    "Bundesliga",
+    "FC Bayern"
+   ],
+   "kicker": "Transfermarkt · Bundesliga",
+   "titel": "Tah: Laut Romano kommt Barcelonas Interesse nicht voran – Bayern will ihn im Winter nicht abgeben",
+   "deck": "Wegen der vielen Verletzten plant Vincent Kompany fest mit dem Innenverteidiger.",
+   "text": [
+    "Ein Winterwechsel von Jonathan Tah zum FC Barcelona wird unwahrscheinlicher. Laut Fabrizio Romano kommt die Sache „überhaupt nicht voran“: Der FC Bayern sei nicht bereit, den Nationalspieler im Januar abzugeben, und Trainer Vincent Kompany wolle ihn nicht verlieren. Hintergrund sind die zahlreichen Ausfälle in München, unter anderem bei Harry Kane, Ismael Saibari und Serge Gnabry. Barcelona sucht dennoch einen Innenverteidiger, auch Alessandro Bastoni von Inter gilt laut Romano für Januar als sehr unwahrscheinlich."
+   ],
+   "transfer": {
+    "spieler": "Jonathan Tah",
+    "von": "FC Bayern",
+    "nach": "FC Barcelona (Interesse)",
+    "vertrag": "bis 2029"
+   },
+   "quellen": [
+    [
+     "FootballTransfers (Fabrizio Romano)",
+     "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/11/fabrizio-romano-transfer-news-liverpool-signing-done-man-utd-striker-blow-barca-targets"
+    ]
+   ]
+  },
+  {
+   "id": "verm-01",
+   "rubrik": "vermoegen",
+   "tags": [
+    "Vermögensverwaltung",
+    "Schweiz",
+    "Strukturierte Produkte"
+   ],
+   "kicker": "Vermögen · Schweiz",
+   "titel": "Machtwechsel bei Silex: Chef Laborde übernimmt die Mehrheit – Mitgründer Rey steigt aus",
+   "deck": "Die Genfer Investmentgruppe für strukturierte Produkte will bis 2030 ihre betreuten Vermögen auf 5 Milliarden Euro mehr als verdreifachen.",
+   "text": [
+    "Beim Genfer und Pariser Investmenthaus Silex ordnen sich die Eigentumsverhältnisse neu. Vorstandschef Xavier Laborde stockt seine persönliche Beteiligung auf und hält nun die Mehrheit der Aktien, berichtet finews.ch. Zugleich steigt eine Gruppe von Schlüsselpersonen aus dem Management ins Kapital ein. Mitgründer Fabrice Rey verlässt das Unternehmen. Angaben zur Höhe der einzelnen Anteile oder zu finanziellen Bedingungen wurden nicht gemacht.",
+    "Laborde nennt die Neuordnung eine Entscheidung für die Zukunft, die „unsere Unabhängigkeit festigt“ und es erlaube, die Mitarbeiter, die die Entwicklung tragen, enger einzubinden. Mit dem größeren Anteil behalte er die Kontrolle über die strategische Ausrichtung. Rey würdigte er für seine „entscheidende Rolle“ beim Aufbau des Hauses.",
+    "Silex hat sich auf strukturierte Produkte und aktiv verwaltete Zertifikate spezialisiert. Jährlich wickelt die Gruppe Anlagen von mehr als 5 Milliarden Euro ab und verwaltet oder berät rund 1,5 Milliarden Euro Kundenvermögen. Bis 2030 sollen es 10 Milliarden Euro an jährlichem Volumen in strukturierten Produkten und 5 Milliarden Euro an verwalteten und betreuten Vermögen werden. Dafür wollen die neuen Eigentümer die internationale Expansion beschleunigen und stärker in die hauseigene Plattform Spark investieren.",
+    "Seit 2016 hat Silex eine Plattform aus Finanzanalyse, Produktstrukturierung und eigener Technologie aufgebaut. Das Haus beschäftigt mehr als 100 Mitarbeiter in Genf, Paris, Zürich und Monaco und betreut Kunden in über 25 Ländern. Ende 2024 hatte es seine Genfer Anleihenverwaltung Silex Investment Managers an Axiom Alternative Investments verkauft, um sich auf den Vertrieb aktiv verwalteter Zertifikate über Spark zu konzentrieren."
+   ],
+   "quellen": [
+    [
+     "finews.ch",
+     "https://www.finews.ch/news/finanzplatz/74706-silex-laborde-majority-shareholder-rey-capital-consolidation-2"
+    ]
+   ],
+   "berichterstattung": [
+    "finews.ch"
+   ]
+  },
+  {
+   "id": "verm-02",
+   "rubrik": "vermoegen",
+   "tags": [
+    "Privatbank",
+    "Schweiz",
+    "Wealth Management"
+   ],
+   "kicker": "Vermögen · Privatbanken",
+   "titel": "206 Milliarden Franken: EFG verwaltet so viel wie nie – doch die Marge schrumpft auf 89 Basispunkte",
+   "deck": "Die Zürcher Privatbank steigert den Gewinn nach zehn Monaten bereinigt um rund 10 Prozent und gewinnt mehr Kundenberater als geplant.",
+   "text": [
+    "Die Privatbank EFG International wächst auf Rekordkurs. Ende Oktober verwaltete sie 206,1 Milliarden Franken, 12 Prozent mehr als ein Jahr zuvor und rund 10 Milliarden mehr als Ende Juni, wie finews.ch aus dem Zehnmonats-Update berichtet. Netto flossen in den ersten zehn Monaten 9,2 Milliarden Franken an Neugeld zu; das entspricht einer annualisierten Wachstumsrate von 6 Prozent am oberen Ende des Zielbandes. Am stärksten waren Kontinentaleuropa, der Nahe Osten und Asien-Pazifik. Die im Juli abgeschlossene Übernahme von Quilvest steuerte rund 4 Milliarden Franken bei, Markt- und Währungseffekte etwa 8 Milliarden.",
+    "Der Reingewinn lag bei rund 300 Millionen Franken. Bereinigt um eine einmalige Versicherungszahlung von 45 Millionen Franken im Vorjahr entspricht das einem Plus von etwa 10 Prozent. Die annualisierte Rendite auf das materielle Eigenkapital stieg auf über 21 Prozent und damit über das Ziel von 20 Prozent.",
+    "Die Kehrseite: Die Ertragsmarge sank von 95 auf 89 Basispunkte (Halbjahr: 91). EFG verweist auf geringere Schwankungen bei Edelmetallen und Devisen sowie eine schwächere Kundenaktivität im Sommer. Die Kosten stiegen vor allem wegen der Zukäufe um rund 10 Prozent, die bereinigte Cost-Income-Ratio blieb bei 71,8 Prozent. Bis Ende 2028 will die Bank die Kostenbasis gegenüber 2025 um 70 bis 80 Millionen Franken senken.",
+    "Beim Personal liegt das Institut von Chef Giorgio Pradelli über Plan: 86 Kundenberater kamen in den ersten zehn Monaten hinzu, angestrebt sind 50 bis 70 pro Jahr; mit 36 weiteren gibt es Zusagen oder Verträge. Weltweit beschäftigt EFG 807 Berater. Die harte Kernkapitalquote lag Ende Oktober bei 14,7 Prozent."
+   ],
+   "quellen": [
+    [
+     "finews.ch",
+     "https://finews.ch/news/banken/74616-privatbank-efg-international-zehn-monaten-2026-wachstumstempo-verwalteten-vermoegen-rekordwert-gewinn-steigt-um-rund-zehn-prozent-ertragsmarge-unter-druck"
+    ]
+   ],
+   "berichterstattung": [
+    "finews.ch"
+   ]
+  },
+  {
+   "id": "verm-03",
+   "rubrik": "vermoegen",
+   "tags": [
+    "Private Equity",
+    "Studie",
+    "KI"
+   ],
+   "kicker": "Vermögen · Private Equity",
+   "titel": "Continuation Funds statt Börsengang: Wie KI und schwache Bewertungen die Private-Equity-Branche umkrempeln",
+   "deck": "Zwei Umfragen zeigen eine Branche unter Anpassungsdruck – bei den Exits wie im eigenen Betrieb.",
+   "text": [
+    "Die Private-Equity-Branche befindet sich im Umbruch, und Künstliche Intelligenz ist der wichtigste Treiber. Das zeigt eine Umfrage von Goldman Sachs unter 36 Beteiligungsgesellschaften, die zwischen 1 Milliarde und mehr als 100 Milliarden Dollar verwalten, über die die „Börsen-Zeitung“ berichtet. 47 Prozent nennen KI als größten Treiber des Wandels – für die Branche, die Häuser selbst und ihre Portfoliofirmen. Wirtschaftliche Umbrüche folgen mit 19 Prozent weit dahinter.",
+    "Größtes Hindernis für Exits sind die Bewertungen. Höhere Zinsen spielen eine Rolle, doch die rasante KI-Entwicklung weckt auch Zweifel am Wert vieler Portfoliounternehmen. Damit wächst der Druck, den Investoren Liquidität zurückzugeben. Zwar halten die meisten den Verkauf an einen anderen Fonds oder einen strategischen Käufer weiter für den wahrscheinlichsten Ausweg, doch Continuation Funds – bei denen ein Fonds Beteiligungen an ein neu aufgelegtes eigenes Vehikel verkauft – gewinnen an Bedeutung: 50 Prozent halten sie im kommenden Jahr für eher wahrscheinlich, zwei Jahre zuvor waren es 33 Prozent. Börsengänge halten 59 Prozent für unwahrscheinlich.",
+    "Zugleich haben die Finanzinvestoren selbst ein Effizienzproblem. In einer Befragung des Fondsdienstleisters Vistra Fund Solutions unter 455 Private-Equity-Fachleuten weltweit binden manuelle Prozesse im Schnitt 33 Prozent der operativen Kapazität. Als Hemmnisse nennen die Befragten Regulierung und Compliance, veraltete und zersplitterte IT-Systeme sowie mangelhafte Datenqualität, die auch den KI-Einsatz erschwert. Die häufigsten Anwendungsfälle für KI sehen sie in Compliance-Überwachung, Portfolio-Monitoring sowie Planung und Prognose. Vistra sieht „Luft nach oben“."
+   ],
+   "quellen": [
+    [
+     "Börsen-Zeitung",
+     "https://www.boersen-zeitung.de/datenraum/ki-treibt-den-wandel-in-der-private-equity-szene"
+    ],
+    [
+     "Börsen-Zeitung",
+     "https://www.boersen-zeitung.de/datenraum/finanzinvestoren-haben-selbst-ein-effizienzproblem"
+    ]
+   ],
+   "berichterstattung": [
+    "boersen-zeitung.de"
+   ]
+  },
+  {
+   "id": "verm-04",
+   "rubrik": "vermoegen",
+   "tags": [
+    "Private Equity",
+    "Deutschland",
+    "Mittelstand"
+   ],
+   "kicker": "Vermögen · Private Equity",
+   "titel": "500 Firmen warten auf den Ausstieg: Der Exit-Stau im deutschen Mittelstand wird zum Standortproblem",
+   "deck": "Haltedauern von mehr als sieben Jahren drücken die Renditen – der Jahrgang 2021 hat erst 13 Cent je eingezahltem Euro zurückgezahlt.",
+   "text": [
+    "Im deutschen Small- und Mid-Cap-Segment der Private-Equity-Branche stauen sich die Beteiligungen. Rund 500 Portfoliounternehmen haben ihren geplanten Ausstiegshorizont erreicht oder deutlich überschritten, schreibt Heinrich Ey, Vorstand der CFA Society Germany, in einem Gastbeitrag für die „Börsen-Zeitung“. Die zuletzt guten M&A-Volumina seien von wenigen Großdeals wie TK Elevator und Commerzbank getrieben; die Zahl der Transaktionen sei bis zum Sommer um 10 Prozent gesunken. Käufer und Verkäufer lägen beim Preis oft auseinander, für einen Abschluss seien mitunter Abschläge von 10 Prozent und mehr nötig.",
+    "Die durchschnittliche Haltedauer ist seit 2022 je nach Datenquelle deutlich über sieben Jahre gestiegen. Das kostet Rendite: Bei einem Wertzuwachs auf das Dreifache sinkt der interne Zinsfuß von 24,6 Prozent bei einem Verkauf nach fünf Jahren auf 11,6 Prozent nach zehn Jahren. Der Jahrgang 2021 hat seinen Investoren bislang erst das 0,13-Fache des eingezahlten Kapitals zurückgezahlt, ältere Jahrgänge im Schnitt das 0,35-Fache. „Der Engpass ist damit ein strukturelles Problem“, folgert Ey.",
+    "Als Auswege nennt er Secondary Buyouts, Rückkäufe durch Alteigentümer, Continuation Funds sowie Family Offices und Industrieholdings als langfristige Käufer. Auch eine geplante EU-Handelsplattform für Anteile an kleineren, nicht börsennotierten Unternehmen könne helfen. Börsengänge seien für kleinere Firmen dagegen wegen hoher Fixkosten, dünner Analystenabdeckung und geringer Handelsliquidität oft unattraktiv."
+   ],
+   "quellen": [
+    [
+     "Börsen-Zeitung",
+     "https://www.boersen-zeitung.de/konjunktur-politik/der-exit-stau-wird-zum-standortproblem"
+    ]
+   ],
+   "berichterstattung": [
+    "boersen-zeitung.de"
+   ]
+  },
+  {
+   "id": "verm-05",
+   "rubrik": "vermoegen",
+   "tags": [
+    "Private Equity",
+    "Beratung",
+    "Regulierung"
+   ],
+   "kicker": "Vermögen · Buy-and-Build",
+   "titel": "Ex-Wirecard-Sonderermittler schließen sich Atania an: Greenpeak baut eine Plattform für Prüfer und Berater",
+   "deck": "Weil Finanzinvestoren kaum noch bei Steuerkanzleien einsteigen dürfen, rücken Wirtschaftsprüfungsgesellschaften in den Fokus.",
+   "text": [
+    "Die Münchner Beteiligungsgesellschaft Greenpeak Partners treibt ihre Plattform für Steuerberater, Wirtschaftsprüfer und Unternehmensberater voran. Das im Januar 2026 gegründete Beratungshaus Limestone Advisory schließt sich der Ende 2025 gegründeten Gruppe Atania an, die bisher fünf Partnerunternehmen zählte, berichtet die „Börsen-Zeitung“. Finanzielle Details wurden nicht genannt.",
+    "Das deutsche Geschäft von Limestone führen von Berlin aus Mitgründer Jan Henning Storbeck und Managing Partner Stefan Mattner. Beide kommen von Rödl & Partner und gehörten zum Team um Sonderermittler Martin Wambach, das für den Bundestags-Untersuchungsausschuss die Wirecard-Abschlussprüfung von EY untersuchte. Storbeck war zudem von 2013 bis 2017 Mitglied der Deutschen Prüfstelle für Rechnungslegung. Limestone berät wachstumsstarke Unternehmen bei Rechnungslegung, Transaktionen und Kapitalmarktfragen, mit Schwerpunkt Technologie und KI; definierte Arbeitsschritte übernehmen KI-Agenten, die fachliche Verantwortung bleibt bei den Beratern. In New York ist Limestone ebenfalls vertreten.",
+    "Hinter dem Modell steht eine regulatorische Weiche: Verschärfte Regeln zum Fremdbesitz verhindern in Deutschland inzwischen weitgehend, dass Finanzinvestoren sich an Steuerberatungsgesellschaften beteiligen. Bei Wirtschaftsprüfungsgesellschaften sind indirekte Beteiligungen unter Bedingungen weiter möglich. Marktbeobachter erwarten deshalb, dass sich Steuerberater in Prüfungsgesellschaften umwandeln; Limestone firmiert bereits als Wirtschaftsprüfungsgesellschaft. Als vergleichbares Beispiel gilt Afileon, hinter dem Partners Group steht. Die Atania-Firmen arbeiten eigenständig, teilen sich aber Technologie und Infrastruktur."
+   ],
+   "quellen": [
+    [
+     "Börsen-Zeitung",
+     "https://www.boersen-zeitung.de/personen/beratungshaus-limestone-advisory-schliesst-sich-atania-an"
+    ],
+    [
+     "Börsen-Zeitung (Themenseite)",
+     "https://www.boersen-zeitung.de/thema/private-equity"
+    ]
+   ],
+   "berichterstattung": [
+    "boersen-zeitung.de"
+   ]
+  },
+  {
+   "id": "koepfe-01",
+   "rubrik": "koepfe",
+   "tags": [
+    "Musik",
+    "Schlager"
+   ],
+   "kicker": "Köpfe · Musik",
+   "titel": "Heino: Der Schlagersänger macht aus dem NS-Marschlied „Erika“ einen Techno-Schlager – und erntet Kritik",
+   "deck": "Sein Management spricht von einer Neukomposition, ein Musikwissenschaftler von Normalisierung rechter Inhalte.",
+   "text": [
+    "Heino hat ein neues Lied veröffentlicht, das seit Kurzem auf Streamingdiensten abrufbar ist: „Erika (Auf der Heide)“. In sozialen Netzwerken warb der Sänger dafür mit einem Video, in dem er auf einer Wiese singt. Das Stück übernimmt die erste Strophe des Marschlieds „Erika“ von Herms Niel, der 1933 zum Marschliedkomponisten des „Dritten Reichs“ aufstieg und nach dem Krieg als Mitläufer eingestuft wurde. Melodie und Arrangement unterscheiden sich deutlich von der Aufnahme von 1938; Heinos Fassung kommt als schneller Techno-Beat im Stil eines Ballermann-Hits daher.",
+    "Der Mainzer Musikwissenschaftler Thorsten Hindrichs kritisiert, NS-Lieder „ohne jeden Kontext“ neu zu verarbeiten. Andere Versionen von „Erika“ kursierten seit Jahren im Netz, auch in Neonazi-Kanälen und in Clips auf Tiktok und Instagram; Heinos Lied sei ein weiterer Schritt der Normalisierung rechter Inhalte.",
+    "Heinos Manager Helmut Werner wies das gegenüber der dpa zurück: „Der Song ist eine neue Komposition“, er sei bei der Gema als eigenständiges Werk angemeldet und habe mit dem Stück von 1938 nichts zu tun. Eine Einordnung in die rechte Ecke lehnte er ab. Wenige Tage zuvor hatte die Mittelstands- und Wirtschaftsunion den Sänger mit dem Deutschen Mittelstandspreis für sein Lebenswerk ausgezeichnet."
+   ],
+   "quellen": [
+    [
+     "ZDFheute",
+     "https://www.zdfheute.de/panorama/prominente/heino-erika-lied-text-ns-zeit-100.html"
+    ],
+    [
+     "ZDFheute – Promi-News",
+     "https://www.zdfheute.de/panorama/prominente"
+    ]
+   ],
+   "berichterstattung": [
+    "zdfheute.de"
+   ]
+  },
+  {
+   "id": "koepfe-02",
+   "rubrik": "koepfe",
+   "tags": [
+    "Sport",
+    "Fußball",
+    "Klage"
+   ],
+   "kicker": "Köpfe · Sport",
+   "titel": "David Beckham: Die Firma des Ex-Fußballstars verlangt von Coty mindestens 41 Millionen Dollar",
+   "deck": "Beckhams Kosmetik soll mit hohen Rabatten über nicht erlaubte Kanäle verramscht worden sein – bis in die Grabbelkiste einer Tankstelle.",
+   "text": [
+    "David Beckham geht juristisch gegen seinen langjährigen Kosmetikpartner vor. Seine Firma DB Ventures verlangt vor einem Gericht in New York vom Konzern Coty mindestens 41 Millionen US-Dollar, umgerechnet rund 37,4 Millionen Euro Schadenersatz. Die Klageschrift stammt bereits vom April, über die Forderung wurde nun breiter berichtet.",
+    "Der Vorwurf richtet sich vor allem gegen Cotys deutsche Tochtergesellschaft. Sie soll Beckham-Kosmetik über nicht genehmigte Vertriebswege und mit hohen Preisnachlässen verkauft haben; die geschätzten Nettoumsätze damit beziffert die Klage auf knapp 22 Millionen Euro. Produkte seien bei einer britischen Discountkette gelandet und sogar in der Wühlkiste einer Tankstelle in Großbritannien. Es gehe darum, „Wert, den Ruf und das Image der ikonischen Marke David Beckham“ vor weiterem Schaden zu schützen.",
+    "Coty wehrt sich: Der Konzern beantragte im Juni, die Klage abzuweisen. Er bestreitet, dass das beschriebene Verhalten ein Vertragsbruch sei, der eine Kündigung rechtfertige, und zweifelt die Zuständigkeit des New Yorker Gerichts an."
+   ],
+   "quellen": [
+    [
+     "ZDFheute",
+     "https://www.zdfheute.de/panorama/prominente/david-beckham-coty-klage-100.html"
+    ]
+   ],
+   "berichterstattung": [
+    "zdfheute.de"
+   ]
+  },
+  {
+   "id": "koepfe-03",
+   "rubrik": "koepfe",
+   "tags": [
+    "Fernsehen",
+    "Theater"
+   ],
+   "kicker": "Köpfe · Fernsehen",
+   "titel": "Marisa Burger: Nach 25 Jahren als Miriam Stockl verabschiedet sich die Schauspielerin von den „Rosenheim-Cops“",
+   "deck": "Ihre Figur wandert nach Australien aus, sie selbst steht künftig in München auf der Theaterbühne.",
+   "text": [
+    "Ein Vierteljahrhundert lang war Marisa Burger als Sekretärin Miriam Stockl das Gesicht der ZDF-Vorabendserie „Die Rosenheim-Cops“. Am Dienstag lief ihre letzte Folge mit dem Titel „Es gabat an Abschied“; ihre Figur wandert darin nach Australien aus. Die Geschichte habe „ein wunderbares Ende gefunden“, sagte Burger.",
+    "Schwer sei vor allem der letzte Drehtag gewesen, „zu wissen, dass es wirklich die letzte Klappe für dich ist“. Eine Rückkehr schließt sie vorerst aus, wenngleich man „eine Türe ja nie ganz schließen“ solle. Zur letzten Folge, sagte sie, werde „die halbe Familie“ vor dem Fernseher sitzen.",
+    "Langweilig wird es ihr nicht: Burger probt an der Komödie im Bayerischen Hof in München ein Theaterstück mit Dieter Fischer und Ursula Maria Burkhart. Die Bühnenarbeit schätzt sie, weil sie dort Rollen freier spielen könne, als es eine langlaufende Serie erlaube."
+   ],
+   "quellen": [
+    [
+     "ZDFheute",
+     "https://www.zdfheute.de/panorama/prominente/rosenheim-cops-stockl-abschied-letzte-folge-burger-100.html"
+    ],
+    [
+     "ZDFheute – Promi-News",
+     "https://www.zdfheute.de/panorama/prominente"
+    ]
+   ],
+   "berichterstattung": [
+    "zdfheute.de"
+   ]
+  },
+  {
+   "id": "koepfe-04",
+   "rubrik": "koepfe",
+   "tags": [
+    "GEA",
+    "Maschinenbau",
+    "Dax"
+   ],
+   "kicker": "Köpfe · Maschinenbau",
+   "titel": "Klaus Stojentin: Der GEA-Ingenieur übernimmt 2027 den Chefposten von Stefan Klebert",
+   "deck": "Der Dax-Konzern regelt die Nachfolge früh – Klebert geht auf eigenen Wunsch vor Vertragsende.",
+   "text": [
+    "Der Düsseldorfer Anlagenbauer GEA hat seinen nächsten Vorstandschef bestimmt: Klaus Stojentin, 59, bislang Chef der Sparte Nutrition Plant Engineering, folgt auf Stefan Klebert. Der Aufsichtsrat bestellte ihn für fünf Jahre; der Wechsel greift am 29. April 2027, nach der Hauptversammlung.",
+    "Klebert, 61, führt GEA seit Februar 2019 und hatte um ein vorzeitiges Ausscheiden gebeten; sein Vertrag wäre bis Ende 2028 gelaufen. Nach mehr als acht Jahren und dem Vorstandsumbau zu Jahresbeginn wolle er eine geordnete Übergabe. In seine Amtszeit fiel ein tiefgreifender Umbau, im September 2025 stieg GEA in den Dax auf. Aufsichtsratschef Dieter Kempf lobte, Klebert habe GEA „mit strategischem Weitblick und außerordentlicher Leidenschaft geführt“.",
+    "Stojentin ist Ingenieur für Energie- und Versorgungstechnik und seit 2003 im Konzern, früher leitete er das Separatorengeschäft. Klebert nennt ihn seinen „Wunschnachfolger“. Neu in den Vorstand rückt Andreas Seeringer, 46, der Stojentins Sparte zunächst für drei Jahre übernimmt; er leitet seit 2024 die Sparte Farm Technologies und ist seit 2013 im Unternehmen."
+   ],
+   "quellen": [
+    [
+     "CHEManager",
+     "https://chemanager-online.com/de/news/fuehrungswechsel-bei-gea"
+    ],
+    [
+     "MS Aktuell",
+     "https://ms-aktuell.de/?p=180988"
+    ]
+   ],
+   "berichterstattung": [
+    "chemanager-online.com",
+    "ms-aktuell.de"
+   ]
+  },
+  {
+   "id": "koepfe-05",
+   "rubrik": "koepfe",
+   "tags": [
+    "Wienerberger",
+    "Österreich",
+    "Baustoffe"
+   ],
+   "kicker": "Köpfe · Baustoffe",
+   "titel": "Gerhard Hanke: Der Interimschef von Wienerberger ist jetzt fest an der Spitze – und verordnet einen Sparkurs",
+   "deck": "Der Ziegelkonzern setzt auf einen Mann aus den eigenen Reihen und stoppt vorerst die Zukäufe.",
+   "text": [
+    "Beim österreichischen Ziegel- und Baustoffkonzern Wienerberger ist die Nachfolge von Heimo Scheuch geregelt. Der Aufsichtsrat hat Gerhard Hanke zum Vorstandschef bestellt; er führte das Unternehmen bereits seit August interimistisch, nachdem Scheuch seinen Vertrag vorzeitig beendet hatte. Gesucht wurde mit externen Beratern unter internen und externen Kandidaten. „Es ist mir eine große Ehre und Freude“, sagte Hanke.",
+    "Der Manager ist seit mehr als 25 Jahren im Konzern, war von 2021 bis 2025 Finanzchef und zuletzt operativ für Mittel- und Osteuropa verantwortlich. Er übernimmt in schwierigem Umfeld: schwache Nachfrage, steigende Kosten, ein schwieriger Neubau.",
+    "Im dritten Quartal stieg der Umsatz um rund 8 Prozent auf 1,3 Milliarden Euro, das operative Ebitda sank aber von 202 auf 180 Millionen Euro. Ein Programm soll das Ebitda ab 2029 um 140 Millionen Euro jährlich verbessern; Zukäufe liegen auf Eis, die Dividendenpolitik wird überprüft. Details will Hanke am 4. März 2027 vorlegen."
+   ],
+   "quellen": [
+    [
+     "News.at",
+     "https://www.news.at/corporate/gerhard-hanke-wienerberger-ceo"
+    ],
+    [
+     "Goldesel",
+     "https://goldesel.de/aktien/news/wienerberger-aktie-gerhard-hanke-wird-dauerhaft-ceo"
+    ]
+   ],
+   "berichterstattung": [
+    "news.at",
+    "goldesel.de"
+   ]
+  },
+  {
+   "id": "gut-01",
+   "rubrik": "gut",
+   "tags": [
+    "Gute Nachricht",
+    "Gesundheit",
+    "Kenia"
+   ],
+   "kicker": "Gute Nachrichten · Gesundheit",
+   "titel": "Von 355 auf 263: In Kenia sterben deutlich weniger Mütter bei der Geburt",
+   "deck": "Eine neue landesweite Gesundheitserhebung zeigt sinkende Sterblichkeit bei Müttern, Säuglingen und Kleinkindern.",
+   "text": [
+    "Kenias Statistikbehörde KNBS hat die Ergebnisse ihrer jüngsten Gesundheitserhebung vorgelegt, des „Kenya Mini Demographic and Health Survey 2025/26“. Die Befragungen liefen vom 5. November 2025 bis zum 10. Februar 2026. Die auffälligste Zahl betrifft die Müttersterblichkeit: Auf 100.000 Lebendgeburten kommen nun 263 Todesfälle, in der Erhebung von 2022 waren es noch 355 – ein Rückgang um rund ein Viertel.",
+    "Auch bei den Kindern geht es voran. Die Sterblichkeit der unter Fünfjährigen sank von 41 auf 37 je 1.000 Lebendgeburten, die Säuglingssterblichkeit von 32 auf 30 und die Sterblichkeit von Neugeborenen in den ersten Lebenswochen von 21 auf 19. Über einen längeren Zeitraum betrachtet ist der Fortschritt noch größer: Nach einer Auswertung von Stats Kenya ist die Zahl der Todesfälle bei Kleinkindern seit 2003 um rund zwei Drittel gefallen. Starb 2005 noch etwa jedes neunte Kind vor seinem fünften Geburtstag, ist es heute etwa jedes 27.",
+    "Die Erhebung verzeichnet weitere Verbesserungen. 72 Prozent der Babys unter sechs Monaten werden ausschließlich gestillt, nach 60 Prozent zuvor. Die Zahl der Geburten bei Jugendlichen fiel von 73 auf 63 je 1.000, der Anteil der 15- bis 19-jährigen Mädchen, die schon einmal schwanger waren, von 14,8 auf 11,9 Prozent. Mehr Kinder erhalten Vitamin A und Entwurmungsmittel.",
+    "Am Ziel ist das Land damit noch nicht: Die Regierung strebt eine Müttersterblichkeit von höchstens 70 je 100.000 Geburten an. Stats Kenya weist zudem darauf hin, dass inzwischen die Hälfte der Todesfälle bei Kleinkindern im ersten Lebensmonat geschieht – die Versorgung rund um die Geburt bleibt damit der wichtigste Hebel."
+   ],
+   "quellen": [
+    [
+     "Daily Nation",
+     "https://nation.africa/kenya/health/fewer-mothers-die-but-fewer-families-sleep-under-nets-new-survey-shows-5657808"
+    ],
+    [
+     "Capital FM",
+     "https://capitalfm.africa/kenya-under-five-mortality-rate-drops-to-37-deaths-per-1000-live-births-knbs/"
+    ],
+    [
+     "Stats Kenya",
+     "https://statskenya.co.ke/at-stats-kenya/about/child-mortality-in-kenya-under-5-infant-and-newborn-deaths/174"
+    ]
+   ],
+   "berichterstattung": []
+  },
+  {
+   "id": "gut-02",
+   "rubrik": "gut",
+   "tags": [
+    "Gute Nachricht",
+    "Energie",
+    "Spanien"
+   ],
+   "kicker": "Gute Nachrichten · Energie",
+   "titel": "Vier Jahre früher als geplant: Mallorca steigt endgültig aus der Kohle aus",
+   "deck": "Die letzten beiden Kohleblöcke des Kraftwerks Es Murterar dürfen für immer abgeschaltet werden.",
+   "text": [
+    "Auf Mallorca geht das Kohlezeitalter zu Ende. Die spanischen Behörden haben die endgültige Stilllegung der Blöcke 3 und 4 des Kraftwerks Es Murterar bei Alcúdia im Norden der Insel genehmigt. Es waren die letzten Kohleblöcke der Insel. Die Schließung kommt nach Angaben von Euronews vier Jahre früher als ursprünglich vorgesehen. Die Balearen-Regierung wertet den Schritt als Fortschritt bei der Dekarbonisierung der Region.",
+    "Der Betreiber Endesa, Spaniens größter Stromversorger, lässt am Standort zwei Gasturbinen weiterlaufen und versichert, die Versorgungssicherheit der Insel sei nicht gefährdet.",
+    "Möglich wird der frühe Ausstieg durch den Ausbau von Wind- und Solarenergie in ganz Spanien. Nach Daten des Energie-Thinktanks Ember lieferte Solarstrom 2025 bereits 21,9 Prozent der spanischen Stromerzeugung, Windkraft 20,4 Prozent. Kohle kam nur noch auf 0,9 Prozent. Die installierte Leistung erneuerbarer Anlagen hat sich binnen eines Jahrzehnts auf 119 Gigawatt mehr als verdoppelt, die Treibhausgasemissionen des Landes sanken um ein Fünftel. „Die Wette des Landes auf erneuerbare Energien zahlt sich aus“, urteilt die Organisation Beyond Fossil Fuels; die Internationale Energieagentur spricht von gestärkter Energiesicherheit und Wettbewerbsfähigkeit.",
+    "Die nächste Aufgabe ist die Elektrifizierung: Strom deckt in Spanien erst ein Viertel des Endenergieverbrauchs, bis 2030 sollen es 35 Prozent sein. Dafür will die Regierung unter anderem 2026 die Steuer auf die Stromerzeugung abschaffen."
+   ],
+   "quellen": [
+    [
+     "Euronews",
+     "https://www.euronews.com/2026/11/06/tiny-spanish-island-quits-coal-for-good-amid-renewables-boom-but-country-struggling-to-ele"
+    ],
+    [
+     "Euronews (deutsch)",
+     "https://de.euronews.com/2026/11/06/mallorca-steigt-endgultig-aus-der-kohle-aus-spaniens-okostromboom-halt-an"
+    ],
+    [
+     "Majorca Daily Bulletin",
+     "https://www.majorcadailybulletin.com/news/local/2026/10/29/146899/authorisation-for-the-final-two-coal-fired-electricity-generation-units-mallorca-closed-down/related.html"
+    ]
+   ],
+   "berichterstattung": [
+    "euronews.com"
+   ]
+  },
+  {
+   "id": "gut-03",
+   "rubrik": "gut",
+   "tags": [
+    "Gute Nachricht",
+    "Verkehr",
+    "USA"
+   ],
+   "kicker": "Gute Nachrichten · Verkehrssicherheit",
+   "titel": "Weniger Tote auf Amerikas Straßen: Niedrigste Todesrate seit 2014",
+   "deck": "Im ersten Halbjahr 2026 starben in den USA 2,5 Prozent weniger Menschen im Straßenverkehr – das Land steuert auf den fünften Rückgang in Folge zu.",
+   "text": [
+    "Auf den Straßen der Vereinigten Staaten sterben weniger Menschen. Nach Schätzungen der Verkehrssicherheitsbehörde NHTSA kamen im ersten Halbjahr 2026 rund 16.750 Menschen bei Verkehrsunfällen ums Leben, 2,5 Prozent weniger als im Vorjahreszeitraum mit 17.175 Toten. Das ist die niedrigste Zahl für ein erstes Halbjahr seit 2015.",
+    "Noch aussagekräftiger ist die Todesrate, weil sie berücksichtigt, wie viel gefahren wird: Sie sank auf 1,02 Tote je 100 Millionen gefahrene Meilen und damit auf den tiefsten Stand seit 2014. Der Rückgang fiel im ersten Quartal mit 5 Prozent deutlich stärker aus als im zweiten mit 0,2 Prozent. Hält der Trend, wäre 2026 das fünfte Jahr in Folge mit weniger Verkehrstoten.",
+    "Schon 2025 hatte die NHTSA die wenigsten Verkehrstoten seit 2019 gezählt; die Rate von 1,10 je 100 Millionen Meilen war die zweitniedrigste der amerikanischen Geschichte. Zum Vergleich: 2021, nach der Pandemie, war die Zahl um 10,8 Prozent auf 43.230 gestiegen, den höchsten Wert seit 2005.",
+    "Eine unabhängige vorläufige Auswertung des National Safety Council bestätigt den Trend, wenn auch mit anderer Zählweise: Danach sanken die Todesfälle im ersten Halbjahr um 2 Prozent, während die gefahrenen Meilen um 0,8 Prozent zunahmen. In 13 Bundesstaaten ging die Zahl um mindestens 10 Prozent zurück, am stärksten auf Hawaii mit minus 30 Prozent. Nicht alle profitieren gleichermaßen: Die Zahl getöteter Radfahrer stieg 2025 um 4 Prozent."
+   ],
+   "quellen": [
+    [
+     "KTVU / NHTSA-Zahlen",
+     "https://www.ktvu.com/news/traffic-deaths-national-highway-traffic-safety-administration.amp"
+    ],
+    [
+     "National Safety Council",
+     "https://www.nsc.org/newsroom/traffic-fatalities-down-slightly-first-half-2026"
+    ],
+    [
+     "Reuters",
+     "https://www.reuters.com/world/us/us-traffic-deaths-fall-first-half-2026-lowest-rate-since-2014-2026-11-10/"
+    ]
+   ],
+   "berichterstattung": [
+    "reuters.com"
+   ]
+  },
+  {
+   "id": "gut-04",
+   "rubrik": "gut",
+   "tags": [
+    "Gute Nachricht",
+    "Artenschutz",
+    "Neuseeland"
+   ],
+   "kicker": "Gute Nachrichten · Artenschutz",
+   "titel": "Erstes Küken am neuen Zuhause: Takahē brüten auf Neuseelands Farewell Spit",
+   "deck": "Nur Monate nach der Ansiedlung hat ein Paar des einst für ausgestorben gehaltenen Vogels Nachwuchs.",
+   "text": [
+    "Die Takahē galten lange als ausgestorben, bis sie 1948 wiederentdeckt wurden. Heute leben weniger als 500 der flugunfähigen Rallen. Jetzt hat die Art einen weiteren Erfolg zu verzeichnen: Auf der Landzunge Onetahua/Farewell Spit an der Nordspitze der Südinsel ist das erste Takahē-Küken geschlüpft, wie die Naturschutzbehörde DOC mitteilte. Es kam Anfang Oktober in Pūponga zur Welt; seine Eltern hatten sich erst nach ihrer Ankunft im Mai zusammengefunden.",
+    "Acht Takahē waren am 27. Mai 2026 aus dem Gebiet Gouland Downs am Heaphy Track nach Onetahua gebracht worden. Vorausgegangen waren Jahre der Vorbereitung. Ein vier Kilometer langer, raubtiersicherer Zaun quer über die Basis der Landzunge schützt seit Anfang des Jahres rund 2.000 Hektar und 50 Kilometer Küste. Fallen, Köderstationen, Drohnen mit Wärmebildkameras und ein Spürhund halten eingeschleppte Räuber fern.",
+    "Getragen wird das Projekt von Pest Free Onetahua, einer Partnerschaft des Te Tauihu Environment Trust mit Manawhenua ki Mohua, das drei Iwi der Region vertritt, gemeinsam mit dem DOC und weiteren Partnern. „Seine Anwesenheit stellt Wairua und Mauri der Taonga-Art in Onetahua wieder her“, sagte Margie Little, Vorsitzende von Manawhenua ki Mohua – gemeint sind Geist und Lebenskraft des geschätzten Vogels.",
+    "Das Küken sei noch in einer verletzlichen Phase, mahnte DOC-Mitarbeiter Ross Trotter; jeder solle tun, was er könne, um zu helfen. Die geschützte Fläche könnte künftig auch anderen bedrohten Vögeln wie dem Schwarzen Stelzenläufer oder der Braunente Pāteke eine Heimat bieten."
+   ],
+   "quellen": [
+    [
+     "Department of Conservation",
+     "https://www.doc.govt.nz/news/media-releases/2026-media-releases/new-takahe-chick-a-boost-for-conservation-at-onetahuafarewell-spit/"
+    ],
+    [
+     "The Nature Conservancy",
+     "https://www.nature.org/en-us/about-us/where-we-work/asia-pacific/new-zealand/stories-in-new-zealand/takahe-in-onetahua/"
+    ]
+   ],
+   "berichterstattung": []
+  },
+  {
+   "id": "gut-05",
+   "rubrik": "gut",
+   "tags": [
+    "Gute Nachricht",
+    "Kultur",
+    "Spanien"
+   ],
+   "kicker": "Gute Nachrichten · Kultur",
+   "titel": "47 Jahre nach dem Diebstahl: Romanische Madonna kehrt nach Spanien zurück",
+   "deck": "Ermittler haben eine Holzfigur aus dem 13. Jahrhundert in Großbritannien aufgespürt, die einst der berüchtigte Kunstdieb „Erik der Belgier“ stahl.",
+   "text": [
+    "Spaniens Nationalpolizei hat eine romanische Marienfigur aus dem 13. Jahrhundert zurückgeholt, die 1979 aus der kleinen Pfarrkirche San Pedro de Meoz in Navarra gestohlen worden war. Die rund 54 Zentimeter hohe Schnitzerei aus Walnussholz zeigt die Jungfrau Maria mit dem Jesuskind; beide Unterarme fehlen.",
+    "Als Dieb gilt René Alphonse van den Berghe, bekannt als „Erik der Belgier“ (1940–2020), einen berüchtigten Kunstdieb, der als „Gentleman-Dieb“ in die Geschichte einging. Die Figur nahm einen langen Weg über Belgien, London und die Niederlande. 2012 verkaufte sie ein belgischer Händler, 2020 tauchte sie auf der Kunstmesse TEF in Maastricht auf.",
+    "Gefunden wurde sie schließlich in einer Sammlung in Großbritannien. Mit Unterstützung der Londoner Metropolitan Police wurde sie in der spanischen Botschaft in London offiziell übergeben. Nun soll sie dorthin zurückkehren, wo sie hingehört – nach Navarra.",
+    "Es ist nicht der erste Erfolg dieser Art: Spanische Ermittler spüren seit Jahren Kunstwerke auf, die „Erik der Belgier“ einst außer Landes brachte, darunter das letzte Stück eines 1980 gestohlenen Wandteppichs, das die Polizei 2022 zurückholte."
+   ],
+   "quellen": [
+    [
+     "El País",
+     "https://elpais.com/cultura/2026-11-23/recuperada-una-talla-romanica-robada-en-1979-por-el-celebre-ladron-de-arte-erik-el-belga.html"
+    ],
+    [
+     "ARTnews",
+     "https://www.artnews.com/art-news/news/13th-century-carving-stolen-art-thief-eric-the-belgian-recovered-uk-1234807344/"
+    ],
+    [
+     "Good News Network (Hinweis)",
+     "https://www.goodnewsnetwork.org/detectives-recover-13th-century-sculpture-stolen-by-notorious-gentleman-thief-erik-the-belgian/"
+    ]
+   ],
+   "berichterstattung": [
+    "elpais.com"
+   ]
+  },
+  {
+   "id": "gut-06",
+   "rubrik": "gut",
+   "tags": [
+    "Gute Nachricht",
+    "Artenschutz",
+    "Simbabwe"
+   ],
+   "kicker": "Gute Nachrichten · Artenschutz",
+   "titel": "Wächter im Dorf: In Simbabwe leben Menschen und Löwen friedlicher zusammen",
+   "deck": "Ein Programm mit einheimischen „Beschützern“ hat Konflikte mit Raubtieren in einigen Bezirken fast beseitigt.",
+   "text": [
+    "Wenn Löwen Rinder reißen, greifen Bauern oft zu Gift oder Gewehr. Im Norden Simbabwes zeigt ein Gemeindeprogramm, dass es anders geht. Die Organisation Wildlife Conservation Action (WCA) der Zoologin Moreangels Mbizah bildet Dorfbewohner zu Wächtern aus, die auf Tonga „Batabilili“ heißen, „Beschützer“. Sie warnen Bauern, wenn Löwen oder Elefanten in der Nähe sind, helfen beim Bau sicherer Viehkrale und betreuen solarbetriebene Lampen, die Raubtiere nachts abschrecken.",
+    "Die Wirkung ist messbar. Über fünf Jahre hat sich die Zahl der Zwischenfälle in drei Distrikten ungefähr halbiert, berichtet das Umweltportal Mongabay. In mindestens zwei Gemeindebezirken sind Konflikte nahezu verschwunden, der Rückgang liegt dort bei bis zu 98 Prozent. Mongabay hat das Programm im November in einer eigenen Folge seines Podcasts vorgestellt, mit Schwerpunkt auf zwei Bezirken des Distrikts Nyaminyami.",
+    "Für ihre Arbeit erhielt Mbizah 2026 den Whitley Award, oft „grüner Oscar“ genannt, dotiert mit 50.000 Pfund. Mit dem Geld soll das Programm auf drei weitere ländliche Bezirke mit rund 4.800 Menschen ausgeweitet werden; sechs neue Wächter kommen hinzu. Im Distrikt Mbire wächst das Einsatzgebiet von fünf auf acht Bezirke, in Hurungwe hat WCA neu begonnen.",
+    "Ein verlässlicher Bestand der Löwen in der Region ist nicht bekannt. Das Team hofft, ihn in den kommenden Jahren auf mehr als 600 Tiere zu steigern."
+   ],
+   "quellen": [
+    [
+     "Mongabay",
+     "https://news.mongabay.com/2026/04/conservationist-wins-top-award-to-protect-lions-and-people-in-zimbabwe/"
+    ],
+    [
+     "Mongabay Podcast",
+     "https://news.mongabay.com/podcast/2026/11/in-zimbabwe-trusted-local-guardians-help-communities-coexist-with-lions/"
+    ],
+    [
+     "AllAfrica",
+     "https://allafrica.com/stories/202605080231.html"
+    ]
+   ],
+   "berichterstattung": []
+  },
+  {
+   "id": "gut-07",
+   "rubrik": "gut",
+   "tags": [
+    "Gute Nachricht",
+    "Mitmenschlichkeit",
+    "USA"
+   ],
+   "kicker": "Gute Nachrichten · Mitmenschlichkeit",
+   "titel": "Hilfe auf Knopfdruck: Ein Automat in Tulsa verbindet Obdachlose mit Freiwilligen in aller Welt",
+   "deck": "Wer Socken, Essen oder Erste Hilfe braucht, spricht per Bildschirm mit einem Helfer, der das Fach aus der Ferne öffnet.",
+   "text": [
+    "In Tulsa im US-Bundesstaat Oklahoma testet die Hilfsorganisation BeHeard Movement eine neue Form der Straßensozialarbeit: die „BeSeen Machine“. Der Automat sieht aus wie ein Schließfachschrank. Wer Hilfe braucht, drückt auf dem Bildschirm einen Knopf und spricht mit einem Freiwilligen. Der sitzt irgendwo – zu Hause, im Urlaub, in der Mittagspause – und öffnet per Handy das passende Fach. Darin liegen etwa Socken, Unterwäsche, Lebensmittel, Erste-Hilfe-Material, das Notfallmedikament Narcan gegen Opioid-Überdosen oder Bücher.",
+    "Gegründet wurde BeHeard im Oktober 2020 von Evan Dougoud; die Organisation betreibt unter anderem Oklahomas erste mobile Anlaufstelle mit Duschen und Waschmaschinen. Die Idee für den Automaten entwickelte Dougoud mit Justin Daniels, der die Freiwilligen-Software Serve.Love betreibt. Ein Gerät hat derzeit 40 Fächer, künftige könnten 70 oder mehr haben. Nach Angaben von BeHeard wurde der erste Automat bislang 133-mal genutzt.",
+    "Seit dem 2. Oktober laufen zwei Automaten in Tulsa jeden Freitag von 10 bis 22 Uhr im Testbetrieb. Freiwillige brauchen keine Erfahrung, nur ein Telefon und eine gute Verbindung; eine Schicht dauert eine Stunde. Ein Video der Organisation wurde binnen 24 Stunden mehr als 835.000-mal angesehen.",
+    "Der volle Start ist für den 1. März 2027 geplant. Später sollen auch virtuelle Fallberatung und Vermittlung in Hotelzimmer dazukommen."
+   ],
+   "quellen": [
+    [
+     "Good Good Good",
+     "https://www.goodgoodgood.co/articles/be-seen-vending-machines-homeless-help"
+    ],
+    [
+     "BeSeen Outreach",
+     "https://beseenoutreach.org/about"
+    ],
+    [
+     "Good News Network (Hinweis)",
+     "https://www.goodnewsnetwork.org/vending-machine-lets-anyone-in-the-country-volunteer-to-distribute-aid-to-homeless/"
+    ]
+   ],
+   "berichterstattung": []
+  },
+  {
+   "id": "gut-08",
+   "rubrik": "gut",
+   "tags": [
+    "Gute Nachricht",
+    "Bildung",
+    "USA"
+   ],
+   "kicker": "Gute Nachrichten · Bildung",
+   "titel": "Bison-Chili und blaues Hopi-Maismehl: Schulen bringen indigene Küche in die Mensa",
+   "deck": "In Wyoming, Minnesota und Nebraska lernen indigene Kinder ihre traditionelle Ernährung beim Mittagessen kennen.",
+   "text": [
+    "In mehreren US-Bundesstaaten kommt indigene Küche auf die Schulteller. Auf dem Wind-River-Reservat in Wyoming hat das Wind River Food Sovereignty Project mit einem zweijährigen Förderprogramm des US-Landwirtschaftsministeriums Schulrezepte entwickelt: Bison-Slider mit Huckleberrys, Kürbis-Bison-Chili, Muffins aus blauem Maismehl und Traubenkirschen-Soße. Jede der Schulen auf dem Reservat erhält 200 Pfund blaues Hopi-Maismehl, dazu entstehen Hochbeete und Gewächshäuser. Geplant sind ein Kochbuch und ein Lehrplan zur indigenen Ernährung vom Kindergarten bis zur zwölften Klasse.",
+    "Das Bisonfleisch liefert unter anderem das Buffalo Youth Nation Project, das 2018 von Lisa Ansell Frazier gegründet wurde und eine eigene Herde von 16 Bisons hält. Einst zogen bis zu 60 Millionen Bisons über den Kontinent, Anfang des 20. Jahrhunderts waren nur noch Hunderte übrig.",
+    "Andere Bezirke sind schon weiter. Die öffentlichen Schulen von Minneapolis mit fast 30.000 Schülern bieten seit 2012 kulturell passende Gerichte an; die Organisation NATIFS des Kochs Sean Sherman lieferte mehr als 1.000 Pfund Wildreis. In Macy, Nebraska, ziehen Jugendliche der Umoⁿhoⁿ Nation jeden Sommer mehr als 25.000 Pflanzen für ihre Schule.",
+    "Hintergrund ist auch die Gesundheit: 2024 hatten 18 Prozent der indigenen Kinder in den USA keinen sehr guten oder ausgezeichneten Gesundheitszustand, bei weißen Kindern waren es 7 Prozent."
+   ],
+   "quellen": [
+    [
+     "The 74",
+     "https://www.the74million.org/article/hopi-corn-chokecherry-gravy-feeding-students-taste-for-native-foods-culture/"
+    ],
+    [
+     "Good Good Good",
+     "https://www.goodgoodgood.co/articles/hopi-schools-native-foods"
+    ],
+    [
+     "Buffalo Youth Nation Project",
+     "https://bynp.org/"
+    ]
+   ],
+   "berichterstattung": []
+  },
+  {
+   "id": "gut-09",
+   "rubrik": "gut",
+   "tags": [
+    "Gute Nachricht",
+    "Sport",
+    "USA"
+   ],
+   "kicker": "Gute Nachrichten · Sport",
+   "titel": "Mit Prothese zum Titel: Paralympics-Sieger Ezra Frech gewinnt „Dancing with the Stars“",
+   "deck": "Der zweifache Goldmedaillengewinner von Paris ist der erste Amputierte, der die US-Tanzshow gewinnt.",
+   "text": [
+    "Ezra Frech hat Fernsehgeschichte geschrieben. Der Leichtathlet gewann am 24. November mit seiner Tanzpartnerin Daniella Karagach das Finale der 35. Staffel von „Dancing with the Stars“, der amerikanischen Version von „Let's Dance“. Er ist der erste Mensch mit Amputation, der die Show gewinnt.",
+    "Frech kam mit angeborenen Fehlbildungen der Gliedmaßen zur Welt; sein linkes Bein wurde ihm als kleines Kind oberhalb des Knies amputiert. Bei den Paralympics 2024 in Paris gewann er Gold über 100 Meter und im Hochsprung der Startklasse T63, er ist außerdem Weltmeister und Weltrekordhalter.",
+    "Vor ihm hatten es erst wenige Amputierte in die Show geschafft. Die Snowboarderin Amy Purdy wurde in der 18. Staffel Zweite, der Kriegsveteran Noah Galloway eine Staffel später Dritter. Purdy saß bei Frechs Auftakt im September im Publikum, Juror Derek Hough wurde damals sichtlich gerührt. Zum Start schrieb Frech, es bedeute ihm „die Welt“, die Gemeinschaft der Menschen mit Behinderung auf einer so großen Bühne zu vertreten.",
+    "Auf dem Parkett trug er seine Prothese offen und zeitweise mit Strass besetzt. Nach dem Finale sagte er dem Sender KTLA, er sei im Moment des Sieges „irgendwie weggetreten“."
+   ],
+   "quellen": [
+    [
+     "KTLA",
+     "https://ktla.com/entertainment/ezra-frech-makes-dwts-history-during-finale-i-kind-of-blacked-out/"
+    ],
+    [
+     "Good Morning America",
+     "https://www.goodmorningamerica.com/culture/story/paralympian-ezra-frech-scores-big-history-making-dwts-136496031"
+    ],
+    [
+     "Paralympics",
+     "https://www.paralympic.org/news/athletics-paralympic-champion-ezra-frech-steps-dancing-stars"
+    ]
+   ],
+   "berichterstattung": []
+  },
+  {
+   "id": "gut-10",
+   "rubrik": "gut",
+   "tags": [
+    "Gute Nachricht",
+    "Klima",
+    "Schweden"
+   ],
+   "kicker": "Gute Nachrichten · Klima",
+   "titel": "Rechenzentrum aus Holz: In Schweden entsteht ein Datenspeicher mit kleinerem CO2-Fußabdruck",
+   "deck": "Im mittelschwedischen Falun läuft ein Rechenzentrum mit Holztragwerk vollständig mit Wasser- und Windstrom.",
+   "text": [
+    "Rechenzentren sind vielerorts unbeliebt: Sie verbrauchen viel Strom und Wasser, ihr Bau verschlingt Beton und Stahl. Im schwedischen Falun zeigt ein Betreiber, dass es auch anders geht. Wie der „Guardian“ berichtet, besteht das Tragwerk des dortigen EcoDataCenter weitgehend aus Holz statt aus Stahlbeton.",
+    "Nach den im Bericht genannten Zahlen verringert die Holzbauweise den sogenannten grauen Kohlenstoff – also die Emissionen, die bei Herstellung und Bau anfallen – um das Dreifache. Der Betrieb läuft zu 100 Prozent mit erneuerbarem Strom, zu drei Vierteln aus Wasserkraft und zu einem Viertel aus Windkraft. Rund 90 Prozent der Zulieferer stammen aus der Region, was Transportwege kurz hält und der örtlichen Wirtschaft zugutekommt.",
+    "Der Ansatz ist auch deshalb bemerkenswert, weil der Bedarf an Rechenleistung mit Cloud-Diensten und künstlicher Intelligenz rasant wächst. Das Beispiel aus Falun zeigt, dass beim Klimaschutz nicht nur der laufende Stromverbrauch zählt, sondern schon die Wahl des Baumaterials: Wer Holz statt Beton und Stahl verwendet und die Anlage mit Ökostrom betreibt, senkt die Emissionen an beiden Enden."
+   ],
+   "quellen": [
+    [
+     "The Guardian",
+     "https://www.theguardian.com/environment/2026/nov/12/datacentres-unpopular-sweden-ecodatacenter-falun"
+    ],
+    [
+     "Good Good Good (Hinweis)",
+     "https://www.goodgoodgood.co/articles/good-news-this-week-november-28-2026"
+    ]
+   ],
+   "berichterstattung": [
+    "theguardian.com"
+   ]
+  },
+  {
+   "id": "muc-01",
+   "rubrik": "muenchen",
+   "tags": [
+    "München",
+    "Konzerte",
+    "Tickets"
+   ],
+   "kicker": "München · Konzerte · Vorverkauf",
+   "titel": "Chase Atlantic kommen in die Olympiahalle – Presales ab Mittwoch, freier Verkauf am 4. Dezember",
+   "deck": "Schon an diesem Freitag um 10 Uhr startet der allgemeine Verkauf für Public Image Ltd. im Backstage Werk – Karten kosten dort 37 Euro.",
+   "text": [
+    "Die Band Chase Atlantic spielt am Donnerstag, 15. April 2027, in der Münchner Olympiahalle. Beginn ist laut Ankündigung um 20 Uhr. Wer Karten will, sollte sich die kommende Woche vormerken: Der Vorverkauf läuft in mehreren Stufen, und die Hauptverkaufsstelle ist Ticketmaster.",
+    "Den Anfang macht am Mittwoch, 2. Dezember, um 10 Uhr der Artist-Presale, der bis zum allgemeinen Verkauf läuft. Zur gleichen Zeit beginnen die Prio-Kontingente für Kunden der Telekom und von PayPal. Am Donnerstag, 3. Dezember, folgen um 10 Uhr der Ticketmaster-Presale und um 12 Uhr ein Presale über Spotify. Der allgemeine Verkauf startet am Freitag, 4. Dezember, um 10 Uhr; dann verkauft auch Eventim. Preise wurden bei der Ankündigung nicht genannt, sie sollen ab dem Presale im Ticketmaster-Shop stehen.",
+    "Bereits an diesem Freitag geht ein zweites Konzert in den freien Verkauf: Public Image Ltd. spielen am Donnerstag, 9. Dezember 2027, im Backstage Werk (Einlass 19 Uhr, Beginn 20 Uhr). Nach einem exklusiven Eventim-Presale am Donnerstag gibt es Karten ab Freitag, 27. November, 10 Uhr, auch an den CTS-Vorverkaufsstellen und beim Veranstalter FKP Scorpio. Der Preis liegt laut Veranstalter bei 37 Euro zuzüglich Gebühren. Neben München sind Hamburg und Berlin die einzigen deutschen Termine.",
+    "Wer kurzfristiger planen möchte: Saguru spielt am Freitag, 4. Dezember, um 20 Uhr im Strom; Karten gibt es bei Eventim ab 22,70 Euro. Für alle Termine gilt: Bei den offiziellen Verkaufsstellen bleiben, Weiterverkaufsportale verlangen meist Aufschläge."
+   ],
+   "karten": {
+    "vorverkauf": "Chase Atlantic: Artist-, Telekom- und PayPal-Presale Mi, 2.12.2026, 10 Uhr · Ticketmaster-Presale Do, 3.12., 10 Uhr · Spotify-Presale Do, 3.12., 12 Uhr · allgemein Fr, 4.12., 10 Uhr · Public Image Ltd.: allgemein Fr, 27.11.2026, 10 Uhr",
+    "termin": "Chase Atlantic Do, 15.4.2027, 20 Uhr · Public Image Ltd. Do, 9.12.2027, 20 Uhr (Einlass 19 Uhr)",
+    "ort": "Olympiahalle; Backstage Werk",
+    "preise": "Chase Atlantic noch nicht veröffentlicht · Public Image Ltd. 37 € zzgl. Gebühren",
+    "stelle": "Chase Atlantic: Ticketmaster, ab allgemeinem Verkauf auch Eventim · Public Image Ltd.: Eventim/CTS-Vorverkaufsstellen, FKP Scorpio",
+    "link": "https://www.ticketpiloten.de/chase-atlantic-tickets/"
+   },
+   "quellen": [
+    [
+     "Ticketpiloten – Chase Atlantic",
+     "https://www.ticketpiloten.de/chase-atlantic-tickets/"
+    ],
+    [
+     "Mister Mixmania – Public Image Ltd.",
+     "https://mister-mixmania.com/de/news/konzert-news/public-image-ltd-kommen-im-dezember-2027-fuer-drei-konzerte-nach-deutschland/"
+    ],
+    [
+     "JamBase – Saguru im Strom",
+     "https://www.jambase.com/show/saguru-strom-20261204"
+    ]
+   ],
+   "berichterstattung": [
+    "ticketpiloten.de",
+    "mister-mixmania.com",
+    "jambase.com"
+   ]
+  },
+  {
+   "id": "muc-02",
+   "rubrik": "muenchen",
+   "tags": [
+    "München",
+    "Konzerte",
+    "Tickets"
+   ],
+   "kicker": "München · Konzerte · Verlegungen",
+   "titel": "Polyphia abgesagt, Prinzen und Gregorian ziehen um: Was Kartenbesitzer jetzt wissen müssen",
+   "deck": "Das Zenith-Konzert an diesem Freitag fällt aus. Bei mehreren Verlegungen bleiben die Tickets gültig.",
+   "text": [
+    "Wer für diesen Freitagabend Karten für Polyphia im Zenith hat, kann zu Hause bleiben: Das Konzert der US-Instrumentalrockband am 27. November ist abgesagt. Das Stadtmagazin IN München führt den Termin als „Abgesagt“, ebenso der verlinkte Eventim-Eintrag. Wie Käufer ihr Geld zurückbekommen, steht dort nicht; zuständig ist in der Regel die Stelle, bei der die Karte gekauft wurde.",
+    "Die Leipziger Band Die Prinzen verlegt ihr Münchner Konzert der Abschiedstournee „Tschüssi, macht's gut!“ vom Circus Krone in die Olympiahalle. Statt am 31. Oktober 2027 spielt sie nun am Mittwoch, 15. Dezember 2027; Einlass ist um 18 Uhr, Beginn um 19.30 Uhr. Bereits gekaufte Karten bleiben laut Olympiapark gültig, ihre Inhaber bekommen gleichwertige Plätze in der Olympiahalle. Karten gibt es über München Ticket, örtlicher Veranstalter ist Semmel Concerts. Die Tournee war im April angekündigt worden und endet einen Tag nach dem Münchner Abend in Zürich.",
+    "Kurzfristiger ist der Umzug von Gregorian: Die Show von Gregorian am 4. und 5. Dezember 2026 findet nicht im Herkulessaal der Residenz, sondern in der Kleinen Olympiahalle statt. Auch Nothing But Thieves wechseln den Saal: Das Konzert am 20. Januar 2027 wandert von der Olympiahalle ins Zenith. Alle Karten behalten ihre Gültigkeit, teilt der Olympiapark mit.",
+    "Wer Tickets für einen der verlegten Termine hat, sollte die Platzzuordnung prüfen und bei Fragen die Vorverkaufsstelle kontaktieren, über die gekauft wurde."
+   ],
+   "karten": {
+    "vorverkauf": "Die Prinzen und Nothing But Thieves laufen · Gregorian läuft · Polyphia abgesagt",
+    "termin": "Polyphia Fr, 27.11.2026 (abgesagt) · Gregorian Fr, 4.12., und Sa, 5.12.2026 · Nothing But Thieves Mi, 20.1.2027 · Die Prinzen Mi, 15.12.2027, 19.30 Uhr (Einlass 18 Uhr)",
+    "ort": "Zenith; Kleine Olympiahalle (statt Herkulessaal); Zenith (statt Olympiahalle); Olympiahalle (statt Circus Krone)",
+    "stelle": "Die Prinzen: München Ticket (Veranstalter Semmel) · Polyphia: Eventim",
+    "link": "https://www.olympiapark.de/en/events/die-prinzen-n6076"
+   },
+   "quellen": [
+    [
+     "Olympiapark – Die Prinzen",
+     "https://www.olympiapark.de/en/events/die-prinzen-n6076"
+    ],
+    [
+     "Olympiapark – Konzerte",
+     "https://www.olympiapark.de/de/veranstaltungen/konzerte"
+    ],
+    [
+     "IN München – Polyphia",
+     "https://www.in-muenchen.de/?p=1017647"
+    ]
+   ],
+   "berichterstattung": [
+    "olympiapark.de",
+    "in-muenchen.de",
+    "tagesspiegel.de",
+    "stuttgarter-zeitung.de",
+    "nordkurier.de",
+    "giga.de"
+   ]
+  },
+  {
+   "id": "muc-03",
+   "rubrik": "muenchen",
+   "tags": [
+    "München",
+    "Konzerte",
+    "Tickets"
+   ],
+   "kicker": "München · Konzerte · Olympiahalle",
+   "titel": "Von Sarah Brightman bis Night of the Proms: Für den Olympiahallen-Dezember gibt es noch Karten",
+   "deck": "Für keinen der großen Abende bis Weihnachten meldet der städtische Kalender „ausverkauft“ – bei PUR gibt es zusätzlich VIP-Pakete.",
+   "text": [
+    "Die Olympiahalle startet am Dienstag, 1. Dezember, mit Sarah Brightman um 20 Uhr in ihren Weihnachtsmonat. Am Donnerstag, 3. Dezember, spielen BAP um 19.30 Uhr, am Freitag, 4. Dezember, kommt der US-Songwriter Noah Kahan um 20 Uhr. Comedian Chris Tall steht am Samstag, 5. Dezember, um 20 Uhr auf der Bühne.",
+    "Am Samstag, 12. Dezember, lädt Rea Garvey um 20 Uhr zu seiner Show „Christmas Calling“; laut muenchen.de lief der allgemeine Vorverkauf Mitte November und es waren noch Karten verfügbar. Rechtsmediziner Michael Tsokos ist am Dienstag, 15. Dezember, zu Gast, PUR spielen am Mittwoch, 16. Dezember, um 20 Uhr. Für das PUR-Konzert führt München Ticket eigene Angebote mit VIP-Paketen und Upgrades.",
+    "Zum Abschluss vor Weihnachten folgt die Night of the Proms mit drei Vorstellungen: Freitag, 18. Dezember, und Samstag, 19. Dezember, jeweils um 20 Uhr, dazu eine Nachmittagsvorstellung am Sonntag, 20. Dezember, um 15 Uhr. Im neuen Jahr geht es mit Holiday on Ice vom 5. bis 10. Januar weiter, unter anderem mit drei Shows am Samstag, 9. Januar.",
+    "Alle Termine verkauft München Ticket. Preise nennt der Veranstaltungskalender der Stadt nicht, einen Ausverkauft-Vermerk trägt keiner der Abende."
+   ],
+   "karten": {
+    "vorverkauf": "läuft · kein Ausverkauft-Vermerk",
+    "termin": "Sarah Brightman Di, 1.12., 20 Uhr · BAP Do, 3.12., 19.30 Uhr · Noah Kahan Fr, 4.12., 20 Uhr · Chris Tall Sa, 5.12., 20 Uhr · Rea Garvey Sa, 12.12., 20 Uhr · PUR Mi, 16.12., 20 Uhr · Night of the Proms 18./19.12., 20 Uhr, 20.12., 15 Uhr",
+    "ort": "Olympiahalle",
+    "preise": "PUR auch mit VIP-Paketen",
+    "stelle": "München Ticket",
+    "link": "https://www.muenchen.de/veranstaltungen/veranstaltungsorte/olympiahalle-muenchen-programm"
+   },
+   "quellen": [
+    [
+     "muenchen.de – Programm Olympiahalle",
+     "https://www.muenchen.de/veranstaltungen/veranstaltungsorte/olympiahalle-muenchen-programm"
+    ],
+    [
+     "muenchen.de – Rea Garvey's Christmas Calling",
+     "https://www.muenchen.de/veranstaltungen/musical/show/rea-garveys-christmas-calling"
+    ],
+    [
+     "Olympiapark – Konzerte",
+     "https://www.olympiapark.de/de/veranstaltungen/konzerte"
+    ]
+   ],
+   "berichterstattung": [
+    "muenchen.de",
+    "olympiapark.de",
+    "songkick.com",
+    "stereoboard.com"
+   ]
+  },
+  {
+   "id": "muc-04",
+   "rubrik": "muenchen",
+   "tags": [
+    "München",
+    "Konzerte",
+    "Gewinnspiele"
+   ],
+   "kicker": "München · Konzerte · Clubs",
+   "titel": "Jazzanova, Selig, Maustetytöt: Die Clubkonzerte der ersten Dezemberwoche – und wo es Freikarten gibt",
+   "deck": "IN München verlost für mehrere Abende je drei mal zwei Karten. Die ersten Fristen enden schon am Montag.",
+   "text": [
+    "Die erste Dezemberwoche bringt eine Reihe kleinerer Konzerte, für die man noch ohne Gedränge an Karten kommt – oder mit etwas Glück gratis. Am Sonntag, 6. Dezember, spielt das Berliner Produzententeam Jazzanova um 20 Uhr live im Ampere im Muffatwerk. Einen Tag später, am Montag, 7. Dezember, kommen Selig mit ihrer Tour „The EPIC Years“ um 20 Uhr ins Backstage Werk.",
+    "Am Dienstag, 8. Dezember, tritt das finnische Duo Maustetytöt um 20 Uhr im Saal X des Gasteig HP8 auf. Am Mittwoch, 9. Dezember, spielt der Songwriter Hans Williams in der Milla. Außerdem gastiert Saguru am Freitag, 4. Dezember, um 20 Uhr im Strom, Karten gibt es bei Eventim ab 22,70 Euro.",
+    "Für Jazzanova, Selig und Maustetytöt verlost das Stadtmagazin IN München jeweils drei mal zwei Karten. Die Fristen sind knapp: Für Jazzanova endet die Teilnahme am Montag, 30. November, für Selig am Dienstag, 1. Dezember, für Maustetytöt am Mittwoch, 2. Dezember. Gewinner werden per E-Mail benachrichtigt und stehen dann auf der Gästeliste an der Abendkasse. Die Teilnahme ist kostenlos, nötig sind Name, Adresse und Kontaktdaten; der Newsletter ist freiwillig.",
+    "Theaterfreunde können bis 3. Dezember fünf mal zwei Karten für Agatha Christies „Die Mausefalle“ am 9. Dezember im Blutenburg-Theater gewinnen. Weitere Verlosungen, etwa für Accept am 20. Dezember im Zenith, laufen bis 10. Dezember."
+   ],
+   "karten": {
+    "vorverkauf": "läuft · Verlosungen bis 30.11. (Jazzanova), 1.12. (Selig), 2.12. (Maustetytöt)",
+    "termin": "Saguru Fr, 4.12., 20 Uhr · Jazzanova So, 6.12., 20 Uhr · Selig Mo, 7.12., 20 Uhr · Maustetytöt Di, 8.12., 20 Uhr · Hans Williams Mi, 9.12.",
+    "ort": "Strom; Ampere (Muffatwerk); Backstage Werk; Saal X (Gasteig HP8); Milla",
+    "preise": "Saguru ab 22,70 €",
+    "stelle": "Saguru: Eventim · Verlosungen: IN München",
+    "link": "https://www.in-muenchen.de/verlosungen"
+   },
+   "quellen": [
+    [
+     "IN München – Verlosung Jazzanova",
+     "https://www.in-muenchen.de/verlosungen/jazzanova-am-6-12-26-im-muffatwerk-ampere.html"
+    ],
+    [
+     "IN München – Verlosung Selig",
+     "https://www.in-muenchen.de/verlosungen/selig-am-7-12-26-im-backstage-werk.html"
+    ],
+    [
+     "IN München – Verlosung Maustetytöt",
+     "https://www.in-muenchen.de/verlosungen/maustetytoet-am-8-12-26-im-saal-x-hp8.html"
+    ]
+   ],
+   "berichterstattung": [
+    "in-muenchen.de",
+    "jambase.com"
+   ]
+  },
+  {
+   "id": "muc-05",
+   "rubrik": "muenchen",
+   "tags": [
+    "München",
+    "Weihnachten",
+    "Feste"
+   ],
+   "kicker": "München · Advent · Wochenende",
+   "titel": "Harry-Potter-Markt öffnet am Samstag gratis, Christkindltram ab 5 Euro: Was das erste Adventswochenende kostet",
+   "deck": "Auf dem Eis am Stachus zahlen Erwachsene je nach Uhrzeit 8 bis 14 Euro, die Food & Life läuft noch bis Sonntag.",
+   "text": [
+    "Auf der Praterinsel öffnet am Samstag, 28. November, um 19 Uhr ein Harry-Potter-Weihnachtsmarkt. Er läuft bis 6. Dezember, am Sonntag ab 12 Uhr, Montag bis Donnerstag ab 14 Uhr und am zweiten Adventswochenende wieder ab 12 Uhr, jeweils bis 22 Uhr. Der Eintritt ist frei, Tickets oder Reservierungen braucht man nicht. Allerdings kann der Einlass bei vollem Gelände pausieren; letzter Einlass ist um 21.30 Uhr.",
+    "Von der Brunnenschleife am Sendlinger-Tor-Platz fährt ab diesem Freitag die Christkindltram, bis 20. Dezember freitags von 15.30 bis 19.15 Uhr und am Wochenende ab 11 Uhr, alle 45 Minuten. Eine rund halbstündige Runde kostet ab 15 Jahren 5 Euro, für Sechs- bis 14-Jährige 3 Euro, Kleinere fahren gratis. Die Stadt empfiehlt die Online-Buchung über die MVG; vor Ort gibt es nur ein kleines Kontingent gegen Bargeld.",
+    "Beim Münchner Eiszauber am Stachus wird in vier Zeitblöcken gelaufen. Erwachsene zahlen vormittags 8 Euro, am späten Abend ab 19.30 Uhr 14 Euro, Kinder bis elf Jahre 6 bis 10 Euro; Schlittschuhe und Helme gibt es gegen Gebühr zum Leihen. Wer Kulinarisches sucht: Die Genussmesse Food & Life auf dem Messegelände hat bis Sonntag täglich von 9.30 bis 18 Uhr geöffnet. Die Tageskarte kostet 17 Euro, ermäßigt 11 Euro, ab 14 Uhr 10 Euro; Kinder bis zwölf Jahre haben freien Eintritt. Laut Ganz München war der Online-Shop zuletzt gestört, an der Kasse gelten dann die Online-Preise.",
+    "Am Marienplatz haben heute zur ersten Shopping Night teilnehmende Stände des Christkindlmarkts bis 22 Uhr geöffnet. Im Deutschen Museum ist die Sonderausstellung „Freie Maschinen“ mit kinetischer Kunst von Felix Scharstein nur noch bis Sonntag zu sehen."
+   ],
+   "karten": {
+    "vorverkauf": "Christkindltram online über die MVG, Restkarten vor Ort nur bar · Harry-Potter-Markt ohne Tickets",
+    "termin": "Harry-Potter-Weihnachtsmarkt 28.11.–6.12.2026 · Christkindltram 27.11.–20.12. · Food & Life bis So, 29.11., 9.30–18 Uhr",
+    "ort": "Praterinsel; Sendlinger-Tor-Platz; Karlsplatz (Stachus); Messe München",
+    "preise": "Christkindltram 5 €, 6–14 Jahre 3 € · Eiszauber 8–14 €, Kinder 6–10 € · Food & Life 17 €, ermäßigt 11 €, ab 14 Uhr 10 € · Harry-Potter-Markt Eintritt frei",
+    "stelle": "MVG (Christkindltram)",
+    "link": "https://www.muenchen.de/veranstaltungen/freizeit/weihnachten/christkindltram"
+   },
+   "quellen": [
+    [
+     "muenchen.de – Harry-Potter-Weihnachtsmarkt",
+     "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/harry-potter-weihnachtsmarkt"
+    ],
+    [
+     "muenchen.de – Christkindltram",
+     "https://www.muenchen.de/veranstaltungen/freizeit/weihnachten/christkindltram"
+    ],
+    [
+     "muenchen.de – Münchner Eiszauber",
+     "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/muenchner-eiszauber"
+    ],
+    [
+     "Ganz München – Food & Life",
+     "https://aktuell.ganz-muenchen.de/food-life-2026-genussmesse-zum-advent-auf-der-messe-muenchen/17199/"
+    ]
+   ],
+   "berichterstattung": [
+    "muenchen.de",
+    "ganz-muenchen.de"
+   ]
+  }
+ ],
+ "feuilleton": [
+  {
+   "id": "feuil-weisheit",
+   "art": "weisheit",
+   "tags": [
+    "Weisheit"
+   ],
+   "kicker": "Weisheit des Tages",
+   "titel": "Vom Wettlauf der Erfindungsgabe",
+   "zitat": "„Menschlicher Scharfsinn kann keine Geheimschrift ersinnen, die menschlicher Scharfsinn nicht wieder entschlüsseln könnte.“",
+   "urheber": "Edgar Allan Poe, A Few Words on Secret Writing (1841); deutsche Übertragung",
+   "text": "Poe, selbst begeisterter Rätsellöser, forderte die Leser von Graham's Magazine auf, ihm Geheimschriften zu schicken, und knackte sie reihenweise. Im Original heißt es: „human ingenuity cannot concoct a cipher which human ingenuity cannot resolve“. Der Satz passt zum Vortrag des Tages: Die moderne Kryptografie versucht, Poe zu widerlegen – nicht mit Geheimnistuerei, sondern mit Rechenaufgaben, die selbst Computern zu schwer sind."
+  },
+  {
+   "id": "feuil-witz",
+   "art": "witz",
+   "tags": [
+    "Humor"
+   ],
+   "kicker": "Witz des Tages",
+   "titel": "Schlüsselfrage",
+   "text": "Sagt der Informatiker zu seiner Frau: „Schatz, ich habe dir meinen öffentlichen Schlüssel geschickt, jetzt kannst du mir alles sicher mitteilen.“ – Sie: „Prima. Dann teile ich dir sicher mit, dass dein Haustürschlüssel immer noch auf dem Küchentisch liegt.“"
+  },
+  {
+   "id": "feuil-raetsel",
+   "art": "raetsel",
+   "tags": [
+    "Rätsel"
+   ],
+   "kicker": "Rätsel des Tages",
+   "titel": "Cäsars Gruß",
+   "text": "Julius Cäsar soll geheime Botschaften verschlüsselt haben, indem er jeden Buchstaben um drei Stellen im Alphabet verschob: Aus A wurde D, aus B wurde E, und so weiter. Welches Wort verbirgt sich hinter „ZHOWERWH“?",
+   "loesung": "WELTBOTE. Jeder Buchstabe wird um drei Stellen zurückgeschoben: Z→W, H→E, O→L, W→T, E→B, R→O, W→T, H→E."
+  }
+ ],
+ "vortrag": {
+  "id": "vortrag",
+  "fachgebiet": "Informatik",
+  "tags": [
+   "Vortrag",
+   "Informatik"
+  ],
+  "titel": "Das offene Vorhängeschloss: Wie funktioniert Verschlüsselung mit öffentlichem Schlüssel?",
+  "einstieg": "Wie kann man mit einem Fremden ein Geheimnis teilen, ohne sich je vorher getroffen zu haben – und ohne dass ein Lauscher in der Leitung mitliest?",
+  "text": [
+   "Jahrhundertelang hatte jede Verschlüsselung dasselbe Problem: Sender und Empfänger brauchten denselben geheimen Schlüssel. Wer eine verschlüsselte Nachricht lesen wollte, musste diesen Schlüssel vorher auf sicherem Weg bekommen haben, etwa per Bote. Fachleute nennen das symmetrische Verschlüsselung. Im Internet, wo wir täglich mit Banken, Händlern und Behörden sprechen, die wir nie getroffen haben, wäre das unpraktikabel.",
+   "Die Lösung heißt asymmetrische oder Public-Key-Verschlüsselung. Jeder Teilnehmer besitzt hier ein Schlüsselpaar: einen öffentlichen Schlüssel, den er jedem geben darf, und einen privaten, den nur er kennt. Was mit dem öffentlichen Schlüssel verschlüsselt wurde, lässt sich nur mit dem passenden privaten Schlüssel wieder öffnen. Die Idee veröffentlichten Whitfield Diffie und Martin Hellman 1976, ein Jahr später stellten Ron Rivest, Adi Shamir und Leonard Adleman mit RSA das erste praktisch nutzbare Verfahren dieser Art vor.",
+   "Ein anschauliches Bild ist ein offenes Vorhängeschloss. Ich verteile viele offene Schlösser an alle, die mir schreiben wollen. Jeder kann damit eine Kiste zuschnappen lassen, aber aufschließen kann sie nur ich, denn den Schlüssel habe nur ich. Mathematisch steckt dahinter eine Einbahnstraße: Zwei große Primzahlen miteinander zu multiplizieren ist leicht, das Ergebnis wieder in seine Faktoren zu zerlegen dagegen so mühsam, dass selbst schnelle Computer bei ausreichend großen Zahlen daran scheitern.",
+   "Im Alltag begegnet uns das Verfahren ständig, meist unbemerkt. Das Schloss-Symbol im Browser bedeutet, dass Rechner und Webseite sich per Public-Key-Verfahren auf einen gemeinsamen Sitzungsschlüssel geeinigt haben. Danach übernimmt eine schnellere symmetrische Verschlüsselung. Umgekehrt angewendet ergibt die Technik digitale Signaturen: Wer mit seinem privaten Schlüssel unterschreibt, kann von allen mit dem öffentlichen Schlüssel überprüft werden. So lassen sich Software-Updates, Ausweise und E-Mails gegen Fälschung schützen.",
+   "Offen ist vor allem die Zukunft: Ein ausreichend großer Quantencomputer könnte mit dem Shor-Algorithmus Zahlen so schnell zerlegen, dass RSA unsicher würde. Deshalb hat die US-Normenbehörde NIST 2024 erste Standards für die sogenannte Post-Quanten-Kryptografie veröffentlicht, die auf anderen, auch für Quantenrechner schwierigen Rechenaufgaben beruhen. Die Umstellung des Internets darauf hat bereits begonnen."
+  ],
+  "merksaetze": [
+   "Beim Public-Key-Verfahren darf der öffentliche Schlüssel jeder kennen, nur der private bleibt geheim.",
+   "Die Sicherheit beruht auf Rechenaufgaben, die in eine Richtung leicht und rückwärts extrem schwer sind.",
+   "Quantencomputer bedrohen heutige Verfahren, deshalb entstehen neue Post-Quanten-Standards."
+  ],
+  "begriffe": [
+   [
+    "Symmetrische Verschlüsselung",
+    "Ver- und Entschlüsseln mit demselben geheimen Schlüssel"
+   ],
+   [
+    "RSA",
+    "1977 vorgestelltes Public-Key-Verfahren, benannt nach Rivest, Shamir und Adleman"
+   ],
+   [
+    "Digitale Signatur",
+    "mit dem privaten Schlüssel erzeugte elektronische Unterschrift, die jeder mit dem öffentlichen Schlüssel prüfen kann"
+   ],
+   [
+    "Post-Quanten-Kryptografie",
+    "Verfahren, die auch gegen Angriffe mit Quantencomputern sicher sein sollen"
+   ]
+  ],
+  "quellen": [
+   [
+    "Cloudflare: Wie funktioniert die Public-Key-Kryptographie?",
+    "https://www.cloudflare.com/de-de/learning/ssl/how-does-public-key-encryption-work/"
+   ],
+   [
+    "heise: Was man über Kryptografie wissen sollte",
+    "https://heise.de/-5001908"
+   ],
+   [
+    "Studyflix: Asymmetrische Verschlüsselung",
+    "https://studyflix.de/informatik/asymmetrische-verschlusselung-1609"
+   ]
+  ]
+ },
+ "muenchen_schlagzeilen": [
+  {
+   "titel": "Zweite Großrazzia binnen 48 Stunden: 500 Beamte von Polizei und Zoll im Bahnhofsviertel",
+   "satz": "Es ging um Schwarzarbeit und illegale Substanzen; bei der Razzia am Dienstag waren 15 Verstöße festgestellt worden, die neue Bilanz soll am Freitag folgen.",
+   "quelle": "Abendzeitung",
+   "url": "https://abendzeitung-muenchen.de/muenchen/500-polizisten-im-einsatz-schon-wieder-grossrazzia-im-bahnhofsviertel-art-1175864"
+  },
+  {
+   "titel": "Sparzwang: Stadt will die Bürgerbüros an der Forstenrieder Allee und der Leonrodstraße schließen",
+   "satz": "Die Schließungen 2027 und 2028 sollen rund 296.000 Euro im Jahr sparen; Stellen fallen laut KVR nicht weg.",
+   "quelle": "t-online München",
+   "url": "https://muenchen.t-online.de/region/muenchen/id_101543974/stadt-muenchen-schliesst-zwei-buergerbueros-welche-stadtteile-betroffen-sind.html"
+  },
+  {
+   "titel": "U3 und U6 fahren ab Samstag wieder durchgehend über Poccistraße und Goetheplatz",
+   "satz": "Die Ersatzbusse enden nach dem 27. November; vom 12. April bis 1. August 2027 wird der Abschnitt erneut komplett gesperrt.",
+   "quelle": "muenchen.de",
+   "url": "https://www.muenchen.de/verkehr/aktuell/u3-und-u6-sperrungen-und-ersatzverkehr-so-kommt-ihr-ans-ziel"
+  },
+  {
+   "titel": "Erster Schnee: DWD warnt am Freitagvormittag vor Glätte und Frost, Züge nach Salzburg verspätet",
+   "satz": "Bis 11 Uhr droht Glätte bei rund minus 2 Grad; am Donnerstag hatten Züge Richtung Kufstein und Salzburg bis zu zwei Stunden Verspätung.",
+   "quelle": "t-online München",
+   "url": "https://muenchen.t-online.de/region/muenchen/id_101548588/muenchen-amtliche-warnungen-vor-glaette-und-leichtem-frost-am-freitag.html"
+  },
+  {
+   "titel": "Nach dem 1:2 in Lille: Kimmich kritisiert die Bayern-Bosse für öffentliche Musiala-Debatte",
+   "satz": "Dass Hoeneß und Rummenigge über Musialas Gesundheit und einen Gehaltsverzicht gesprochen hatten, nannte Kimmich ein „absolutes No-Go“.",
+   "quelle": "t-online München",
+   "url": "https://muenchen.t-online.de/region/muenchen/id_101546788/zoff-beim-fc-bayern-muenchen-kimmich-stellt-sich-gegen-die-eigenen-bosse.html"
+  }
+ ],
+ "vorverkauf": [
+  {
+   "start": "2026-12-01T10:00",
+   "veranstaltung": "Residenztheater: alle Januar-Vorstellungen",
+   "termin": "Januar 2027",
+   "ort": "Residenztheater, Cuvilliéstheater, Marstall",
+   "stelle": "Residenztheater",
+   "url": "https://www.residenztheater.de/karten/",
+   "hinweis": "allgemeiner Vorverkauf"
+  },
+  {
+   "start": "2026-12-02T10:00",
+   "veranstaltung": "Chase Atlantic",
+   "termin": "15.4.2027",
+   "ort": "Olympiahalle",
+   "stelle": "Ticketmaster",
+   "url": "https://www.ticketpiloten.de/chase-atlantic-tickets/",
+   "hinweis": "Artist-Presale; zeitgleich Telekom- und PayPal-Prio-Tickets"
+  },
+  {
+   "start": "2026-12-03T10:00",
+   "veranstaltung": "Chase Atlantic",
+   "termin": "15.4.2027",
+   "ort": "Olympiahalle",
+   "stelle": "Ticketmaster",
+   "url": "https://www.ticketpiloten.de/chase-atlantic-tickets/",
+   "hinweis": "Ticketmaster-Presale"
+  },
+  {
+   "start": "2026-12-03T12:00",
+   "veranstaltung": "Chase Atlantic",
+   "termin": "15.4.2027",
+   "ort": "Olympiahalle",
+   "stelle": "Spotify/Ticketmaster",
+   "url": "https://www.ticketpiloten.de/chase-atlantic-tickets/",
+   "hinweis": "Spotify-Presale"
+  },
+  {
+   "start": "2026-12-04T10:00",
+   "veranstaltung": "Chase Atlantic",
+   "termin": "15.4.2027",
+   "ort": "Olympiahalle",
+   "stelle": "Ticketmaster, Eventim",
+   "url": "https://www.ticketpiloten.de/chase-atlantic-tickets/",
+   "hinweis": "allgemeiner Vorverkauf; Preise noch nicht veröffentlicht"
+  }
+ ],
+ "aktionen": [
+  {
+   "kategorie": "Freizeit & Erlebnis",
+   "titel": "Christkindltram: Adventsrundfahrt ab 5 Euro",
+   "anbieter": "MVG / Landeshauptstadt München",
+   "angebot": "Rund 30 Minuten durch die Altstadt ab Sendlinger Tor: ab 15 Jahren 5 €, 6–14 Jahre 3 €, unter 6 gratis.",
+   "wann": "27.11.–20.12.2026; Fr 15.30–19.15 Uhr, Sa/So 11–19.15 Uhr, alle 45 Minuten",
+   "buchen_bis": "2026-12-20",
+   "hinweis": "Online-Buchung über die MVG empfohlen, höchstens 10 Karten pro Buchung; vor Ort nur kleines Restkontingent, nur bar. Am 27.11. auf muenchen.de geprüft.",
+   "frueh": true,
+   "url": "https://www.muenchen.de/veranstaltungen/freizeit/weihnachten/christkindltram"
+  },
+  {
+   "kategorie": "Mode & Designerläden",
+   "titel": "Shopping Nights am Christkindlmarkt",
+   "anbieter": "Landeshauptstadt München",
+   "angebot": "Teilnehmende Stände des Christkindlmarkts am Marienplatz haben bis 22 Uhr geöffnet.",
+   "wann": "Fr, 27.11. (heute), und Sa, 12.12.2026",
+   "buchen_bis": "2026-12-12",
+   "hinweis": "Teilnahme der Stände freiwillig, nicht alle machen mit. Am 27.11. auf muenchen.de geprüft.",
+   "frueh": false,
+   "url": "https://www.muenchen.de/veranstaltungen/muenchner-christkindlmarkt-marienplatz"
+  },
+  {
+   "kategorie": "Freizeit & Erlebnis",
+   "titel": "Harry-Potter-Weihnachtsmarkt auf der Praterinsel",
+   "anbieter": "muenchen.de (Veranstalter nicht genannt)",
+   "angebot": "Themen-Weihnachtsmarkt, Eintritt frei, ohne Tickets oder Reservierung.",
+   "wann": "28.11.–6.12.2026; Sa, 28.11., 19–22 Uhr, So 12–22 Uhr, Mo–Do 14–22 Uhr, Fr–So 4.–6.12. 12–22 Uhr",
+   "buchen_bis": "2026-12-06",
+   "hinweis": "Letzter Einlass 21.30 Uhr, bei vollem Gelände Einlasspausen möglich. Am 27.11. auf muenchen.de geprüft; eine Veranstalterseite ist dort nicht verlinkt.",
+   "frueh": false,
+   "url": "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/harry-potter-weihnachtsmarkt"
+  },
+  {
+   "kategorie": "Freizeit & Erlebnis",
+   "titel": "Himmelswerkstatt: Gratis-Basteln für Kinder im Neuen Rathaus",
+   "anbieter": "Landeshauptstadt München / Kindermuseum",
+   "angebot": "Kostenloses Kreativangebot für Kinder von 6 bis 12 Jahren, täglich 14.30–16 und 16.30–18 Uhr.",
+   "wann": "bis 13.12.2026",
+   "buchen_bis": "2026-12-13",
+   "hinweis": "Anmeldung beim Kindermuseum München, frühestens zehn Tage vor dem Wunschtermin; Treffpunkt Fischbrunnen. Am 27.11. auf muenchen.de geprüft.",
+   "frueh": true,
+   "url": "https://www.muenchen.de/veranstaltungen/muenchner-christkindlmarkt-marienplatz"
+  },
+  {
+   "kategorie": "Freizeit & Erlebnis",
+   "titel": "Münchner Eiszauber am Stachus: günstiger am Vormittag",
+   "anbieter": "Münchner Eiszauber (laut muenchen.de)",
+   "angebot": "Eislaufen im Zeitblock: Erwachsene 8 € (10.30–13 Uhr) bis 14 € (19.30–22 Uhr), Kinder bis 11 Jahre 6–10 €.",
+   "wann": "bis 10.1.2027, täglich 10.30–22 Uhr",
+   "buchen_bis": "2027-01-10",
+   "hinweis": "Ein Ticket gilt für einen Zeitblock; Schlittschuh- und Helmverleih gegen Gebühr (Preis nicht genannt). Themenabende wie „Tracht on Ice“ ohne Preisangabe. Am 27.11. auf muenchen.de geprüft.",
+   "frueh": false,
+   "url": "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/muenchner-eiszauber"
+  },
+  {
+   "kategorie": "Restaurants & Bars",
+   "titel": "Food & Life: Nachmittagsticket für 10 Euro",
+   "anbieter": "Food & Life, Messe München",
+   "angebot": "Genussmesse in den Hallen A4/A5: Tageskarte 17 €, ermäßigt 11 €, ab 14 Uhr 10 €, Fünferkarte 51 €; Kinder bis 12 frei.",
+   "wann": "bis So, 29.11.2026, täglich 9.30–18 Uhr",
+   "buchen_bis": "2026-11-29",
+   "hinweis": "Laut Ganz München (22./24.11.) war der Online-Shop gestört, die Tageskassen nehmen dann die Online-Preise. Die Anbieterseite food-life.de war am 27.11. nicht abrufbar; Angaben deshalb nicht direkt beim Veranstalter geprüft.",
+   "frueh": false,
+   "url": "https://aktuell.ganz-muenchen.de/food-life-2026-genussmesse-zum-advent-auf-der-messe-muenchen/17199/"
+  },
+  {
+   "kategorie": "Theater & Konzerte",
+   "titel": "Singen unterm Christbaum vor der Michaelskirche",
+   "anbieter": "Landeshauptstadt München",
+   "angebot": "Gemeinsames Adventssingen, etwa eine halbe Stunde, kostenlos; Liederhefte vor Ort.",
+   "wann": "Mi, 2., 9. und 16.12.2026, jeweils 16.30 Uhr",
+   "buchen_bis": "2026-12-16",
+   "hinweis": "Texte auch in Braille und Großdruck, Übersetzung in Gebärdensprache. Am 27.11. auf muenchen.de geprüft.",
+   "frueh": false,
+   "url": "https://www.muenchen.de/veranstaltungen/muenchner-christkindlmarkt-marienplatz"
+  },
+  {
+   "kategorie": "Theater & Konzerte",
+   "titel": "Adventsmusik live vom Rathausbalkon",
+   "anbieter": "muenchen.de / Christkindlmarkt",
+   "angebot": "Bläser, Chöre und Volksmusik vom Balkon des Neuen Rathauses, rund 30 Minuten, auf dem Marienplatz.",
+   "wann": "bis 24.12.2026, So–Do ab 17.15 Uhr; am 24.12. Turmbläser um 12 Uhr",
+   "buchen_bis": "2026-12-24",
+   "hinweis": "Programm der Gruppen auf der Seite. Am 27.11. geprüft; einen Eintrittspreis nennt die Seite nicht.",
+   "frueh": false,
+   "url": "https://www.muenchen.de/veranstaltungen/muenchner-christkindlmarkt-marienplatz"
+  },
+  {
+   "kategorie": "Freizeit & Erlebnis",
+   "titel": "Großer Krampuslauf durch die Altstadt",
+   "anbieter": "Landeshauptstadt München",
+   "angebot": "Mehr als 300 Krampusse, Perchten und Klausen aus rund 25 Gruppen vom Frauenplatz bis zum Alten Rathaus.",
+   "wann": "So, 13.12.2026, 15–17 Uhr",
+   "buchen_bis": "2026-12-13",
+   "hinweis": "Bis zu 50.000 Zuschauer erwartet, früh kommen. Am 27.11. auf muenchen.de geprüft.",
+   "frueh": false,
+   "url": "https://www.muenchen.de/veranstaltungen/weihnachten/krampuslauf-2026"
+  },
+  {
+   "kategorie": "Freizeit & Erlebnis",
+   "titel": "Tollwood-Winterfestival: Eintritt frei, Silvesterparty nur mit Vorverkaufskarte",
+   "anbieter": "Tollwood (laut muenchen.de)",
+   "angebot": "Gelände und Markt der Ideen gratis; rund 90 Prozent der 416 Veranstaltungen kostenlos, darunter etwa 70 Hexenkessel-Konzerte.",
+   "wann": "bis 23.12.2026; Mo–Fr ab 14 Uhr, Sa/So ab 11 Uhr; Silvesterparty 31.12. ab 19 Uhr",
+   "buchen_bis": "2026-12-31",
+   "hinweis": "Für Grand-Chapiteau-Shows und die Silvesterparty braucht man Karten (Preise auf der Seite nicht genannt); manche Performance-Shows erfordern eine kostenlose Reservierung. Habeck-Gespräch am 21.12. ausverkauft. Am 27.11. auf muenchen.de geprüft.",
+   "frueh": true,
+   "url": "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/tollwood-winterfestival-2026"
+  }
+ ],
+ "gewinnspiele": [
+  {
+   "art": "gewinnspiel",
+   "titel": "Jazzanova live im Ampere",
+   "anbieter": "IN München",
+   "gewinn": "3 × 2 Karten (Gästeliste) für So, 6.12.2026, 20 Uhr",
+   "bis": "2026-11-30",
+   "teilnahme": "Online-Formular auf der Verlosungsseite; Newsletter optional",
+   "pruefung": "Etabliertes Stadtmagazin (Stadtmagazin München GmbH, Impressum), eigene Seite, kostenlos, keine Kaufpflicht, Teilnahmebedingungen verlinkt; am 27.11. geprüft",
+   "url": "https://www.in-muenchen.de/verlosungen/jazzanova-am-6-12-26-im-muffatwerk-ampere.html"
+  },
+  {
+   "art": "gewinnspiel",
+   "titel": "SQAD Futsal Challenge: Deutschland gegen Brasilien im SAP Garden",
+   "anbieter": "IN München",
+   "gewinn": "3 × 2 VIP-Tickets für Mi, 9.12.2026, 18 Uhr, inkl. Buffet und Getränken",
+   "bis": "2026-11-30",
+   "teilnahme": "Online-Formular auf der Verlosungsseite; Newsletter optional",
+   "pruefung": "Etabliertes Stadtmagazin, eigene Seite, kostenlos, keine Kaufpflicht, Teilnahmebedingungen verlinkt; in der Übersicht als „Anzeige“ markiert; am 27.11. geprüft",
+   "url": "https://www.in-muenchen.de/verlosungen/sqad-futsal-challenge-deutschland-vs-weltmeister-brasilien-am-9-dezember.html"
+  },
+  {
+   "art": "gewinnspiel",
+   "titel": "Selig im Backstage Werk",
+   "anbieter": "IN München",
+   "gewinn": "3 × 2 Karten (Gästeliste) für Mo, 7.12.2026, 20 Uhr",
+   "bis": "2026-12-01",
+   "teilnahme": "Online-Formular auf der Verlosungsseite; Newsletter optional",
+   "pruefung": "Etabliertes Stadtmagazin, eigene Seite, kostenlos, keine Kaufpflicht, Teilnahmebedingungen verlinkt; am 27.11. geprüft",
+   "url": "https://www.in-muenchen.de/verlosungen/selig-am-7-12-26-im-backstage-werk.html"
+  },
+  {
+   "art": "gewinnspiel",
+   "titel": "Maustetytöt im Saal X (Gasteig HP8)",
+   "anbieter": "IN München",
+   "gewinn": "3 × 2 Karten (Gästeliste) für Di, 8.12.2026, 20 Uhr",
+   "bis": "2026-12-02",
+   "teilnahme": "Online-Formular auf der Verlosungsseite; Newsletter optional",
+   "pruefung": "Etabliertes Stadtmagazin, eigene Seite, kostenlos, keine Kaufpflicht, Teilnahmebedingungen verlinkt; am 27.11. geprüft",
+   "url": "https://www.in-muenchen.de/verlosungen/maustetytoet-am-8-12-26-im-saal-x-hp8.html"
+  },
+  {
+   "art": "gewinnspiel",
+   "titel": "„Die Mausefalle“ im Blutenburg-Theater",
+   "anbieter": "IN München",
+   "gewinn": "5 × 2 Karten für die Vorstellung am 9.12.2026",
+   "bis": "2026-12-03",
+   "teilnahme": "Online-Formular auf der Verlosungsseite; Newsletter optional",
+   "pruefung": "Etabliertes Stadtmagazin, eigene Seite, kostenlos, keine Kaufpflicht, Teilnahmebedingungen verlinkt; am 27.11. geprüft",
+   "url": "https://www.in-muenchen.de/verlosungen/die-mausefalle-am-9-12-im-blutenburg-theater.html"
+  },
+  {
+   "art": "gewinnspiel",
+   "titel": "Accept im Zenith",
+   "anbieter": "IN München",
+   "gewinn": "3 × 2 Karten für So, 20.12.2026, 19 Uhr (mit Dynazty und Tailgunner)",
+   "bis": "2026-12-10",
+   "teilnahme": "Online-Formular auf der Verlosungsseite; Newsletter optional",
+   "pruefung": "Etabliertes Stadtmagazin, eigene Seite, kostenlos, keine Kaufpflicht, Teilnahmebedingungen verlinkt; am 27.11. geprüft",
+   "url": "https://www.in-muenchen.de/verlosungen/accept-am-20-12-im-zenith.html"
+  },
+  {
+   "art": "gewinnspiel",
+   "titel": "Meisterkonzert: Bachs Brandenburgische Konzerte im Herkulessaal",
+   "anbieter": "IN München",
+   "gewinn": "10 × 2 Karten für Di, 22.12.2026, 19.30 Uhr",
+   "bis": "2026-12-10",
+   "teilnahme": "Online-Formular auf der Verlosungsseite; Newsletter optional",
+   "pruefung": "Etabliertes Stadtmagazin, eigene Seite, kostenlos, keine Kaufpflicht, Teilnahmebedingungen verlinkt; am 27.11. geprüft",
+   "url": "https://www.in-muenchen.de/verlosungen/meisterkonzert-bachs-brandenburgische-konzerte-am-22-12-im-herkulessaal.html"
+  },
+  {
+   "art": "gewinnspiel",
+   "titel": "„Der Nussknacker“ im Prinzregententheater",
+   "anbieter": "IN München",
+   "gewinn": "3 × 2 Karten für die Vorstellung am 26.12.2026",
+   "bis": "2026-12-10",
+   "teilnahme": "Online-Formular auf der Verlosungsseite; Newsletter optional",
+   "pruefung": "Etabliertes Stadtmagazin, eigene Seite, kostenlos, keine Kaufpflicht, Teilnahmebedingungen verlinkt; am 27.11. geprüft",
+   "url": "https://www.in-muenchen.de/verlosungen/der-nussknacker-am-26-12-im-prinzregententheater.html"
+  },
+  {
+   "art": "gewinnspiel",
+   "titel": "„Breakin' Circus“ im Prinzregententheater",
+   "anbieter": "IN München",
+   "gewinn": "3 × 2 Karten (Termin auf der Seite uneinheitlich: 16.12., 29.12. oder 6.1.)",
+   "bis": "2026-12-10",
+   "teilnahme": "Online-Formular auf der Verlosungsseite; Newsletter optional",
+   "pruefung": "Etabliertes Stadtmagazin, eigene Seite, kostenlos, keine Kaufpflicht, Teilnahmebedingungen verlinkt; am 27.11. geprüft, Vorstellungsdatum vor Teilnahme prüfen",
+   "url": "https://www.in-muenchen.de/verlosungen/breakin-circus-am-16-12-im-prinzregententheater.html"
+  },
+  {
+   "art": "gewinnspiel",
+   "titel": "Kat Frankie „Bodies“ in der Isarphilharmonie",
+   "anbieter": "IN München",
+   "gewinn": "5 × 2 Karten für So, 14.2.2027, 20 Uhr",
+   "bis": "2026-12-10",
+   "teilnahme": "Online-Formular auf der Verlosungsseite; Newsletter optional",
+   "pruefung": "Etabliertes Stadtmagazin, eigene Seite, kostenlos, keine Kaufpflicht, Teilnahmebedingungen verlinkt; am 27.11. geprüft",
+   "url": "https://www.in-muenchen.de/verlosungen/kat-frankie-bodies-am-14-2-in-der-isarphilharmonie.html"
+  },
+  {
+   "art": "gewinnspiel",
+   "titel": "Philipp Poisel im Circus Krone",
+   "anbieter": "IN München",
+   "gewinn": "5 × 2 Karten für Mo, 10.5.2027, 19 Uhr",
+   "bis": "2026-12-10",
+   "teilnahme": "Online-Formular auf der Verlosungsseite; Newsletter optional",
+   "pruefung": "Etabliertes Stadtmagazin, eigene Seite, kostenlos, keine Kaufpflicht, Teilnahmebedingungen verlinkt; am 27.11. geprüft",
+   "url": "https://www.in-muenchen.de/verlosungen/philipp-poisel-am-10-5-im-circus-krone.html"
+  }
+ ],
+ "muenchen_stand": "2026-11-27"
+}
