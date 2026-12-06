@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-03",
+ "stand": "2026-12-06",
  "artikel": [
   {
    "id": "muc-01",
@@ -10,49 +10,47 @@
     "Karten"
    ],
    "kicker": "München · Konzerte · Vorverkauf",
-   "titel": "Bon Jovi und Backstreet Boys: Am Freitag startet der allgemeine Vorverkauf für drei Stadionabende in der Allianz Arena",
-   "deck": "Nach mehreren Presale-Runden gehen am 4. Dezember die frei verkäuflichen Karten für Bon Jovi um 10 Uhr und für die Backstreet Boys um 12 Uhr online.",
+   "titel": "Bruno Mars kommt 2027 nur nach München: Presale am Donnerstag, freier Verkauf am Freitag",
+   "deck": "Für das einzige Deutschlandkonzert der „Romantic Tour“ am 11. Juli 2027 in der Allianz Arena läuft die Registrierung für den Artist-Presale nur noch bis Sonntagnacht.",
    "text": [
-    "Für zwei der größten Münchner Konzertereignisse des Sommers 2027 beginnt am Freitag, 4. Dezember, der allgemeine Vorverkauf. Bon Jovi spielen auf ihrer „Forever Tour“ am Mittwoch, 16. Juni 2027, in der Allianz Arena; der Termin wurde erst am 1. Dezember zusätzlich angekündigt. Weil das Olympiastadion 2027 wegen Sanierung geschlossen bleibt, weicht die Band in das Fußballstadion aus. Die Backstreet Boys kommen mit ihrer Show „Into The Millennium – Homecoming“ gleich zweimal, am Freitag, 30. Juli, und Samstag, 31. Juli 2027, jeweils um 20 Uhr.",
-    "Bei Bon Jovi liefen bereits Presales für Fanclub-Mitglieder (2. Dezember, 8 bis 9 Uhr), für PayPal- und Telekom-Kunden (ab 2. Dezember, 10 Uhr) und am Donnerstag, 3. Dezember, ab 10 Uhr für Ticketmaster-Kunden; die Vorverkaufsphasen enden laut Rolling Stone am Freitag um 9 Uhr. Der freie Verkauf startet am 4. Dezember um 10 Uhr bei Ticketmaster. Laut inFranken liegen die günstigsten Karten bei 75 Euro, reguläre Tribünenplätze kosten 130 bis 180 Euro, Golden-Circle-VIP-Pakete mehr als 1.800 Euro.",
-    "Für die Backstreet Boys gab es einen Fanclub-Presale am 1. Dezember um 10 Uhr, PayPal- und Telekom-Prio-Tickets ab 12 Uhr und am 2. Dezember einen Ticketmaster-Presale ohne Code (höchstens acht Karten pro Person). Der allgemeine Verkauf beginnt am Freitag um 12 Uhr über Ticketmaster und Live Nation; Hospitality-Pakete mit Business-Club-Zugang verkauft München Ticket. Preise, Vorgruppen und Einlasszeiten waren bis zuletzt nicht veröffentlicht. Die Show stammt aus der Sphere in Las Vegas und stellt das Album „Millennium“ von 1999 in den Mittelpunkt.",
-    "Ein Platz in einem Presale garantiert keine Karte, und die Kontingente können sich je nach Phase unterscheiden. Wer leer ausgeht, sollte nur über die offiziellen Anbieter kaufen."
+    "Bruno Mars spielt im kommenden Sommer ein einziges Konzert in Deutschland: Am Sonntag, 11. Juli 2027, tritt der US-Sänger mit seiner „Romantic Tour“ in der Allianz Arena auf. Die Arena hat den Termin am 3. Dezember bekanntgegeben. Als Gäste sind laut Ticketmaster Janelle Monáe sowie Anderson .Paak angekündigt, der als DJ Pee .Wee auflegt und mit Mars einen Silk-Sonic-Teil bestreitet.",
+    "Der Kartenverkauf läuft in zwei Stufen. Zuerst gibt es einen Artist-Presale am Donnerstag, 10. Dezember, um 10 Uhr bei Ticketmaster. Zugang haben nur Fans, die sich vorher auf der offiziellen Tourseite registriert haben. Diese Registrierung endet am Sonntag, 6. Dezember, um 23.59 Uhr. Man kann bis zu drei Konzerte auswählen, der Zugangslink kommt per E-Mail. Eine Karte ist damit nicht garantiert. Der allgemeine Verkauf beginnt am Freitag, 11. Dezember, um 10 Uhr. Laut Hallo München hat Ticketmaster den Verkauf für diesen Termin exklusiv, Hospitality-Pakete verkauft München Ticket. Die Arena verweist außerdem auf eine weltweite Partnerschaft mit Visa: Karteninhaber sollen Zugang zu Tickets und Hospitality-Angeboten bekommen. Einen eigenen Termin dafür nennt sie nicht.",
+    "Offizielle Preise standen bis zuletzt nicht fest. Die Stuttgarter Zeitung nennt zum Vergleich die Berliner Preise vom Juni 2026: Sitzplätze für etwa 82 bis 232 Euro, Innenraum-Stehplätze für 128 Euro, Golden Circle für 163 und 197 Euro. Daraus schließt sie auf etwa 80 bis 250 Euro für normale Karten. Hallo München schätzt ab etwa 100 Euro, die besten Plätze für 400 Euro und mehr. Beides sind Schätzungen.",
+    "Laut Hallo München verkaufte die Tour beim ersten Verkaufsstart im Januar 2,1 Millionen Karten an einem Tag, die Berliner und Londoner Konzerte 2026 waren ausverkauft. Das Blatt rät, vorab ein Ticketmaster-Konto anzulegen und nur bei offiziellen Anbietern zu kaufen, nicht auf überteuerten Zweitmärkten."
    ],
    "karten": {
-    "vorverkauf": "Bon Jovi: allgemein Fr, 4.12.2026, 10 Uhr · Backstreet Boys: allgemein Fr, 4.12.2026, 12 Uhr",
-    "termin": "Bon Jovi Mi, 16.6.2027 · Backstreet Boys Fr, 30.7., und Sa, 31.7.2027, jeweils 20 Uhr",
+    "vorverkauf": "Registrierung bis So, 6.12.2026, 23.59 Uhr · Artist-Presale Do, 10.12.2026, 10 Uhr · allgemein Fr, 11.12.2026, 10 Uhr",
+    "termin": "So, 11.7.2027",
     "ort": "Allianz Arena",
-    "preise": "Bon Jovi ab 75 €, Tribüne 130–180 €, VIP über 1.800 € (laut inFranken) · Backstreet Boys noch nicht veröffentlicht",
-    "stelle": "Ticketmaster (BSB auch Live Nation; Hospitality München Ticket)",
-    "link": "https://blog.ticketmaster.de/musik/bon-jovi-tour-2027-deutschland-konzerte-duesseldorf-munchen-ticket-vorverkauf-19872/"
+    "preise": "noch nicht veröffentlicht (Schätzungen: ca. 80–250 €)",
+    "stelle": "Ticketmaster (Hospitality: München Ticket)",
+    "link": "https://blog.ticketmaster.de/musik/bruno-mars-the-romantic-tourr-2027-konzert-muenchen-presale-19899/"
    },
    "quellen": [
     [
-     "t-online München",
-     "https://muenchen.t-online.de/region/muenchen/id_101555410/bon-jovi-zusatzkonzert-2027-in-muenchen-vorverkauf-startet.html"
+     "Allianz Arena",
+     "https://allianz-arena.com/de/news/2026/12/konzert-highlight-bruno-mars-im-juli-2027-in-der-allianz-arena"
+    ],
+    [
+     "Ticketmaster-Blog",
+     "https://blog.ticketmaster.de/musik/bruno-mars-the-romantic-tourr-2027-konzert-muenchen-presale-19899/"
     ],
     [
      "Stuttgarter Zeitung",
-     "https://www.stuttgarter-zeitung.de/wissen/exklusive-presales-backstreet-boys-2027-in-muenchen-welche-vorverkaeufe-gelten-wann-79804828.html"
-    ],
-    [
-     "Ganz München",
-     "https://aktuell.ganz-muenchen.de/backstreet-boys-im-juli-2027-zweimal-in-der-allianz-arena/17419/"
+     "https://www.stuttgarter-zeitung.de/wissen/bruno-mars-muenchen-2027-was-kosten-die-tickets-79814883.html"
     ]
    ],
    "berichterstattung": [
-    "t-online.de",
-    "stuttgarter-zeitung.de",
-    "infranken.de",
-    "nacionale.com",
-    "ganz-muenchen.de",
+    "allianz-arena.com",
     "blog.ticketmaster.de",
-    "rollingstone.de",
-    "musikexpress.de",
-    "consequence.net",
-    "in-muenchen.de",
-    "ticketnews.com",
-    "upcomingsounds.com"
+    "stuttgarter-zeitung.de",
+    "hallo-muenchen.de",
+    "ms-aktuell.de",
+    "ad-hoc-news.de",
+    "de.nachrichten.yahoo.com",
+    "livenation.de",
+    "de.headtopics.com",
+    "lomazoma.com"
    ]
   },
   {
@@ -64,42 +62,49 @@
     "Karten"
    ],
    "kicker": "München · Konzerte · Vorverkauf",
-   "titel": "Vorverkaufsfreitag für die Olympiahalle: Smashing Pumpkins, Zah1de und Dream Theater gehen um 10 Uhr in den Verkauf",
-   "deck": "Drei Hallenkonzerte des Jahres 2027 starten am 4. Dezember zeitgleich in den allgemeinen Vorverkauf, für Zah1de lief bereits ein Eventim-Presale.",
+   "titel": "All Time Low feiern 20 Jahre „So Wrong, It's Right“ im Zenith – Karten ab Dienstag",
+   "deck": "Für das Konzert am 20. September 2027 gibt es zwei Presales, der freie Verkauf beginnt am 11. Dezember; Jennifer Lopez ist seit Sonntag im allgemeinen Verkauf.",
    "text": [
-    "Neben den Stadionkonzerten bringt der Freitag, 4. Dezember, auch für die Olympiahalle neue Karten. Um 10 Uhr beginnt der allgemeine Vorverkauf für drei Konzerte im kommenden Jahr. Die Smashing Pumpkins spielen am Dienstag, 8. Juni 2027, in München; die Band um Billy Corgan plant laut Musikexpress insgesamt 17 Konzerte in Europa. Separate Presales nennt der Bericht nicht, Preise waren noch nicht veröffentlicht.",
-    "Die Rapperin Zah1de geht 2027 auf ihre erste Arena-Tournee und kommt am Freitag, 15. Oktober 2027, in die Olympiahalle. Hier lief schon am Mittwoch, 2. Dezember, ab 18 Uhr ein exklusiver Presale bei Eventim; der freie Verkauf folgt am Freitag um 10 Uhr. Preise nennt Musikexpress nicht.",
-    "Die Progressive-Metal-Band Dream Theater ist am 10. November 2027 um 20 Uhr (Einlass 18.30 Uhr) in der Olympiahalle zu Gast. Der Olympiapark nennt als Start des allgemeinen Vorverkaufs ebenfalls Freitag, 4. Dezember, 10 Uhr; Veranstalter sind rbk-fusion und Konzertwerk. Auch hier stehen die Preise noch nicht fest.",
-    "Wer mehrere Konzerte im Blick hat, sollte sich vorab bei den Ticketportalen anmelden, da alle drei Verkäufe zur selben Minute beginnen."
+    "Die US-Poppunkband All Time Low geht 2027 mit einer Jubiläumstour zum 20. Geburtstag ihres Albums „So Wrong, It's Right“ auf Reisen. In Deutschland spielt sie dreimal: am 16. September in Hamburg, am 18. September in Düsseldorf und zum Abschluss der Europa-Etappe am Montag, 20. September 2027, im Münchner Zenith. Im Vorprogramm stehen State Champs und The Starting Line.",
+    "Der Verkauf beginnt in mehreren Stufen. Laut Ticketnews gibt es am Dienstag, 8. Dezember, um 10 Uhr einen Artist-Presale für Fans, die sich auf der Website der Band registriert haben. Am Mittwoch, 9. Dezember, folgt um 10 Uhr ein exklusiver Presale bei Eventim. Der allgemeine Verkauf startet am Freitag, 11. Dezember, um 10 Uhr bei Eventim, über FKP Scorpio und an den CTS-Vorverkaufsstellen. Eine Karte kostet laut Veranstalterangaben 50 Euro plus Gebühren.",
+    "Seit Sonntagvormittag ist auch Jennifer Lopez im freien Verkauf. Sie gastiert mit ihrer „Space Angel Summer Tour“ am Sonntag, 6. Juni 2027, in der Olympiahalle (Einlass 18.30 Uhr, Beginn 20 Uhr). Der exklusive Eventim-Presale lief seit Freitag, 4. Dezember, um 10 Uhr; der reguläre Verkauf begann laut muenchen.de am 6. Dezember um 10 Uhr. Offizielle Preise nannten die Veranstalter vorab nicht. Die Stuttgarter Zeitung verweist auf Madrid 2025, wo der günstigste Sitzplatz 65 Euro und ein Stehplatz 125 Euro kostete.",
+    "Das Zenith-Konzert präsentieren FUZE und MoreCore.de. Wer im Presale leer ausgeht, kann es am Freitag im allgemeinen Verkauf noch einmal versuchen."
    ],
    "karten": {
-    "vorverkauf": "allgemein Fr, 4.12.2026, 10 Uhr (Zah1de: Eventim-Presale lief am 2.12., 18 Uhr)",
-    "termin": "Smashing Pumpkins Di, 8.6.2027 · Zah1de Fr, 15.10.2027 · Dream Theater 10.11.2027, 20 Uhr",
-    "ort": "Olympiahalle",
-    "preise": "noch nicht veröffentlicht",
-    "stelle": "Eventim (Zah1de), offizielle Vorverkaufsstellen",
-    "link": "https://www.olympiapark.de/de/veranstaltungen/dream-theater-n6321"
+    "vorverkauf": "All Time Low: Artist-Presale Di, 8.12.2026, 10 Uhr · Eventim-Presale Mi, 9.12., 10 Uhr · allgemein Fr, 11.12., 10 Uhr · Jennifer Lopez: allgemein seit So, 6.12.2026, 10 Uhr",
+    "termin": "All Time Low Mo, 20.9.2027 · Jennifer Lopez So, 6.6.2027, 20 Uhr",
+    "ort": "Zenith · Olympiahalle",
+    "preise": "All Time Low 50 € zzgl. Gebühren · Jennifer Lopez nicht veröffentlicht",
+    "stelle": "Eventim, FKP Scorpio, CTS-Vorverkaufsstellen",
+    "link": "https://rock-journal.de/index.php/2026/12/04/all-time-low-tour-2027/"
    },
    "quellen": [
     [
-     "Musikexpress (Smashing Pumpkins)",
-     "https://www.musikexpress.de/smashing-pumpkins-tour-2027-deutschland-tickets-3266919/"
+     "Rock-Journal",
+     "https://rock-journal.de/index.php/2026/12/04/all-time-low-tour-2027/"
     ],
     [
-     "Musikexpress (Zah1de)",
-     "https://www.musikexpress.de/zah1de-tour-2027-termine-tickets-3266979/"
+     "Ticketnews",
+     "https://www.ticketnews.com/2026/12/all-time-low-2027-anniversary-tour/"
     ],
     [
-     "Olympiapark München",
-     "https://www.olympiapark.de/de/veranstaltungen/dream-theater-n6321"
+     "muenchen.de",
+     "https://www.muenchen.de/veranstaltungen/konzerte/jennifer-lopez"
     ]
    ],
    "berichterstattung": [
-    "musikexpress.de",
+    "rock-journal.de",
+    "ticketnews.com",
+    "mister-mixmania.com",
+    "themusicuniverse.com",
+    "festivalstalker.de",
+    "radioactive-mag.com",
+    "eventim.de",
+    "muenchen.de",
+    "stuttgarter-zeitung.de",
     "ms-aktuell.de",
-    "ticketpiloten.de",
-    "olympiapark.de",
-    "metaladdicts.com"
+    "ad-hoc-news.de",
+    "ganz-muenchen.de"
    ]
   },
   {
@@ -107,48 +112,49 @@
    "rubrik": "muenchen",
    "tags": [
     "München",
-    "Silvester",
+    "FC Bayern",
     "Karten"
    ],
-   "kicker": "München · Feste · Silvester",
-   "titel": "Silvester in München: Von der Sieben-Euro-Party bis zum 650-Euro-Menü – wo es noch Karten gibt",
-   "deck": "Tollwood, Clubs, Rooftops und Konzertsäle verkaufen Karten für den Jahreswechsel, eine Silvestermeile auf der Ludwigstraße gibt es diesmal nicht.",
+   "kicker": "München · Sport · FC Bayern",
+   "titel": "Slavia Prag und Werder Bremen: Wie Fans ohne Mitgliedschaft noch in die Allianz Arena kommen",
+   "deck": "Für das Champions-League-Spiel am Dienstag ist der Zweitmarkt für alle offen; vor Weihnachten folgt das Heimspiel gegen Bremen am 18. Dezember.",
    "text": [
-    "Vier Wochen vor dem Jahreswechsel ist das Silvesterangebot in München breit, einige Veranstaltungen sind aber schon knapp. Die größte Party steigt auf dem Tollwood-Winterfestival auf der Theresienwiese: fünf Bereiche, Beginn um 19 Uhr, Karten für 38,50 Euro. Ein Feuerwerk gibt es dort nicht, Kinder unter sechs Jahren haben keinen Zutritt. Eine Silvestermeile auf der Ludwigstraße findet laut muc-blog in diesem Jahr nicht statt; die U-Bahn fährt die ganze Nacht.",
-    "Am günstigsten wird es laut muc-blog im ROODY Tanzcafé (7 bis 10 Euro) und in der Milla (8 bis 10 Euro). Laut IN München feiert man außerdem im Backstage („Fuck Off 2026“, fünf Floors, Vorverkauf 15 Euro, Abendkasse 20 Euro), in der 089 Bar (Vorverkauf 18 Euro, Mitternacht wird siebenmal in verschiedenen Zeitzonen gefeiert), in der Nachtgalerie (20 Euro) oder im Wannda Circus im Olympiapark (ab 18 Euro, beheizte Zelte). Das Muffatwerk verlangt ab 24,90 Euro, der P1 45 Euro, die Rooftop-Party im Upside East im Werksviertel kostet ab 52,74 Euro.",
-    "Wer essen und feiern will, hat ebenfalls Auswahl: Der Paulaner am Nockherberg lädt zur „Studio 54“-Nacht mit Vier-Gänge-Menü und Getränken ab 130 Euro, das Filmcasino am Odeonsplatz bietet fünf Gänge mit Party für 159 Euro, die Frau im Mond auf der Museumsinsel Flying Dinner mit offener Bar für 229 bis 249 Euro. Im Hotel Vier Jahreszeiten Kempinski kostet die Speakeasy-Party im Stil der Zwanzigerjahre 325 Euro, das Sieben-Gänge-Menü mit Champagnerbegleitung im Restaurant Schwarzreiter 650 Euro pro Person.",
-    "Klassisch geht es im Herkulessaal zu: Die Prague Royal Philharmonic spielt am 31. Dezember um 19.30 Uhr eine Silvestergala mit Händel, Smetana, Strauß und Gershwins „Rhapsody in Blue“, Karten ab 55 Euro. Das Silvesterkonzert von Quadro Nuevo in der Musikhochschule (16 und 19 Uhr) ist im Vorverkauf dagegen bereits vergriffen, Restkarten gibt es allenfalls an der Abendkasse."
+    "Der FC Bayern bestreitet vor der Winterpause noch zwei Heimspiele in der Allianz Arena: am Dienstag, 8. Dezember, um 21 Uhr gegen Slavia Prag zum Abschluss der Champions-League-Ligaphase und am Freitag, 18. Dezember, um 20.30 Uhr gegen Werder Bremen in der Bundesliga. Das nächste Heimspiel danach ist am Mittwoch, 13. Januar 2027, gegen Bayer Leverkusen. Am Freitag hatte die Mannschaft Paderborn mit 1:0 geschlagen.",
+    "Laut footy.de waren das Paderborn- und das Slavia-Spiel schon bei der ersten Vergabe überbucht, die Antragsfrist endete am 5. Oktober. Für beide öffnete der Verein deshalb die Ticketbörse für Fans ohne Mitgliedschaft; am 3. Dezember war das Slavia-Spiel dort „online buchbar“. Laut dem Verein ist die Börse bei den meisten Spielen zuerst nur für Mitglieder offen und wird je nach Angebot spätestens in der Spielwoche für alle freigeschaltet. Verkauft wird bis drei Stunden vor Anpfiff; man braucht ein kostenloses Konto. Es gibt nur Vollzahler-Karten als Print@home, keine Business Seats.",
+    "Die Preise richten sich nach dem Tagespreis. In der Champions-League-Ligaphase gegen Slavia kostet eine Karte je nach Kategorie 19 bis 100 Euro, in der Bundesliga 15 bis 80 Euro. Auf dem Zweitmarkt kommen 15 Prozent Vorverkaufsgebühr und eine Systemgebühr von 5 Euro (bis 150 Euro Warenwert) oder 8 Euro dazu. Laut footy.de kosten so zwei Plätze der Kategorie 4 gegen Slavia zusammen 120 Euro.",
+    "Neue Plätze kommen laut footy.de hinzu, wenn Dauer- oder Tageskarteninhaber ihre Karten weiterverkaufen; während der Auswahl können Plätze auch wieder vergeben werden. Gekaufte Karten stehen danach in der FC-Bayern- oder der Allianz-Arena-App. Für das Bremen-Spiel nennt die Spielseite des Vereins bisher keine Ticketinformationen."
    ],
    "karten": {
-    "vorverkauf": "läuft · Quadro Nuevo: Vorverkauf beendet, evtl. Abendkasse",
-    "termin": "Do, 31.12.2026",
-    "ort": "u. a. Tollwood (Theresienwiese), Backstage, Muffatwerk, Herkulessaal, Hotel Vier Jahreszeiten",
-    "preise": "Partys ab ca. 7 € · Tollwood 38,50 € · Dinnerpartys 130–650 € · Silvestergala ab 55 €",
-    "stelle": "jeweilige Veranstalter, München Musik, Eventim",
-    "link": "https://www.in-muenchen.de/nightlife/die-besten-silvester-partys-in-muenchen-auf-einen-blick-92666383.html"
+    "vorverkauf": "Zweitmarkt (Ticketbörse) offen, bis 3 Std. vor Anpfiff",
+    "termin": "Slavia Prag Di, 8.12.2026, 21 Uhr · Werder Bremen Fr, 18.12.2026, 20.30 Uhr",
+    "ort": "Allianz Arena",
+    "preise": "CL 19–100 €, Bundesliga 15–80 €, auf dem Zweitmarkt zzgl. 15 % und 5–8 € Systemgebühr",
+    "stelle": "FC Bayern Ticketbörse (fcbayern.com)",
+    "link": "https://fcbayern.com/en/tickets/info/faq-ticket-exchange"
    },
    "quellen": [
     [
-     "IN München",
-     "https://www.in-muenchen.de/nightlife/die-besten-silvester-partys-in-muenchen-auf-einen-blick-92666383.html"
+     "FC Bayern: Preise",
+     "https://fcbayern.com/de/tickets/info/preise-und-ermaessigungen"
     ],
     [
-     "muc-blog",
-     "https://muc-blog.com/silvesterparty-muenchen/"
+     "FC Bayern: Ticketbörse",
+     "https://fcbayern.com/en/tickets/info/faq-ticket-exchange"
     ],
     [
-     "München Musik",
-     "https://www.muenchenmusik.de/mm/veranstaltungen/festliche-silvestergala-311226"
+     "footy.de",
+     "https://footy.de/2026/12/03/auch-ohne-mitgliedschaft-so-kommen-bayern-fans-noch-an-tickets"
     ]
    ],
    "berichterstattung": [
-    "in-muenchen.de",
-    "muc-blog.com",
-    "muenchenmusik.de",
-    "regioactive.de",
-    "eventim.de",
-    "muenchenticket.de",
-    "munich.travel"
+    "fcbayern.com",
+    "footy.de",
+    "bundesliga.com",
+    "sport.sky.de",
+    "ran.joyn.de",
+    "t-online.de",
+    "sportschau.de",
+    "mykhel.com"
    ]
   },
   {
@@ -156,38 +162,52 @@
    "rubrik": "muenchen",
    "tags": [
     "München",
-    "Christkindlmarkt",
-    "Feste"
+    "Tollwood",
+    "Feste",
+    "Karten"
    ],
-   "kicker": "München · Feste · Advent",
-   "titel": "Christkindlmarkt: Krampuslauf auf neuer Route, letzte lange Einkaufsnacht am 12. Dezember",
-   "deck": "Der Markt rund um den Marienplatz läuft bis Heiligabend; die nächsten Höhepunkte sind die Shoppingnacht mit Buden bis 22 Uhr und der Krampuslauf am dritten Advent.",
+   "kicker": "München · Feste · Tollwood",
+   "titel": "Tollwood geht in die letzten zweieinhalb Wochen: Finnischer Zirkus im Grand Chapiteau, Habeck ausverkauft",
+   "deck": "Nach „Triptych“ zeigt Galapiat Cirque ab 12. Dezember „Mad in Finland“; das Gelände ist frei zugänglich, nur einzelne Veranstaltungen kosten Eintritt.",
    "text": [
-    "Der Münchner Christkindlmarkt hat Halbzeit. Seit dem 20. November stehen 138 Buden vom Marienplatz über den Alten Peter bis in die Kaufinger- und Neuhauser Straße, dazu in der Weinstraße, der Sendlinger Straße und am Rindermarkt. Geöffnet ist montags bis samstags von 10 bis 21 Uhr, sonntags bis 20 Uhr, an Heiligabend bis 14 Uhr. Der 22 Meter hohe Christbaum, eine Tanne aus Sauerlach mit mehr als 3.000 Lichtern, leuchtet bis Dreikönig.",
-    "Am Samstag, 12. Dezember, dürfen die Geschäfte in der Innenstadt bei der letzten langen Shoppingnacht des Jahres länger öffnen; die Buden des Christkindlmarkts bleiben dann wie schon am 27. November bis 22 Uhr offen. Am Sonntag, 13. Dezember, folgt von 15 bis 17 Uhr der Krampuslauf mit rund 300 Mitwirkenden aus etwa 25 Gruppen und bis zu 50.000 erwarteten Zuschauern. Neu ist die Route: Die Gruppen stellen sich am Frauenplatz und in der Augustinerstraße auf und ziehen über den Viktualienmarkt bis zum Alten Rathaus.",
-    "Zum Programm gehören außerdem Musik vom Rathausbalkon von Sonntag bis Donnerstag ab 17.15 Uhr, das inklusive „Singen unterm Christbaum“ mittwochs um 16.30 Uhr vor St. Michael (bis 16. Dezember, mit Liedtexten in Großdruck und Braille sowie Gebärdensprache) und die Himmelswerkstatt für Kinder von 6 bis 12 Jahren im Rathaus (bis 13. Dezember, täglich 14.30 und 16.30 Uhr, Anmeldung nötig). Am 24. Dezember beschließen die Grünwalder Turmbläser um 12 Uhr das Programm.",
-    "Für die Himmelswerkstatt ist eine Anmeldung nötig; Karten für die Christkindltram ab Sendlinger Tor (bis 20. Dezember) gibt es online."
+    "Das Tollwood-Winterfestival auf der Theresienwiese läuft noch bis Mittwoch, 23. Dezember; dann schließt es um 22 Uhr. Geöffnet ist werktags ab 14 Uhr, am Wochenende ab 11 Uhr. Das Gelände und der Markt der Ideen mit rund 200 Ausstellern sind frei. Laut muenchen.de sind rund 90 Prozent der 416 Veranstaltungen kostenlos. Das Motto lautet „All in fürs Klima – das Spiel Deines Lebens“.",
+    "Karten braucht man vor allem für das Zirkuszelt Grand Chapiteau. Dort zeigt Lewis Major Productions noch bis 9. Dezember die Deutschlandpremiere „Triptych“ (60 Minuten). Ab Samstag, 12. Dezember, folgt Galapiat Cirque mit „Mad in Finland“: sieben Artisten am Seil, Trapez und als Clowns, dazu Livemusik. Die Show spielt in Lappland und nimmt Sauna, Holzfäller und Polarnacht aufs Korn. Vorstellungen sind am 12. und 15. bis 19. Dezember um 19.30 Uhr sowie am 13. und 20. Dezember um 18 Uhr. Sie dauern 90 Minuten ohne Pause und sind ab zehn Jahren empfohlen.",
+    "Für das erste Grand-Chapiteau-Gastspiel dieses Winters, „Ten Thousand Hours“, nannte Tollwood reguläre Preise von 39 bis 59 Euro, ermäßigt 29 bis 49 Euro, für Kinder 19,50 bis 29,50 Euro sowie ein Sozialticket für 19 Euro ohne Nachweis. Für „Mad in Finland“ stehen die Preise nur im Ticketshop. Karten gibt es über die Tollwood-Hotline 089 38 38 50 0 und München Ticket, ermäßigte Karten nur über die Hotline und bestimmte München-Ticket-Kassen. Tollwood warnt ausdrücklich vor Zweitmarkt-Plattformen.",
+    "Nicht mehr zu haben sind Karten für den Gesprächsabend mit Robert Habeck am 21. Dezember; er ist laut muenchen.de ausverkauft. Die Silvesterparty am 31. Dezember beginnt um 19 Uhr; eine Silvestergala gibt es 2026 nicht."
    ],
+   "karten": {
+    "vorverkauf": "läuft",
+    "termin": "„Mad in Finland“ 12. und 15.–19.12.2026, 19.30 Uhr; 13. und 20.12., 18 Uhr · „Triptych“ bis 9.12.",
+    "ort": "Tollwood, Grand Chapiteau, Theresienwiese",
+    "preise": "„Ten Thousand Hours“ 39–59 €, Sozialticket 19 € (für „Mad in Finland“ siehe Ticketshop)",
+    "stelle": "Tollwood-Hotline 089 38 38 50 0, München Ticket",
+    "link": "https://www.in-muenchen.de/events/galapiat-cirque.html"
+   },
    "quellen": [
     [
-     "t-online München",
-     "https://muenchen.t-online.de/region/muenchen/id_101538220/christkindlmarkt-am-marienplatz-das-ist-2026-neu-programm-muenchen.html"
+     "muenchen.de",
+     "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/tollwood-winterfestival-2026"
     ],
     [
-     "Ganz München",
-     "https://aktuell.ganz-muenchen.de/oberbuergermeister-krause-eroeffnet-den-muenchner-christkindlmarkt-2026/16949/"
+     "IN München",
+     "https://www.in-muenchen.de/events/galapiat-cirque.html"
     ],
     [
-     "christkindlmarkt-muenchen.de",
-     "https://www.christkindlmarkt-muenchen.de/aktuelles"
+     "Tollwood",
+     "https://www.tollwood.de/en/veranstaltungen/2026/ten-thousand-hours-2/"
     ]
    ],
    "berichterstattung": [
-    "t-online.de",
+    "muenchen.de",
+    "in-muenchen.de",
+    "tollwood.de",
+    "muenchenticket.de",
     "ganz-muenchen.de",
-    "christkindlmarkt-muenchen.de",
-    "muenchen.travel",
-    "weihnachtsmarkt-staedte.de"
+    "muc-blog.com",
+    "muenchner.info",
+    "nachrichten-muenchen.com",
+    "regioactive.de",
+    "eventim.de"
    ]
   },
   {
@@ -195,135 +215,134 @@
    "rubrik": "muenchen",
    "tags": [
     "München",
-    "FC Bayern",
-    "Frauenfußball",
+    "Eishockey",
     "Karten"
    ],
-   "kicker": "München · Sport · Champions League",
-   "titel": "Gipfel gegen den Titelverteidiger: FC-Bayern-Frauen empfangen Barcelona – Karten ab 15 Euro",
-   "deck": "Am letzten Spieltag der Ligaphase geht es am 16. Dezember in Unterhaching um den direkten Einzug ins Viertelfinale.",
+   "kicker": "München · Sport · Eishockey",
+   "titel": "EHC Red Bull München: Spitzenspiel gegen Berlin, Familientag vor Weihnachten – und für den 3. Januar nur noch VIP-Karten",
+   "deck": "Vier Heimspiele bestreiten die Red Bulls im Dezember noch im SAP Garden; für das Spiel gegen Straubing gibt es nur noch VIP-Plätze.",
    "text": [
-    "Das wohl attraktivste Fußballspiel der kommenden Wochen in München findet nicht in Fröttmaning statt, sondern in Unterhaching: Die Frauen des FC Bayern empfangen am Mittwoch, 16. Dezember, um 21 Uhr den FC Barcelona im Sportpark Unterhaching. Es ist der sechste und letzte Spieltag der Ligaphase der Women's Champions League.",
-    "Sportlich steht viel auf dem Spiel. Nach fünf Spieltagen führt Barcelona punktgleich mit Lyon mit 13 Punkten, die Münchnerinnen sind mit 11 Punkten Dritte, ungeschlagen bei drei Siegen und zwei Remis. Die ersten vier Teams ziehen direkt ins Viertelfinale ein, die Plätze fünf bis zwölf müssen in die Play-offs. Chelsea liegt ebenfalls bei 11 Punkten, dahinter folgen Manchester City, Real Madrid und Juventus mit je 9.",
-    "Karten verkauft der Verein ausschließlich online über ein Kundenkonto, Tickets sind digital. Für Champions-League-Spiele in Unterhaching gelten vier Kategorien: 35, 30, 25 und 15 Euro für Vollzahler, ermäßigt 25, 20, 15 und 10 Euro; die Ermäßigung gilt für Menschen mit Schwerbehindertenausweis (ab 50 Prozent). Dauerkarten der Bundesliga gelten nicht. Eine Tageskasse gibt es nicht, an den Kiosken wird nur mit Karte gezahlt.",
-    "Zum Sportpark kommt man mit der S3 bis Fasanenpark und rund 700 Metern Fußweg oder mit dem Bus 224; mit dem Auto über die A8, Ausfahrt Neubiberg."
+    "Der EHC Red Bull München bestreitet in der Penny DEL bis Jahresende noch vier Heimspiele im SAP Garden. Am Sonntag, 6. Dezember, um 16.30 Uhr kommen die Pinguins Bremerhaven, es ist ein Familienspieltag. Am Freitag, 11. Dezember, um 19.30 Uhr folgt das Spiel gegen die Eisbären Berlin. Am Sonntag, 20. Dezember, um 16.30 Uhr kommen die Krefeld Pinguine, wieder an einem Familienspieltag. Am Mittwoch, 23. Dezember, um 19.30 Uhr spielen die Münchner gegen die Schwenninger Wild Wings.",
+    "Das Duell mit Berlin hat Vorgeschichte: Laut Kicker gewann München das erste Saisonduell am 16. Oktober in Berlin mit 4:3. Im März 2026 hatten die Eisbären noch 5:1 gewonnen. Hallo München nennt die Partie ein Spitzen-Heimspiel und verlost 2 × 2 Sitzplatzkarten, Einsendeschluss ist Dienstag, 8. Dezember, um 12 Uhr. Für das Spiel am 23. Dezember gibt es dort bis 18. Dezember, 12 Uhr, ein VIP-Weihnachtsgewinnspiel.",
+    "Wer im neuen Jahr gehen will, muss sich beeilen: Für das Heimspiel gegen die Straubing Tigers am Sonntag, 3. Januar 2027, um 14 Uhr gibt es laut Verein nur noch VIP-Karten. Karten verkauft der EHC über seinen Ticketshop. Allgemeine Preise nennt die Heimspielseite nicht, sie verweist auf die Seite „Angebote & Gutscheine“."
    ],
    "karten": {
-    "vorverkauf": "läuft (nur online, Kundenkonto nötig)",
-    "termin": "Mi, 16.12.2026, 21 Uhr",
-    "ort": "Sportpark Unterhaching",
-    "preise": "15–35 €, ermäßigt 10–25 €",
-    "stelle": "FC Bayern Ticketportal (fcbayern.com)",
-    "link": "https://fcbayern.com/frauen/de/tickets"
+    "vorverkauf": "läuft (Straubing am 3.1. nur noch VIP)",
+    "termin": "Berlin Fr, 11.12., 19.30 Uhr · Krefeld So, 20.12., 16.30 Uhr (Familienspieltag) · Schwenningen Mi, 23.12., 19.30 Uhr",
+    "ort": "SAP Garden",
+    "stelle": "Ticketshop EHC Red Bull München",
+    "link": "https://www.redbullmuenchen.de/de/tickets/heimspiele"
    },
    "quellen": [
     [
-     "FC Bayern Frauen",
-     "https://fcbayern.com/frauen/de/news/2026/11/jetzt-tickets-fuer-den-cl-kracher-vs-barcelona-in-unterhaching-sichern"
+     "EHC Red Bull München",
+     "https://www.redbullmuenchen.de/de/tickets/heimspiele"
     ],
     [
-     "FC Bayern Frauen Tickets",
-     "https://fcbayern.com/frauen/de/tickets"
+     "Kicker",
+     "https://www.kicker.de/ehc-red-bull-muenchen-gegen-eisbaeren-berlin"
     ],
     [
-     "Sportschau",
-     "https://www.sportschau.de/live-und-ergebnisse/fussball/uefa-champions-league-frauen/tabelle"
+     "Hallo München",
+     "https://www.hallo-muenchen.de/gewinnspiele/spitzen-heimspiel-des-ehc-red-bull-muenchen-wir-verlosen-tickets-gegen-die-eisbaeren-berlin-94614354.html"
     ]
    ],
    "berichterstattung": [
-    "fcbayern.com",
-    "sports.yahoo.com",
-    "sportschau.de",
-    "t-online.de"
+    "redbullmuenchen.de",
+    "kicker.de",
+    "hallo-muenchen.de",
+    "penny-del.org",
+    "eisbaeren.de",
+    "sportschau.de"
    ]
   }
  ],
  "muenchen_schlagzeilen": [
   {
-   "titel": "Stadtrat schafft Baurecht für das frühere Karstadt-Areal an der Schützenstraße",
-   "satz": "Geplant ist ein Bürokomplex mit Dachgarten; die Architekten müssen den Entwurf noch überarbeiten.",
-   "quelle": "Abendzeitung",
-   "url": "https://www.abendzeitung-muenchen.de/muenchen/stadtrat-gibt-gruenes-licht-das-soll-aus-der-karstadt-ruine-am-hauptbahnhof-werden-art-1177157"
-  },
-  {
-   "titel": "Fahrplanwechsel am 13. Dezember: MVG startet neues Busnetz in der Innenstadt",
-   "satz": "Neue Linien wie 64 und 133 ersetzen X30, 58 und 68; die Trams 19 und 21 tauschen ihre Äste im Osten.",
+   "titel": "Servus, A-Wagen: MVG mustert nach 55 Jahren ihre ersten U-Bahn-Züge aus",
+   "satz": "Am 6. Dezember fährt ein A-Zug durchs ganze Netz; am 13. Dezember gibt es Pendelfahrten und eine Gratis-Ausstellung am Olympiazentrum.",
    "quelle": "MVG",
-   "url": "https://www.mvg.de/verbindungen/betriebsmeldungen/2026-12-13-fahrplanwechsel.html?lang=en"
+   "url": "https://www.mvg.de/mvg/presse/pressemeldungen/2026-12-01-abschied-a-wagen"
   },
   {
-   "titel": "FC Bayern zieht mit 6:1 gegen Hertha ins Pokal-Viertelfinale ein – Pavlović trifft dreimal",
-   "satz": "Torwart Jonas Urbig musste nach einem Kopftreffer ausgewechselt werden.",
-   "quelle": "Sportschau",
-   "url": "https://www.sportschau.de/fussball/dfbpokal/fc-bayern-meldet-sich-mit-gala-fussball-zurueck,spielbericht-dfb-pokal-bayern-muenchen-hertha-bsc-100.html"
+   "titel": "Fahrplanwechsel am 13. Dezember: Neuer Sprinter fährt dreimal täglich nonstop von München nach Hamburg",
+   "satz": "Abfahrten um 7.15, 13.15 und 17.15 Uhr, Fahrzeit 5 Stunden 20 Minuten; die Preise bleiben laut Bahn stabil.",
+   "quelle": "Deutsche Bahn",
+   "url": "https://www.deutschebahn.com/de/presse/presse-regional/pr-muenchen-de/aktuell/presseinformationen/Fahrplan-2027-stabile-Preise-neue-Sprinter-mehr-europaeische-Verbindungen-14065312"
   },
   {
-   "titel": "Trickdiebe erbeuten auf der Messe München Schmuck im sechsstelligen Wert",
-   "satz": "Zwei Männer lenkten Verkäuferinnen in Halle B6 ab, ein Dritter griff zu; die Polizei sucht Zeugen.",
-   "quelle": "news.de / Polizei München",
-   "url": "https://www.news.de/lokales/860238001/polizei-einsatz-bayern-muenchen-autounfall-heute-am-02-12-2026/1/"
+   "titel": "Söder bietet Geld für Radweg auf Stelzen an – die Rathaus-Grünen lehnen ab",
+   "satz": "Der Ministerpräsident will den Bau mitfinanzieren; die Partei von OB Dominik Krause winkt ab.",
+   "quelle": "Abendzeitung",
+   "url": "https://www.abendzeitung-muenchen.de/muenchen/dieses-angebot-macht-ministerpraesident-markus-soeder-dem-muenchner-rathaus-doch-das-lehnt-ab-art-1177636"
   },
   {
-   "titel": "Regionalzug erfasst 79-Jährigen zwischen Harras und Heimeranplatz",
-   "satz": "Der Mann starb an der Unfallstelle, die Strecke war rund zwei Stunden gesperrt; die Verkehrspolizei ermittelt.",
-   "quelle": "news.de / Polizei München",
-   "url": "https://www.news.de/lokales/860238001/polizei-einsatz-bayern-muenchen-autounfall-heute-am-02-12-2026/1/"
+   "titel": "Busspur an Rosenheimer und Anzinger Straße soll noch im Dezember fertig werden",
+   "satz": "Ein Unwetter im Juni hatte ein Stromkabel beschädigt und die Arbeiten der SWM verzögert; das Ersatzkabel wird geliefert.",
+   "quelle": "Rathaus Umschau",
+   "url": "https://ru.muenchen.de/pdf/2026/ru-2026-12-03.pdf"
+  },
+  {
+   "titel": "FC Bayern schlägt Paderborn 1:0 – Ersatztorwart Ulreich hält den Sieg fest",
+   "satz": "Michael Olise traf in der 11. Minute, Sven Ulreich vertrat den verletzten Urbig mit mehreren Glanzparaden.",
+   "quelle": "FC Bayern",
+   "url": "https://fcbayern.com/de/news/spielberichte/2026/12/spielbericht-bundesliga-fc-bayern-sc-paderborn"
   }
  ],
  "vorverkauf": [
   {
-   "start": "2026-12-04T10:00",
-   "veranstaltung": "Bon Jovi",
-   "termin": "16.6.2027",
-   "ort": "Allianz Arena",
-   "stelle": "Ticketmaster",
-   "url": "https://muenchen.t-online.de/region/muenchen/id_101555410/bon-jovi-zusatzkonzert-2027-in-muenchen-vorverkauf-startet.html",
-   "hinweis": "allgemeiner Vorverkauf"
-  },
-  {
-   "start": "2026-12-04T12:00",
-   "veranstaltung": "Backstreet Boys",
-   "termin": "30. und 31.7.2027",
-   "ort": "Allianz Arena",
-   "stelle": "Ticketmaster, Live Nation",
-   "url": "https://www.stuttgarter-zeitung.de/wissen/exklusive-presales-backstreet-boys-2027-in-muenchen-welche-vorverkaeufe-gelten-wann-79804828.html",
-   "hinweis": "allgemeiner Vorverkauf; Hospitality über München Ticket"
-  },
-  {
-   "start": "2026-12-04T10:00",
-   "veranstaltung": "The Smashing Pumpkins",
-   "termin": "8.6.2027",
-   "ort": "Olympiahalle",
-   "stelle": "offizielle Vorverkaufsstellen",
-   "url": "https://www.musikexpress.de/smashing-pumpkins-tour-2027-deutschland-tickets-3266919/",
-   "hinweis": "allgemeiner Vorverkauf"
-  },
-  {
-   "start": "2026-12-04T10:00",
-   "veranstaltung": "Zah1de",
-   "termin": "15.10.2027",
+   "start": "2026-12-06T10:00",
+   "veranstaltung": "Jennifer Lopez",
+   "termin": "6.6.2027",
    "ort": "Olympiahalle",
    "stelle": "Eventim u. a.",
-   "url": "https://www.musikexpress.de/zah1de-tour-2027-termine-tickets-3266979/",
-   "hinweis": "allgemeiner Vorverkauf (Eventim-Presale lief am 2.12.)"
+   "url": "https://www.muenchen.de/veranstaltungen/konzerte/jennifer-lopez",
+   "hinweis": "allgemeiner Vorverkauf (Eventim-Presale lief seit 4.12.)"
   },
   {
-   "start": "2026-12-04T10:00",
-   "veranstaltung": "Dream Theater",
-   "termin": "10.11.2027",
-   "ort": "Olympiahalle",
-   "stelle": "offizielle Vorverkaufsstellen",
-   "url": "https://www.olympiapark.de/de/veranstaltungen/dream-theater-n6321",
+   "start": "2026-12-08T10:00",
+   "veranstaltung": "All Time Low",
+   "termin": "20.9.2027",
+   "ort": "Zenith",
+   "stelle": "Website der Band",
+   "url": "https://www.ticketnews.com/2026/12/all-time-low-2027-anniversary-tour/",
+   "hinweis": "Artist-Presale, Registrierung nötig"
+  },
+  {
+   "start": "2026-12-09T10:00",
+   "veranstaltung": "All Time Low",
+   "termin": "20.9.2027",
+   "ort": "Zenith",
+   "stelle": "Eventim",
+   "url": "https://rock-journal.de/index.php/2026/12/04/all-time-low-tour-2027/",
+   "hinweis": "Eventim-Presale"
+  },
+  {
+   "start": "2026-12-10T10:00",
+   "veranstaltung": "Bruno Mars",
+   "termin": "11.7.2027",
+   "ort": "Allianz Arena",
+   "stelle": "Ticketmaster",
+   "url": "https://blog.ticketmaster.de/musik/bruno-mars-the-romantic-tourr-2027-konzert-muenchen-presale-19899/",
+   "hinweis": "Artist-Presale, Registrierung bis 6.12., 23.59 Uhr"
+  },
+  {
+   "start": "2026-12-11T10:00",
+   "veranstaltung": "Bruno Mars",
+   "termin": "11.7.2027",
+   "ort": "Allianz Arena",
+   "stelle": "Ticketmaster (Hospitality: München Ticket)",
+   "url": "https://allianz-arena.com/de/news/2026/12/konzert-highlight-bruno-mars-im-juli-2027-in-der-allianz-arena",
    "hinweis": "allgemeiner Vorverkauf"
   },
   {
-   "start": "2026-12-04T10:00",
-   "veranstaltung": "Bayerische Staatsoper: „Doctor Atomic“ (Premiere)",
-   "termin": "4.2.2027",
-   "ort": "Nationaltheater",
-   "stelle": "Bayerische Staatsoper (online, Telefon, Kasse)",
-   "url": "https://www.staatsoper.de/en/ticket-info",
-   "hinweis": "Datum abgeleitet aus der Regel „allgemeiner Verkauf zwei Monate vor der Vorstellung um 10 Uhr“; Premiere laut staatsoper.de am 4.2."
+   "start": "2026-12-11T10:00",
+   "veranstaltung": "All Time Low",
+   "termin": "20.9.2027",
+   "ort": "Zenith",
+   "stelle": "Eventim, FKP Scorpio, CTS-Vorverkaufsstellen",
+   "url": "https://rock-journal.de/index.php/2026/12/04/all-time-low-tour-2027/",
+   "hinweis": "allgemeiner Vorverkauf, 50 € zzgl. Gebühren"
   },
   {
    "start": "2026-12-11T10:00",
@@ -455,6 +474,16 @@
   },
   {
    "kategorie": "Theater & Konzerte",
+   "titel": "GOP Varieté: Spielzeit-Abo 2027",
+   "anbieter": "GOP Varieté-Theater München",
+   "angebot": "Vier Shows 2027 auf den besten verfügbaren Plätzen für 215 statt 256 Euro; je Show ein übertragbarer Code, Termin frei wählbar.",
+   "wann": "jetzt buchbar",
+   "hinweis": "Frist nennt das GOP nicht; einlösbar online, telefonisch oder an der Kasse. Die aktuelle Show „Circus“ läuft bis 17. Januar. Am 6.12. auf variete.de geprüft.",
+   "frueh": true,
+   "url": "https://variete.de/muenchen?cHash=759ba828b365c5c4b3dc37eaa5b8404d&gad_source=1"
+  },
+  {
+   "kategorie": "Theater & Konzerte",
    "titel": "Thea-Kulturgutschein mit sechs Monaten Gratis-Probemitgliedschaft",
    "anbieter": "Thea Kulturklub (Theatergemeinde München e.V.)",
    "angebot": "Kulturgutschein über 50, 100 oder 200 €; Neukunden erhalten dazu eine sechsmonatige Probeteilnahme, die automatisch endet. Mitglieder bekommen bei vielen Veranstaltungen bis zu 20 % Rabatt.",
@@ -462,6 +491,15 @@
    "hinweis": "Rabatte gelten nicht bei allen Veranstaltungen; reguläre Mitgliedschaft 36 €/Jahr (Solo). Am 30.11. auf thea.info geprüft.",
    "frueh": false,
    "url": "https://www.thea.info/kulturklub"
+  },
+  {
+   "kategorie": "Theater & Konzerte",
+   "titel": "Deutsches Theater: 25 % auf Previews, ShowCard",
+   "anbieter": "Deutsches Theater",
+   "angebot": "25 % Rabatt auf Preview-Vorstellungen; ShowCard (25 €) bis 25 % auf alle Shows",
+   "wann": "laufend",
+   "regelmaessig": true,
+   "url": "https://www.deutsches-theater.de/angebote/"
   },
   {
    "kategorie": "Theater & Konzerte",
@@ -485,6 +523,66 @@
  "gewinnspiele": [
   {
    "art": "gewinnspiel",
+   "titel": "EHC Red Bull München gegen Eisbären Berlin",
+   "anbieter": "Hallo München",
+   "gewinn": "2 × 2 Sitzplatzkarten für Fr, 11.12.2026, 19.30 Uhr, SAP Garden",
+   "bis": "2026-12-08",
+   "teilnahme": "Formular, Stichwort „Berlin“ (bis 8.12., 12 Uhr)",
+   "pruefung": "Lokales Anzeigenblatt (Hallo München, Ippen-Gruppe), eigene Seite mit Formular, keine Kosten genannt, keine Bankdaten; am 6.12. geprüft",
+   "url": "https://www.hallo-muenchen.de/gewinnspiele/spitzen-heimspiel-des-ehc-red-bull-muenchen-wir-verlosen-tickets-gegen-die-eisbaeren-berlin-94614354.html"
+  },
+  {
+   "art": "gewinnspiel",
+   "titel": "VIP-Weihnachtsgewinnspiel: EHC gegen Schwenninger Wild Wings",
+   "anbieter": "Hallo München",
+   "gewinn": "1 × 2 VIP-Karten für Mi, 23.12.2026, 19.30 Uhr, SAP Garden",
+   "bis": "2026-12-18",
+   "teilnahme": "Formular, Stichwort „EHC Weihnachten“ (bis 18.12., 12 Uhr)",
+   "pruefung": "Lokales Anzeigenblatt (Hallo München, Ippen-Gruppe), eigene Seite mit Formular, keine Kosten genannt, keine Bankdaten; am 6.12. geprüft",
+   "url": "https://www.hallo-muenchen.de/gewinnspiele/grosses-vip-weihnachts-gewinnspiel-wir-verlosen-vip-tickets-fuer-den-ehc-red-bull-muenchen-gegen-die-schwenninger-wild-wings-94611006.html"
+  },
+  {
+   "art": "gewinnspiel",
+   "titel": "40 Fingers – Live 2027 in der Isarphilharmonie",
+   "anbieter": "Hallo München",
+   "gewinn": "2 × 2 Karten für So, 31.1.2027",
+   "bis": "2026-12-13",
+   "teilnahme": "Formular, Stichwort „Fingers“",
+   "pruefung": "Lokales Anzeigenblatt (Hallo München, Ippen-Gruppe), eigene Seite mit Formular, keine Kosten genannt, keine Bankdaten; am 6.12. geprüft",
+   "url": "https://www.hallo-muenchen.de/gewinnspiele/gewinnspiel-40-fingers-live-2027-94598466.html"
+  },
+  {
+   "art": "gewinnspiel",
+   "titel": "Marco Gianni im Technikum",
+   "anbieter": "IN München",
+   "gewinn": "3 × 2 Karten (Gästeliste) für Fr, 18.12.2026, ab 17.30 Uhr",
+   "bis": "2026-12-11",
+   "teilnahme": "Online-Formular; Newsletter optional",
+   "pruefung": "Etabliertes Stadtmagazin (Stadtmagazin München GmbH), eigene Seite, Teilnahmebedingungen verlinkt, kostenlos, keine Bankdaten; am 6.12. geprüft",
+   "url": "https://www.in-muenchen.de/verlosungen/marco-gianni-am-18-12-26-im-technikum.html"
+  },
+  {
+   "art": "gewinnspiel",
+   "titel": "Mika Noé im Technikum",
+   "anbieter": "IN München",
+   "gewinn": "3 × 2 Karten (Gästeliste) für Di, 15.12.2026, 20 Uhr",
+   "bis": "2026-12-08",
+   "teilnahme": "Online-Formular; Newsletter optional",
+   "pruefung": "Etabliertes Stadtmagazin (Stadtmagazin München GmbH), eigene Seite, Teilnahmebedingungen verlinkt, kostenlos, keine Bankdaten; am 6.12. geprüft",
+   "url": "https://www.in-muenchen.de/verlosungen/mika-noe-am-15-12-26-im-technikum.html"
+  },
+  {
+   "art": "gewinnspiel",
+   "titel": "The Tubs in der Feierwerk Kranhalle",
+   "anbieter": "IN München",
+   "gewinn": "3 × 2 Karten (Gästeliste) für Mo, 14.12.2026, 20 Uhr",
+   "bis": "2026-12-07",
+   "teilnahme": "Online-Formular; Newsletter optional",
+   "pruefung": "Etabliertes Stadtmagazin (Stadtmagazin München GmbH), eigene Seite, Teilnahmebedingungen verlinkt, kostenlos, keine Bankdaten; am 6.12. geprüft",
+   "url": "https://www.in-muenchen.de/verlosungen/the-tubs-am-14-12-26-in-der-feierwerk-kranhalle.html"
+  },
+  {
+   "art": "gewinnspiel",
    "titel": "Silvesterkonzert: Bergson Jazz Orchestra spielt Glenn Miller",
    "anbieter": "IN München",
    "gewinn": "2 × 2 Karten für Do, 31.12.2026, nachmittags (Uhrzeit auf der Seite uneinheitlich: 13.30 oder 15.30 Uhr)",
@@ -492,16 +590,6 @@
    "teilnahme": "Online-Formular, Bestätigungslink per E-Mail; Newsletter optional",
    "pruefung": "Etabliertes Stadtmagazin (Stadtmagazin München GmbH), eigene Seite, laut Teilnahmebedingungen kostenlos und ohne Kaufpflicht, keine Bankdaten; am 3.12. geprüft",
    "url": "https://www.in-muenchen.de/verlosungen/silvesterkonzert-bergson-jazz-orchestra-glen-miller.html"
-  },
-  {
-   "art": "gewinnspiel",
-   "titel": "Adventsüberraschungsbox der Stachus Passagen",
-   "anbieter": "IN München (Adventskalender)",
-   "gewinn": "3 × 1 Box im Wert von je 150 €",
-   "bis": "2026-12-05",
-   "teilnahme": "Online-Formular, Newsletter optional",
-   "pruefung": "Etabliertes Stadtmagazin, eigene Seite, laut Teilnahmebedingungen kostenlos und ohne Kaufpflicht; am 3.12. geprüft",
-   "url": "https://www.in-muenchen.de/verlosungen/3-dezember.html"
   },
   {
    "art": "gewinnspiel",
@@ -582,26 +670,6 @@
    "teilnahme": "Online-Formular auf der Verlosungsseite",
    "pruefung": "Etabliertes Stadtmagazin, eigene Seite, kostenlos, Teilnahmebedingungen verlinkt; am 30.11. geprüft",
    "url": "https://www.in-muenchen.de/?p=1124582"
-  },
-  {
-   "art": "gewinnspiel",
-   "titel": "„Das wird schon Zukunft“ im TamS Theater",
-   "anbieter": "IN München",
-   "gewinn": "3 × 2 Karten für Fr, 11.12.2026 (Uhrzeit nicht angegeben)",
-   "bis": "2026-12-06",
-   "teilnahme": "Online-Formular auf der Verlosungsseite",
-   "pruefung": "Etabliertes Stadtmagazin, eigene Seite, kostenlos, Teilnahmebedingungen verlinkt; am 30.11. geprüft",
-   "url": "https://www.in-muenchen.de/verlosungen/das-wird-schon-zukunft-am-11-12-im-tams-theater.html"
-  },
-  {
-   "art": "gewinnspiel",
-   "titel": "Tageskarten für die Kristall Therme am Kochelsee",
-   "anbieter": "IN München",
-   "gewinn": "1 × 2 Tageskarten",
-   "bis": "2026-12-06",
-   "teilnahme": "Online-Formular auf der Verlosungsseite",
-   "pruefung": "Etabliertes Stadtmagazin, eigene Seite, kostenlos, Teilnahmebedingungen verlinkt; am 30.11. geprüft",
-   "url": "https://www.in-muenchen.de/verlosungen/kirstall-therme-koche-am-see-tagestickets.html"
   },
   {
    "art": "rabatt",
