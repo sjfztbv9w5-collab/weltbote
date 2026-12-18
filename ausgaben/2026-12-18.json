@@ -1,0 +1,2801 @@
+{
+ "datum": "2026-12-18",
+ "datumszeile": "Freitag, den 18. Dezember 2026",
+ "redaktionsschluss": "6.30 Uhr",
+ "kurse_stand": "Stand: DAX Schluss vom Donnerstag, 17. Dezember 2026 (25.212 Punkte, +1,57 % bzw. +389 Punkte laut Trading Economics; eine zweite Meldung derselben Quelle nennt rund 25.171 Punkte und etwa +1,4 %); S&P 500 (+2 %) und Nasdaq 100 (+3 %): Veränderung im Handelsverlauf am Donnerstag, Schlussstände lagen nicht vor; Brent: Donnerstag, Anstieg um gut 3 % auf über 89 $, am Freitagmorgen nahe 89 $ (ein zweiter Anbieter nennt am frühen Freitag rund 88,14 $); Gold: Freitag, 18. Dezember, früher Handel, 3.678,80 $, kaum verändert gegenüber dem Vortag; Bitcoin und EUR/USD: keine belegten Werte gefunden; US 10 J.: Donnerstag, 4,98 % (+8 Bp.), am Freitagmorgen weiter um 4,98 %.",
+ "kolophon": "Auswahl der Weltnachrichten nach ihrem Gewicht auf den Titelseiten großer internationaler Medien am 18. Dezember 2026. Alle Texte sind eigene Zusammenfassungen, die Originalquelle ist jeweils verlinkt.",
+ "kurse": [
+  {
+   "name": "DAX",
+   "wert": "25.212",
+   "veraenderung": "+1,6 %",
+   "richtung": "up"
+  },
+  {
+   "name": "S&P 500",
+   "wert": "n. v.",
+   "veraenderung": "≈ +2 %",
+   "richtung": "up"
+  },
+  {
+   "name": "Nasdaq",
+   "wert": "n. v.",
+   "veraenderung": "≈ +3 %",
+   "richtung": "up"
+  },
+  {
+   "name": "Brent",
+   "wert": "≈ 89 $",
+   "veraenderung": "≈ +3 %",
+   "richtung": "up"
+  },
+  {
+   "name": "Gold",
+   "wert": "≈ 3.679 $",
+   "veraenderung": "≈ ±0 %",
+   "richtung": "flat"
+  },
+  {
+   "name": "Bitcoin",
+   "wert": "n. v.",
+   "veraenderung": "n. v.",
+   "richtung": "flat"
+  },
+  {
+   "name": "EUR/USD",
+   "wert": "n. v.",
+   "veraenderung": "n. v.",
+   "richtung": "flat"
+  },
+  {
+   "name": "US 10 J.",
+   "wert": "4,98 %",
+   "veraenderung": "+0,08 Pp.",
+   "richtung": "up"
+  }
+ ],
+ "artikel": [
+  {
+   "id": "welt-01",
+   "rubrik": "welt",
+   "tags": [
+    "Iran",
+    "Krieg",
+    "Schifffahrt",
+    "Nahost"
+   ],
+   "kicker": "Nahost · Iran-Krieg",
+   "titel": "Acht Tanker in 24 Stunden: Iran greift im Golf so viele Ölschiffe an wie nie seit Kriegsbeginn – Präsident Peseschkian schwört das Land auf eine Energiekrise ein",
+   "deck": "Von Fudschaira bis Basra treffen Drohnen und Geschosse Tankschiffe, drei Seeleute werden vermisst; Teheran bringt Präventivschläge gegen die amerikanische Seeblockade ins Gespräch.",
+   "text": [
+    "Iran hat nach Angaben maritimer Sicherheitskreise binnen 24 Stunden mindestens acht Öltanker im Golf angegriffen – so viele wie an keinem anderen Tag seit Beginn des amerikanisch-israelischen Kriegs gegen Iran vor fast einem Jahr. Sechs der Schiffe hatten laut einer Auswertung der Nachrichtenagentur Reuters Rohöl geladen. Der Sender Al Jazeera zählte in der Region insgesamt neun Vorfälle. Teheran äußerte sich zunächst nicht.",
+    "Allein vor Fudschaira in den Vereinigten Arabischen Emiraten wurden drei Tanker getroffen. Die unter der Flagge der Marshallinseln fahrende „Ocean Loyalty“ der südkoreanischen Reederei Sinocor geriet nach einem Drohnentreffer in Brand, ein Seemann wurde verletzt; Irans Behörde für die Straße von Hormus führt das Schiff auf einer Sperrliste. Auch die „Plata Singapore“ derselben Reederei wurde beschädigt. Rund 96 Seemeilen östlich des saudischen Ras al-Chafdschi traf ein Geschoss die „Mulberry“, die am 13. Dezember in Basra etwa zwei Millionen Barrel Öl geladen hatte. Im Maschinenraum brach Feuer aus, drei Seeleute werden vermisst. Nahe dem irakischen Hafen Basra trafen Drohnen zwei weitere Tanker; die irakische Armee sprach von „unbekannten“ Drohnen, ohne Iran zu nennen. Nach dem Untergang des Tankers „Lilac“ im Golf von Aden stieg die Zahl der Vermissten laut Dschibuti auf sieben der 26 Menschen an Bord.",
+    "Hintergrund ist die amerikanische Seeblockade gegen iranische Ölexporte. Iran nimmt nach Reuters-Angaben zunehmend Schiffe ins Visier, die Öl aus den Golfstaaten über die omanische Seite der Meerenge bringen. Der Leiter des strategischen Studienzentrums der iranischen Armee brachte zudem „präventive“ Einsätze gegen US-Kriegsschiffe ins Spiel, die die Blockade der südlichen Häfen durchsetzen. Nach Angaben des US-Zentralkommandos waren seit Juli bis Anfang Dezember 166 Schiffe umgeleitet und sieben manövrierunfähig gemacht worden, wie das Fachportal gCaptain berichtete.",
+    "Präsident Massud Peseschkian rief die Bevölkerung auf, die Regierung durch die kriegsbedingte Energiekrise zu tragen. Den Wirtschaftskrieg der USA nannte er „gefährlich“: Er richte durch zerstörte Infrastruktur, Not und Arbeitslosigkeit mehr Schaden an als militärische Angriffe."
+   ],
+   "quellen": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war"
+    ],
+    [
+     "Al Jazeera (Liveblog)",
+     "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll"
+    ],
+    [
+     "gCaptain",
+     "https://gcaptain.com/six-tankers-attacked-in-four-days-as-u-s-disables-blockade-runner-and-loses-f-16-near-hormuz/"
+    ]
+   ],
+   "berichterstattung": [
+    "aljazeera.com"
+   ]
+  },
+  {
+   "id": "welt-02",
+   "rubrik": "welt",
+   "tags": [
+    "USA",
+    "Kongress",
+    "Epstein"
+   ],
+   "kicker": "Vereinigte Staaten · Kongress",
+   "titel": "415 zu 5: Der Kongress überstimmt Trumps Veto – das zweite Epstein-Transparenzgesetz tritt ohne seine Unterschrift in Kraft",
+   "deck": "Minuten vor Ablauf der Frist hatte der Präsident das Gesetz gestoppt; nun können Abgeordnete und Opfer das Justizministerium verklagen.",
+   "text": [
+    "Der US-Kongress hat am Donnerstag das Veto von Präsident Donald Trump gegen das zweite Epstein-Transparenzgesetz überstimmt. Das Repräsentantenhaus votierte mit 415 zu 5 Stimmen für die Aufhebung, der Senat zog am selben Tag nach; dort stimmte nur der Republikaner Tommy Tuberville dagegen. Nötig war in beiden Kammern eine Zweidrittelmehrheit. Damit wird der „Epstein Files Transparency Act II“ ohne Unterschrift des Präsidenten Gesetz. In der Geschichte der USA wurden nach Angaben von Al Jazeera erst rund 112 von etwa 2.600 Vetos überstimmt.",
+    "Trump hatte das Gesetz am Mittwoch wenige Minuten vor Mitternacht gestoppt, andernfalls wäre es am Donnerstag automatisch in Kraft getreten. Er nannte es „offenkundig verfassungswidrig“ und erklärte, er werde kein Gesetz unterzeichnen, das Zeugen bestrafe, die den Strafverfolgern geholfen hätten. Die Abgeordneten hätten zu viel Angst, sich dagegenzustellen. Nach der Abstimmung sprach er von einem „nicht überraschenden“ Ergebnis, er habe aber die Pflicht, die Verfassung zu schützen. Der republikanische Initiator Thomas Massie hatte das Veto „das Schlimmste, was er für die Republikanische Partei tun konnte“ genannt. Im Repräsentantenhaus stimmten fünf Republikaner gegen die Aufhebung, darunter Andy Ogles, Tom McClintock und Clay Higgins.",
+    "Das Gesetz verlangt keine sofortige Veröffentlichung weiterer Akten. Es eröffnet Abgeordneten und Opfern aber den Klageweg gegen das Justizministerium, wenn sie meinen, dieses gehe falsch mit den Unterlagen um. Zudem dürfen Kongressmitglieder Einsicht in die geschwärzten Dokumente verlangen, die in diesem Jahr veröffentlicht wurden; das Ministerium muss binnen sieben Tagen antworten. Auf Grundlage des ersten Gesetzes von 2025 waren knapp 3,5 Millionen Dateien freigegeben worden, das Ministerium hat sechs Millionen Seiten Beweismaterial erfasst.",
+    "Justizminister Todd Blanche hält daran fest, das erste Gesetz erfüllt zu haben, und deutete eine Klage gegen das neue an. Der Demokrat Robert Garcia, künftiger Vorsitzender des Kontrollausschusses, forderte ihn per Brief auf, bis zum 24. Dezember alle Dokumente vorzulegen, in denen Trump erwähnt wird."
+   ],
+   "quellen": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/17/congress-overrides-trumps-epstein-files-veto-what-happens-next"
+    ],
+    [
+     "Al Jazeera (Veto)",
+     "https://www.aljazeera.com/news/2026/12/17/trump-vetoes-epstein-files-bill-what-happens-next"
+    ]
+   ],
+   "berichterstattung": [
+    "aljazeera.com"
+   ]
+  },
+  {
+   "id": "welt-03",
+   "rubrik": "welt",
+   "tags": [
+    "UN",
+    "Israel",
+    "Syrien",
+    "Nahost"
+   ],
+   "kicker": "Nahost · Golanhöhen",
+   "titel": "Mandat verlängert, Abzug verlangt: Der UN-Sicherheitsrat reagiert auf den Tod von vier Blauhelmen – Israel stellt das Artilleriefeuer in Südsyrien vorerst ein",
+   "deck": "Einen Tag nach dem Treffer auf einen UN-Posten am Golan fordern Russland, Syrien und 75 Staaten Konsequenzen; Nepals Außenminister reist selbst nach Syrien.",
+   "text": [
+    "Der UN-Sicherheitsrat hat am Donnerstag das Mandat der Beobachtertruppe UNDOF auf den Golanhöhen verlängert – einen Tag, nachdem eine israelische Artilleriegranate auf einen ihrer Posten vier Blauhelmsoldaten aus Nepal getötet hatte. Generalsekretär António Guterres hatte eine Verlängerung bis zum 30. Juni 2027 empfohlen. In der Sitzung verlangten mehrere Diplomaten, Israel müsse seine Truppen aus Syrien abziehen. Die israelische Armee erklärte, sie habe das Artilleriefeuer in dem Gebiet bis zum Abschluss ihrer Untersuchung eingestellt. Israels UN-Botschafter Danny Danon sagte, die Soldaten seien nur zum Schutz israelischer Gemeinden dort; man werde die Verantwortlichen zur Rechenschaft ziehen.",
+    "Russlands stellvertretende UN-Botschafterin Anna Ewstignejewa forderte ein Ende der „illegalen“ israelischen Präsenz in der Pufferzone. Frankreichs Botschafter Jérôme Bonnafont verlangte „konkrete Maßnahmen“, damit sich ein solcher Vorfall nicht wiederhole. Syriens UN-Botschafter Ibrahim Olabi verlas eine Erklärung im Namen von 75 Staaten und Organisationen, die die vollständige Umsetzung des Entflechtungsabkommens von 1974 verlangt. Außenminister Asaad al-Schaibani sprach von mehr als 1.000 israelischen Vorstößen auf syrisches Gebiet in zwei Jahren. Nepal fordert eine unabhängige Untersuchung, sein Außenminister will sich in Syrien selbst ein Bild machen.",
+    "Die UNDOF überwacht seit dem 31. Mai 1974 eine mehr als 75 Kilometer lange Pufferzone, die in der Mitte etwa zehn Kilometer und im Süden nur 200 Meter breit ist. Nepal stellt mit 247 von 950 Soldaten das größte Kontingent. Nach dem Sturz Baschar al-Assads am 8. Dezember 2024 rückte Israel in die Zone vor; laut Guterres hielt es im November elf Stellungen auf syrischer Seite, acht davon in der Pufferzone. Die Granate traf den Posten Alpha 12."
+   ],
+   "quellen": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed"
+    ],
+    [
+     "Al Jazeera (Hintergrund)",
+     "https://www.aljazeera.com/news/2026/12/17/strike-on-un-peacekeepers-why-are-israeli-troops-in-syria"
+    ]
+   ],
+   "berichterstattung": [
+    "aljazeera.com"
+   ]
+  },
+  {
+   "id": "welt-04",
+   "rubrik": "welt",
+   "tags": [
+    "USA",
+    "Kongress",
+    "Iran",
+    "Verteidigung"
+   ],
+   "kicker": "Vereinigte Staaten · Verteidigungshaushalt",
+   "titel": "216 zu 205: Das Repräsentantenhaus lässt das Verteidigungsgesetz zum dritten Mal scheitern – der Streit um den Iran-Krieg blockiert 1,15 Billionen Dollar",
+   "deck": "Erstmals seit 65 Jahren droht das jährliche Rüstungsgesetz NDAA auszufallen; Demokraten wollen die Kriegsfinanzierung begrenzen, auch Republikaner stimmen dagegen.",
+   "text": [
+    "Das US-Repräsentantenhaus hat das rund 1,15 Billionen Dollar schwere jährliche Verteidigungsgesetz (NDAA) am späten Mittwochabend erneut abgelehnt, mit 216 zu 205 Stimmen. Es war die dritte Niederlage binnen weniger als einer Woche. Scheitert das Gesetz endgültig, wäre es das erste Mal seit 65 Jahren, dass der Kongress kein NDAA verabschiedet.",
+    "Die Demokraten stimmten bis auf vier Abgeordnete geschlossen dagegen. Sie verlangen Grenzen für die Finanzierung des amerikanisch-israelischen Kriegs gegen Iran. Hinzu kamen 15 Republikaner mit eigenen Gründen: Tim Burchett störte sich an 800 Millionen Dollar für die Ukraine und an der Übernahme von 56 Milliarden Dollar fauler Kredite an China, Victoria Spartz daran, dass eine Regelung zu Renten früherer Delphi-Beschäftigter gestrichen wurde. Präsident Donald Trump hatte bereits am Sonntag mit einem Veto gegen jedes Verteidigungsgesetz gedroht, das Militäreinsätze gegen Iran beschränkt; Demokraten, die die Kriegsfinanzierung begrenzen wollten, nannte er unpatriotisch. In der Vorwoche hatte das Repräsentantenhaus mit 213 zu 208 Stimmen eine Resolution zur Beendigung der Einsätze gegen Iran angenommen.",
+    "Ohne das Gesetz lägen Solderhöhungen, neue Bauprojekte und zahlreiche Einzelregelungen auf Eis, das Pentagon arbeitet aber weiter. Für Verteidigungsminister Pete Hegseth, der für deutlich höhere Militärausgaben wirbt, ist die Abstimmung ein schwerer Rückschlag. Der Senat hat eine eigene Fassung, ob sie noch vor Jahresende kommt, ist offen. Mehrheitsführer John Thune sagte, überparteiliche Gespräche hätten keine Einigung auf Formulierungen zur Begrenzung des Iran-Einsatzes gebracht. Im Januar übernehmen nach ihrem Sieg bei den Zwischenwahlen die Demokraten die Mehrheit in beiden Kammern."
+   ],
+   "quellen": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/17/us-house-rejects-1-15-trillion-defence-bill-for-third-time"
+    ],
+    [
+     "Drop Site News",
+     "https://dropsitenews.com/p/israel-kills-29-palestinians-eisenkot-democrats-war-funding-saudi-hospital-strike-yemen"
+    ]
+   ],
+   "berichterstattung": [
+    "aljazeera.com",
+    "dropsitenews.com"
+   ]
+  },
+  {
+   "id": "welt-05",
+   "rubrik": "welt",
+   "tags": [
+    "Kanada",
+    "Iran",
+    "Antisemitismus",
+    "Sicherheit"
+   ],
+   "kicker": "Kanada · Innere Sicherheit",
+   "titel": "„Handschrift iranischer Geheimdienstarbeit“: Kanadas Inlandsgeheimdienst bringt Teheran mit Schüssen auf Synagogen in Toronto in Verbindung – Carney: „Hört auf damit“",
+   "deck": "Geheimdienstchef Dan Rogers spricht von „Gewalt als Dienstleistung“, legt aber keine Belege vor; angeheuert wurden offenbar junge Täter über verschlüsselte Messenger.",
+   "text": [
+    "Kanadas Inlandsgeheimdienst CSIS hat Iran in die Nähe einer Serie von Schüssen auf jüdische Einrichtungen und das US-Konsulat in Toronto gerückt. Die Taten trügen „die Handschrift iranischer Geheimdienstarbeit“, sagte CSIS-Direktor Dan Rogers in seiner jährlichen Rede zur nationalen Sicherheit. Teheran direkt beschuldigen wollte er nicht; mit Verweis auf laufende Ermittlungen nannte er keine Einzelheiten. Der Dienst müsse sicher sein, glaubwürdig zu sein, bevor er an die Öffentlichkeit gehe. Premierminister Mark Carney forderte Iran auf seiner Jahresabschluss-Pressekonferenz auf, jede Operation auf kanadischem Boden einzustellen, und kündigte an, die Verantwortlichen zu verfolgen und die iranische Regierung zur Rechenschaft zu ziehen. Belege legten beide nicht vor.",
+    "Beschossen wurden drei Synagogen im Großraum Toronto, zwei Filialen einer Bäckereikette in jüdischem Besitz sowie das US-Konsulat, das im März und im Juli getroffen wurde. Im Juni wurde ein Polizist getötet, als er im Zusammenhang mit der ersten Konsulatsattacke einen Durchsuchungsbeschluss vollstreckte. Am Dienstag klagte die Polizei einen 20-Jährigen und einen 15-Jährigen, die bereits wegen einer Konsulatsattacke angeklagt sind, auch wegen der Schüsse auf die Bäckereien an. Die Polizei beschreibt ein Netzwerk, das Jugendliche über verschlüsselte Messenger anwirbt und für Gewalttaten mit Videobeweis bezahlt.",
+    "Rogers sprach von „Gewalt als Dienstleistung“: Staaten nutzten kriminelle Stellvertreter. Er nannte vor allem Russland und sagte, Iran habe ähnliche Methoden angewandt. Schon im Mai hatte das FBI ein abgehörtes Telefonat eines Irakers veröffentlicht, der mit den iranischen Revolutionsgarden zusammenarbeiten soll und sagte, „unsere Leute“ steckten hinter zwei Angriffen in Kanada. Der frühere CSIS-Mitarbeiter Dan Stanton fragte, was Iran im Kampf ums eigene Überleben gegen die USA und Israel damit gewinne. Iran hat Beteiligungen an solchen Anschlägen stets bestritten; Kanada unterhält seit 2012 keine diplomatischen Beziehungen mehr zu Teheran."
+   ],
+   "quellen": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/18/canada-suggests-iran-link-to-toronto-shootings-offers-few-details"
+    ],
+    [
+     "Global News (Hintergrund, Juli)",
+     "https://globalnews.ca/news/11952212/iran-may-have-directed-recent-attacks-canada-intelligence-report/"
+    ]
+   ],
+   "berichterstattung": [
+    "aljazeera.com"
+   ]
+  },
+  {
+   "id": "welt-06",
+   "rubrik": "welt",
+   "tags": [
+    "Rumänien",
+    "Russland",
+    "Nato",
+    "Sabotage"
+   ],
+   "kicker": "Europa · Rumänien",
+   "titel": "Spähauftrag am Nato-Stützpunkt: Rumänien vereitelt nach eigenen Angaben mehrere von Russland gesteuerte Sabotageversuche",
+   "deck": "Im Visier standen der Luftwaffenstützpunkt Mihail Kogălniceanu, Drohnen- und Sprengstoffhersteller sowie Energieanlagen; angeworben wurde über Telegram, bezahlt in Kryptowährung.",
+   "text": [
+    "Rumänische Behörden haben seit Ende November nach Angaben des Verteidigungsministeriums mehrere von Russland koordinierte Sabotageversuche verhindert. Ziele waren der Luftwaffenstützpunkt Mihail Kogălniceanu am Schwarzen Meer, eine der wichtigsten Nato-Einrichtungen an der Ostflanke, staatliche und private Hersteller von Drohnen und Sprengstoff sowie Energieanlagen in Bukarest und drei Kreisen. Wie viele Versuche es waren, sagte das Ministerium nicht. Die Gefahr von Sabotage bleibe „hoch“, hieß es in einer gemeinsamen Erklärung.",
+    "Ende November habe Russland versucht, Personen anzuwerben, die den Stützpunkt auskundschaften sollten. Die Drahtzieher hätten vor allem Ausländer mit Geldsorgen oder Suchtproblemen angesprochen, über Stellenanzeigen auf Telegram, und in Kryptowährung bezahlt. Rumänien hat die Streifen an kritischer Infrastruktur, Rüstungsbetrieben, Transportwegen und Lagern verstärkt und stimmt sich mit EU- und Nato-Partnern ab. Der Stützpunkt wird derzeit für 2,7 Milliarden Dollar ausgebaut.",
+    "Schon im Oktober hatte der Geheimdienst SRI einen Brand im Kreis Brașov vom 14. September einem von Russland gesteuerten Sabotagenetz zugeordnet; ermittelt wurde damals gegen zwei Belarussen und einen Ukrainer, zwei von ihnen wurden in Deutschland festgenommen. Präsident Nicușor Dan sieht sein Land als Ziel eines russischen hybriden Kriegs mit Drohnen, Cyberangriffen, Desinformation und Sabotage. Im Juli schoss Rumänien erstmals seit Beginn der russischen Vollinvasion in der Ukraine eine mutmaßlich russische Drohne ab. Moskau bestreitet, gegen europäische Staaten einen hybriden Krieg zu führen; Kremlsprecher Dmitri Peskow sagte jüngst, ein solcher Krieg werde vielmehr seit Langem gegen Russland geführt."
+   ],
+   "quellen": [
+    [
+     "Al Jazeera / AP",
+     "https://www.aljazeera.com/news/2026/12/18/romania-says-it-foiled-multiple-russian-linked-sabotage-attempts"
+    ],
+    [
+     "La Nación / AP (Oktober)",
+     "https://www.lanacion.com.ar/usa/romanian-president-calls-alleged-russian-sabotage-plot-a-grave-violation-of-nato-members-security-nid27102026/"
+    ]
+   ],
+   "berichterstattung": [
+    "aljazeera.com"
+   ]
+  },
+  {
+   "id": "welt-07",
+   "rubrik": "welt",
+   "tags": [
+    "Gaza",
+    "Ägypten",
+    "Nahost"
+   ],
+   "kicker": "Nahost · Gaza",
+   "titel": "Rund 400 Rekruten, zehn Wochen Ausbildung: Ägypten schult eine neue Polizei für Gaza – Katar schickt Treibstoff für dunkle Kliniken",
+   "deck": "Der von den USA getragene Friedensrat unterzeichnet in Kairo ein Abkommen zum Aufbau der Polizei; die WHO warnt, manche Krankenhäuser arbeiteten in völliger Dunkelheit.",
+   "text": [
+    "Der von den USA unterstützte Friedensrat (Board of Peace) und das Nationale Komitee zur Verwaltung Gazas (NCAG) haben mit Ägypten ein Abkommen über die Ausbildung einer neuen Polizei für den Gazastreifen unterzeichnet. Das Training übernimmt das ägyptische Innenministerium; an der Zeremonie in Kairo nahmen hochrangige Vertreter Ägyptens, der USA, des Rates und des Komitees teil. Das Vorhaben ist Teil von Präsident Donald Trumps Gaza-Friedensplan, zu dem auch eine internationale Stabilisierungstruppe gehört.",
+    "Nach Angaben zweier Ratsvertreter gegenüber der „New York Times“ sollen im Januar knapp 400 Palästinenser ein zehnwöchiges Programm beginnen. Wann die Truppe eingesetzt wird, blieb offen. Als das NCAG im Februar die Bewerbung öffnete, meldeten sich laut Reuters binnen Stunden rund 2.000 Palästinenser; eine für Oktober geplante zweite Runde in Ägypten wurde aus Gründen verschoben, die mit Israel zusammenhingen. Der Gaza-Beauftragte des Rates, Nickolay Mladenov, nannte eine professionelle und rechenschaftspflichtige Polizei „unverzichtbar“, NCAG-Chef Ali Shaath sprach von einem Fundament für eine überprüfte, unparteiische Truppe. Laut „Haaretz“ erlaubte Israel den Rekruten die Ausreise zur Ausbildung mit Rückkehrzusage; ob Netanjahu oder die neue Regierung das entschied, ist zwischen Likud und Eisenkots Partei umstritten.",
+    "Zugleich sagte Katar 2,7 Millionen Liter Treibstoff für Gaza zu, verteilt über ein Wiederaufbaukomitee und das UN-Büro für Projektdienste UNOPS. Damit sollen Generatoren in Krankenhäusern und Gesundheitszentren laufen, die nach Angaben des Gesundheitsministeriums rund 2,1 Millionen Menschen versorgen. WHO-Chef Tedros Adhanom Ghebreyesus hatte gewarnt, einige Einrichtungen arbeiteten in völliger Dunkelheit; Operationen und die Sauerstoffproduktion seien gedrosselt, mancherorts um die Hälfte. Starkregen setzte zudem Notlager unter Wasser."
+   ],
+   "quellen": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/18/egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training"
+    ],
+    [
+     "Al Jazeera (Treibstoff)",
+     "https://www.aljazeera.com/news/2026/12/17/qatar-grant-aims-to-ease-gazas-fuel-crisis"
+    ]
+   ],
+   "berichterstattung": [
+    "aljazeera.com"
+   ]
+  },
+  {
+   "id": "welt-08",
+   "rubrik": "welt",
+   "tags": [
+    "Venezuela",
+    "USA",
+    "Justiz"
+   ],
+   "kicker": "Vereinigte Staaten · Venezuela",
+   "titel": "„Schweigen ist kein Widerruf“: Maduros Anwälte berufen sich in New York auf die Immunität eines Staatschefs",
+   "deck": "Fast ein Jahr nach seiner Festnahme durch US-Truppen in Caracas verlangt der gestürzte venezolanische Präsident die Einstellung des Verfahrens; die Richterin hat noch nicht entschieden.",
+   "text": [
+    "Im New Yorker Strafverfahren gegen Venezuelas gestürzten Präsidenten Nicolás Maduro hat Bundesrichterin Analisa Torres am Donnerstag die Argumente zur Immunität gehört. Maduro und seine Frau Cilia Flores verlangen die Einstellung des Verfahrens, weil sie als Staatsoberhaupt und dessen Ehefrau geschützt seien. Beide haben auf nicht schuldig plädiert und sitzen in Brooklyn in Haft, seit US-Soldaten sie am 3. Januar in Caracas festnahmen. Ihnen drohen lebenslange Haftstrafen.",
+    "Die USA werfen Maduro seit 2020 vor, sich mit kolumbianischen Rebellen zum Kokainschmuggel verschworen zu haben. Eine im Oktober bekannt gewordene erweiterte Anklage wirft beiden zudem eine Verschwörung zur Folter vor: Sie hätten staatliche Institutionen zur Unterdrückung der Opposition genutzt. Die Verteidigung argumentiert, Washingtons Weigerung seit 2019, Maduro anzuerkennen, könne seinen verfassungsmäßigen Status nicht aufheben; Venezuelas Oberstes Gericht habe der damaligen Vizepräsidentin Delcy Rodríguez nur vorübergehend die Amtsgeschäfte übertragen. Venezuela habe Maduros Immunität nie aufgehoben, sagte Anwalt Barry Pollack: „Sie schweigen in Bezug auf Präsident Maduro, und Schweigen ist kein Widerruf.“",
+    "Die Anklage hält dagegen, Caracas habe für Maduro und Flores nie formell Immunität beantragt – anders als für Rodríguez in einem Zivilverfahren in Florida. Folter verstoße zudem gegen venezolanisches und internationales Recht und sei daher keine geschützte Amtshandlung. Torres fragte die Ankläger hypothetisch, ob amerikanischer Druck auf Rodríguez die Bewertung ändern würde; Belege dafür gab es nicht. Der Prozess ist für den 14. Juni 2027 angesetzt, Berufungen könnten ihn verzögern. UN-Generalsekretär António Guterres hatte die US-Operation als möglichen Völkerrechtsbruch kritisiert."
+   ],
+   "quellen": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/18/venezuelas-maduro-seeks-dismissal-of-us-charges-citing-sovereign-immunity"
+    ],
+    [
+     "The Standard (Hintergrund, Juli)",
+     "https://www.thestandard.com.hk/world/article/337974/US-judge-sets-June-2027-trial-date-for-Venezuelas-Maduro"
+    ]
+   ],
+   "berichterstattung": [
+    "aljazeera.com"
+   ]
+  },
+  {
+   "id": "welt-09",
+   "rubrik": "welt",
+   "tags": [
+    "USA",
+    "Iran",
+    "Krieg",
+    "Menschenrechte"
+   ],
+   "kicker": "Golfregion · Kriegsvölkerrecht",
+   "titel": "„Im Durcheinander verstecken“: Amnesty wirft dem US-Militär vor, im Iran-Krieg Soldaten in Hotels am Golf einquartiert und Zivilisten gefährdet zu haben",
+   "deck": "Die Menschenrechtsorganisation sieht einen wahrscheinlichen Verstoß gegen das humanitäre Völkerrecht; das Pentagon will sich nicht äußern.",
+   "text": [
+    "Das US-Militär hat nach einem Bericht von Amnesty International zu Beginn des Kriegs gegen Iran „höchstwahrscheinlich“ gegen das humanitäre Völkerrecht und die eigenen Kriegsrechtsregeln des Pentagons verstoßen. Um Soldaten vor iranischen Vergeltungsschlägen zu schützen, seien sie aus Stützpunkten in Hotels und Mietwohnungen in dicht besiedelten Gegenden der Golfstaaten verlegt worden, etwa nach Bahrain. Damit seien zivile Leben in Gefahr gebracht worden, sagte Amnestys Krisenberater Brian Castner.",
+    "Weil es keine offizielle Aufstellung gibt, stützt sich Amnesty auf Interviews und Medienberichte. Manche Verlegungen hält die Organisation für rechtmäßig, etwa die von Heeressoldaten in Kuwait in die Udari-Wüste oder von Marineinfanteristen auf abgelegene Flugfelder. Die Fünfte Flotte habe dagegen Matrosen aus Kasernen in Hotels in Manama gebracht. Dokumente zeigten, dass manche über Vermietungsplattformen buchten und Hinweise bekamen, wie sie Kosten für mehrere Hotels abrechnen könnten, falls sie nach einem Angriff umziehen müssten. Damit, so Amnesty, sei offenbar in Kauf genommen worden, dass solche Hotels zum Ziel werden. Ein Offizier beschrieb die Praxis als „Verstecken im Durcheinander“, ein anderer sagte, man habe die Truppen „so dünn wie möglich verteilen“ müssen.",
+    "Im März hatten iranische Angriffe das Crowne Plaza in Bahrain und ein benachbartes Wohnhochhaus getroffen, eine Frau kam ums Leben; auch Hotels in Dubai wie das Burj Al Arab wurden getroffen. Die US-Botschaft in Bahrain hatte damals vor Angriffen auf Hotels gewarnt, die Einquartierung von Soldaten aber nicht erwähnt. Verteidigungsminister Pete Hegseth hatte im März erklärt, mehr als 90 Prozent der US-Soldaten seien aus der Reichweite iranischen Feuers gebracht worden. Ein Pentagon-Vertreter sagte, man kommentiere Berichte externer Organisationen nicht."
+   ],
+   "quellen": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/17/us-most-likely-broke-war-laws-hiding-troops-in-gulf-hotels-report"
+    ]
+   ],
+   "berichterstattung": [
+    "aljazeera.com"
+   ]
+  },
+  {
+   "id": "welt-10",
+   "rubrik": "welt",
+   "tags": [
+    "Argentinien",
+    "Justiz"
+   ],
+   "kicker": "Argentinien · Justiz",
+   "titel": "Fußfessel ab, Besuche frei: Ein Berufungsgericht lockert den Hausarrest der früheren Präsidentin Cristina Kirchner",
+   "deck": "Die Verurteilung zu sechs Jahren Haft wegen Korruption bleibt bestehen; vom Balkon grüßt die 73-Jährige ihre Anhänger.",
+   "text": [
+    "Argentiniens Bundesstrafkammer für Kassation hat die Auflagen für den Hausarrest der früheren Präsidentin Cristina Fernández de Kirchner gelockert. Mit zwei zu einer Stimme ordnete das Berufungsgericht an, ihre elektronische Fußfessel zu entfernen, weil keine Fluchtgefahr bestehe, und hob die Beschränkungen für Besuche in ihrer Wohnung in Buenos Aires auf. Bestehen bleibt das Verbot von Aktivitäten, die die Nachbarn stören. Das Gericht verwies darauf, dass Kirchner sich rund anderthalb Jahre an ihre Haftauflagen gehalten habe. Nach dem Beschluss zeigte sie sich laut örtlichen Medien auf dem Balkon und wurde von Anhängern bejubelt.",
+    "Dieselbe Kammer hatte ähnliche Anträge ihrer Anwälte in diesem Jahr noch abgelehnt, etwa im Februar; damals blieb es bei Besuchen von höchstens drei Personen, zweimal pro Woche und für maximal zwei Stunden, sofern sie nicht zur engen Familie oder zum Anwaltsteam gehörten. Präsident Javier Milei hatte die Fußfessel öffentlich verspottet.",
+    "Das Urteil über sechs Jahre Haft wegen Betrugs bei öffentlichen Bauaufträgen während ihrer Amtszeiten bleibt in Kraft; Kirchner, die Argentinien von 2007 bis 2015 regierte, bestreitet jedes Fehlverhalten. Der Oberste Gerichtshof hatte die Strafe im Juni 2025 bestätigt und ihr lebenslang öffentliche Ämter verboten. Ihre Anwälte haben den UN-Menschenrechtsausschuss angerufen, um das Verbot auszusetzen, das eine Kandidatur bei der Präsidentenwahl im Oktober 2027 verhindert. In einem weiteren Verfahren, dem „Cuadernos“-Fall um mutmaßliche Schmiergelder, steht sie derzeit vor Gericht."
+   ],
+   "quellen": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/18/argentinian-court-eases-house-arrest-conditions-for-ex-president-kirchner"
+    ],
+    [
+     "La Nación (Februar)",
+     "https://lanacion.com.ar/politica/que-resolvio-la-justicia-sobre-la-tobillera-de-cristina-kirchner-nid13022026/"
+    ]
+   ],
+   "berichterstattung": [
+    "aljazeera.com"
+   ]
+  },
+  {
+   "id": "wirt-01",
+   "rubrik": "wirtschaft",
+   "tags": [
+    "Regulierung",
+    "Digitalwirtschaft",
+    "EU"
+   ],
+   "kicker": "Wirtschaft · Regulierung",
+   "titel": "1,91 Milliarden Euro: Brüssel verhängt gegen Tiktok die bisher höchste Strafe nach dem Digital Services Act – endloses Scrollen soll enden",
+   "deck": "Die EU-Kommission wirft der Videoplattform ein süchtig machendes Design vor, Tiktok will klagen.",
+   "text": [
+    "Die EU-Kommission hat gegen die Videoplattform Tiktok eine Geldbuße von 1,91 Milliarden Euro verhängt. Es ist die bisher höchste Strafe nach dem Gesetz über digitale Dienste (Digital Services Act, DSA). Die Kommission wirft der Tochter des chinesischen Konzerns Bytedance ein süchtig machendes App-Design vor und sieht Kinder und andere verletzliche Nutzer weiterhin nicht ausreichend geschützt. Das Verfahren lief seit Februar 2024.",
+    "Tiktok muss seinen Dienst grundlegend ändern: Das endlose Scrollen soll enden, wirksame Bildschirmpausen sollen kommen, und Minderjährige sollen die App nachts nicht mehr nutzen können. Kritisiert wurden auch das automatische Abspielen und stark personalisierte Inhalte. Nach öffentlich verfügbaren Daten, auf die sich die Kommission stützt, schauen Nutzer mehr als 500 Videos am Tag; 15 Prozent der Minderjährigen verbringen mehr als vier Stunden täglich auf der Plattform. Bis Mai muss Tiktok einen Aktionsplan vorlegen, sonst drohen Zwangsgelder von bis zu 5 Prozent des durchschnittlichen weltweiten Tagesumsatzes für jeden Tag Verzug. Die Verbraucher sollen die Änderungen bis zum Sommer bemerken.",
+    "„Wir können nicht zulassen, dass Geschäftsinteressen über das Wohlergehen unserer Nutzer“ gestellt werden, sagte die zuständige Kommissarin Henna Virkkunen. Tiktok, das in der EU rund 189 Millionen Nutzer hat, weist die Vorwürfe zurück und kündigte eine Klage an. Die Kommission habe die Vorschläge des Unternehmens ignoriert und „aus politischen Gründen“ entschieden. Virkkunen hielt dagegen, das Angebot sei sehr spät gekommen, sehr begrenzt gewesen und an Bedingungen geknüpft. Aus dem Verfahren sind weitere Prüfungen entstanden; Entscheidungen zum Schutz von Minderjährigen-Konten und zum Datenzugang für Forscher werden 2027 erwartet."
+   ],
+   "quellen": [
+    [
+     "Börsen-Zeitung",
+     "https://www.boersen-zeitung.de/unternehmen-branchen/eu-kommission-brummt-tiktok-rekordstrafe-von-19-mrd-euro-auf"
+    ]
+   ],
+   "berichterstattung": [
+    "boersen-zeitung.de"
+   ]
+  },
+  {
+   "id": "wirt-02",
+   "rubrik": "wirtschaft",
+   "tags": [
+    "Halbleiter",
+    "USA",
+    "Südkorea"
+   ],
+   "kicker": "Wirtschaft · Investitionen",
+   "titel": "Bis zu 133 Milliarden Dollar: Samsung verdreifacht seine Pläne für Chipfabriken in den USA – kurz vor dem Gipfel in Mar-a-Lago",
+   "deck": "Der Speicherchip-Weltmarktführer will in Texas drei weitere Werke bauen und liefert Seoul ein Argument im Zollstreit.",
+   "text": [
+    "Samsung Electronics will bis zu 133 Milliarden Dollar in neue Chipfabriken in den Vereinigten Staaten stecken – mehr als dreimal so viel wie bisher zugesagt. Das berichtete die Börsen-Zeitung unter Berufung auf Bloomberg. Rund 75 Milliarden Dollar sollen in drei weitere Werke im texanischen Taylor fließen, in denen Logikchips und Technik für Speicher mit hoher Bandbreite (HBM) entstehen sollen, wie sie in KI-Rechenzentren gebraucht werden. Der Rest ist für bestehende US-Projekte vorgesehen. Einen Zeitplan nannte Samsung nicht. Die Aktie stieg in Seoul um rund 2,4 Prozent.",
+    "Die Ankündigung fällt auf den Vorabend eines Gipfels von US-Präsident Donald Trump mit Südkoreas Präsident Lee Jae Myung am Freitag in Mar-a-Lago. Washington hatte im Vormonat Zölle von 15 Prozent auf südkoreanische Waren vorgeschlagen, eine Erhöhung auf 25 Prozent offengelassen und drängt Seoul, seine Investitionszusagen von 350 Milliarden Dollar einzuhalten. Samsungs Schritt gibt Lee ein konkretes Argument für Zugeständnisse bei den Zöllen. Seoul wünscht sich zudem US-Unterstützung für atomgetriebene U-Boote und erweiterte Rechte zur Urananreicherung.",
+    "Für Samsung geht es auch um das Geschäft: Der weltgrößte Hersteller von Speicherchips will vom Investitionsboom in KI-Infrastruktur profitieren. Eine größere Präsenz in den USA bringt ihn näher an wichtige Auftragskunden seiner Chipfertigung und stärkt ihn im Wettbewerb mit dem Marktführer TSMC. Für 2026 hatte Samsung bereits Investitionen von 84,4 Billionen Won angekündigt, umgerechnet etwa 62 Milliarden Dollar."
+   ],
+   "quellen": [
+    [
+     "Börsen-Zeitung",
+     "https://www.boersen-zeitung.de/unternehmen-branchen/samsung-steckt-bis-zu-133-mrd-dollar-in-die-us-chipfertigung"
+    ]
+   ],
+   "berichterstattung": [
+    "boersen-zeitung.de"
+   ]
+  },
+  {
+   "id": "wirt-03",
+   "rubrik": "wirtschaft",
+   "tags": [
+    "Volkswagen",
+    "Autoindustrie",
+    "Deutschland"
+   ],
+   "kicker": "Wirtschaft · Autoindustrie",
+   "titel": "„2027 wird uns viel abverlangen“: VW will seine Sparziele für 2028 bis 2030 schon im kommenden Jahr erreichen",
+   "deck": "Ein „Sprintprogramm“ mit zehn Hebeln soll alle Kostenarten erfassen, für das Vorziehen stellt der Konzern rund 3,5 Milliarden Euro zurück.",
+   "text": [
+    "Volkswagen will deutlich schneller sparen als bisher angekündigt. Ziele, die ursprünglich für 2028 bis 2030 gesetzt waren, sollen schon 2027 erreicht werden. Das geht aus einem Weihnachtsbrief des Konzernvorstands an die Beschäftigten hervor, über den die Deutsche Presse-Agentur berichtete. Ein „Sprintprogramm“ soll den „Zukunftsplan 2030“ im kommenden Jahr beschleunigen. „2027 wird uns viel abverlangen“, heißt es in dem Schreiben; schwierige Entscheidungen gehörten dazu.",
+    "Zehn Hebel sollen das Ergebnis verbessern und mehr Geld für Investitionen freimachen. Der Vorstand um Konzernchef Oliver Blume nimmt sich alle Kostenarten vor: Material, Entwicklung, Vertriebsunterstützung, Vertrieb, IT, Strukturen sowie Personal- und Arbeitskosten. Für jeden Hebel ist ein Vorstandsmitglied persönlich verantwortlich. Für das Vorziehen der Programme hat VW rund 3,5 Milliarden Euro zurückgestellt. Bereits bekannt ist, dass der Konzern den geplanten Stellenabbau mit einer Prämie beschleunigen will: Wer bis Ende Februar einen Aufhebungsvertrag unterschreibt, erhält bis zu 50.000 Euro brutto zusätzlich.",
+    "Die Programme der vergangenen drei Jahre haben die Kosten laut dem Brief um rund 24 Milliarden Euro pro Jahr verbessert, im Ergebnis ist davon aber kaum etwas zu sehen, weil die Einsparungen vor allem Gegenwind ausgeglichen haben. Für 2027 erwartet der Vorstand noch mehr Druck: VW verkauft mehr Elektroautos, verdient an ihnen aber derzeit deutlich weniger als an Verbrennern; steigende Rohstoffpreise und sinkende Restwerte kommen hinzu. Das Fazit des Vorstands: Die Autos überzeugten, die Qualität sei hervorragend – aber die Kosten seien zu hoch. Parallel läuft der Tarifkonflikt im Haustarif, über den der Weltbote am Donnerstag berichtet hatte."
+   ],
+   "quellen": [
+    [
+     "Börsen-Zeitung (dpa-AFX)",
+     "https://www.boersen-zeitung.de/unternehmen-branchen/vw-will-sparziele-um-jahre-vorziehen"
+    ]
+   ],
+   "berichterstattung": [
+    "boersen-zeitung.de"
+   ]
+  },
+  {
+   "id": "wirt-04",
+   "rubrik": "wirtschaft",
+   "tags": [
+    "Handel",
+    "Russland",
+    "Quartalszahlen"
+   ],
+   "kicker": "Wirtschaft · Bilanz",
+   "titel": "Fast 1,5 Milliarden Euro Verlust: Metro schreibt sein Russlandgeschäft komplett ab – „Wir haben keinen operativen Einfluss mehr“",
+   "deck": "Seit Ende September stehen die 93 russischen Großmärkte unter staatlicher Verwaltung, der Düsseldorfer Konzern hat sie aus den Büchern genommen.",
+   "text": [
+    "Der Großhändler Metro hat sein operatives Geschäft in Russland vollständig aus den Büchern genommen. Präsident Wladimir Putin hatte die Vermögenswerte Ende September unter vorübergehende staatliche Verwaltung gestellt. „Wir haben keinen operativen Einfluss mehr“, sagte Vorstandschef Eric Riegger bei der Vorlage der Jahreszahlen in Düsseldorf. Kontakte zur russischen Regierung mit dem Ziel, die Kontrolle zurückzugewinnen, gebe es nicht: „Das Geschäft ist abgetrennt.“ Metro war vor 25 Jahren nach Russland gegangen und hatte dort zuletzt 93 Märkte mit fast 10.000 Beschäftigten. Nach dem Überfall auf die Ukraine 2022 war das Unternehmen mit Verweis auf Mitarbeiter und Kunden geblieben.",
+    "Die Abschreibung prägt das Geschäftsjahr 2025/26, das Ende September endete: Der berichtete Umsatz sank um 6,3 Prozent auf knapp 30,4 Milliarden Euro, unter dem Strich stand ein Verlust von fast 1,5 Milliarden Euro. Ohne Russland wuchs der Umsatz um 2 Prozent, das bereinigte operative Ergebnis (Ebitda) stieg um 8,7 Prozent auf 1,1 Milliarden Euro; der Verlust der fortgeführten Geschäfte betrug 229 Millionen Euro. In Deutschland gingen die Erlöse um 0,4 Prozent auf 4,96 Milliarden Euro zurück.",
+    "Für 2026/27 erwartet der Vorstand in Deutschland Umsätze auf Vorjahresniveau, im Konzern ein leichtes Wachstum und ein stabiles bereinigtes Ebitda. Riegger, früher bei Aldi und Lidl, war Anfang Oktober vom Finanz- an die Konzernspitze gerückt, nachdem Steffen Greubel nach Meinungsverschiedenheiten über den Kurs gegangen war. Zukäufe plant Metro nicht; nach dem angekündigten Rückzug aus Kasachstan wird das Länderportfolio überprüft."
+   ],
+   "quellen": [
+    [
+     "Börsen-Zeitung",
+     "https://www.boersen-zeitung.de/unternehmen-branchen/russland-reisst-metro-tief-in-die-roten-zahlen"
+    ]
+   ],
+   "berichterstattung": [
+    "boersen-zeitung.de"
+   ]
+  },
+  {
+   "id": "wirt-05",
+   "rubrik": "wirtschaft",
+   "tags": [
+    "Fintech",
+    "USA",
+    "Geldwäsche"
+   ],
+   "kicker": "Wirtschaft · Finanzaufsicht",
+   "titel": "964,4 Millionen Dollar: Block räumt bewusste Geldwäsche-Versäumnisse bei Cash App ein",
+   "deck": "Der Zahlungsdienstleister schließt mit dem US-Justizministerium eine Vereinbarung über einen Aufschub der Strafverfolgung.",
+   "text": [
+    "Der US-Zahlungsdienstleister Block, Betreiber der Bezahl-App Cash App, zahlt 964,4 Millionen Dollar, um ein Strafverfahren wegen Mängeln bei der Geldwäschebekämpfung beizulegen. Block räumt in einer dreijährigen Vereinbarung über den Aufschub der Strafverfolgung (Deferred Prosecution Agreement), die das US-Justizministerium bekannt gab, vorsätzliche Verstöße gegen das Bankgeheimnisgesetz (Bank Secrecy Act) ein, berichtet das Fachportal Crypto Briefing.",
+    "Die Summe setzt sich aus rund 764,4 Millionen Dollar Einziehung und einer Strafe von 200 Millionen Dollar zusammen. Auf die Strafe werden Zahlungen angerechnet, die Block bereits bei Einigungen mit Aufsichtsbehörden 2025 geleistet hat; neues Geld ist dieser Teil also nicht. Die Versäumnisse betreffen den Zeitraum von November 2019 bis etwa März 2023. In dieser Zeit soll Block Kontrollen gegen Betrugsrisiken entfernt haben; Nutzer konnten unbegrenzt viele Konten anlegen, die Identitätsprüfung (Know Your Customer) war unwirksam, die Überwachung von Transaktionen unzureichend.",
+    "Ins Rollen gekommen waren die Ermittlungen nach einem Bericht des Leerverkäufers Hindenburg Research vom März 2023, der auf doppelte Konten und Betrugsrisiken hingewiesen hatte. Die Anklage bleibt nun bestehen; erfüllt Block in den drei Jahren die geforderten Reformen, kann sie fallengelassen werden. Der Konzern muss sein Programm gegen Geldwäsche grundlegend überarbeiten und mit der Aufsicht zusammenarbeiten, sonst drohen weitere Strafen."
+   ],
+   "quellen": [
+    [
+     "Crypto Briefing",
+     "https://cryptobriefing.com/block-cash-app-964-million-doj-settlement/"
+    ]
+   ],
+   "berichterstattung": [
+    "cryptobriefing.com"
+   ]
+  },
+  {
+   "id": "wirt-06",
+   "rubrik": "wirtschaft",
+   "tags": [
+    "Google",
+    "USA",
+    "Regulierung"
+   ],
+   "kicker": "Wirtschaft · Vergleich",
+   "titel": "Eine Milliarde Dollar und eine Suche ohne KI: Google einigt sich mit der US-Handelsbehörde FTC",
+   "deck": "Eltern und Schulen sollen die Suchmaschine künftig ohne KI-Modus nutzen und den Assistenten Gemini abschalten können.",
+   "text": [
+    "Die Alphabet-Tochter Google hat einen Vergleich mit der US-Handelsbehörde Federal Trade Commission (FTC) geschlossen. Es geht um den Einsatz künstlicher Intelligenz bei Suchanfragen aus Schulen. Google zahlt eine Milliarde Dollar, berichtete die Börsen-Zeitung unter Berufung auf Reuters.",
+    "Kern der Einigung: Google muss Eltern und Schulen eine Websuche anbieten, die keine KI-Funktionen enthält. Damit könnten sie die Suchmaschine ohne den „KI-Modus“ nutzen, erklärte die FTC gegenüber Reuters. Eltern sollen zudem den KI-Assistenten Gemini abschalten können.",
+    "Hintergrund ist eine Entscheidung vom Anfang des Jahres, die Google viel Kritik eingebracht hatte: Der Konzern hatte angekündigt, KI-Werkzeuge auf Schulkonten standardmäßig einzuschalten. Schulen hatten keine Möglichkeit, die in die Suche eingebaute Chatbot-Oberfläche zu deaktivieren. Der Fall zeigt, wie stark die großen Plattformen inzwischen unter Druck stehen, ihre KI-Angebote für Kinder und Jugendliche abschaltbar zu machen. Einen Tag später verhängte die EU-Kommission gegen Tiktok eine Rekordstrafe wegen süchtig machenden Designs."
+   ],
+   "quellen": [
+    [
+     "Börsen-Zeitung (Reuters)",
+     "https://www.boersen-zeitung.de/unternehmen-branchen/google-schliesst-milliardenvergleich-mit-us-behoerde"
+    ]
+   ],
+   "berichterstattung": [
+    "boersen-zeitung.de"
+   ]
+  },
+  {
+   "id": "wirt-07",
+   "rubrik": "wirtschaft",
+   "tags": [
+    "Apple",
+    "Unterhaltungselektronik",
+    "USA"
+   ],
+   "kicker": "Wirtschaft · Technologie",
+   "titel": "Nur noch drei von 269 Läden: Apple fährt den Vertrieb der Datenbrille Vision Pro zurück – „fühlt sich an wie ein totes Produkt“",
+   "deck": "Weniger als drei Jahre nach dem Start stoppt der Konzern laut Bloomberg weitgehend die Entwicklung und setzt auf smarte Brillen.",
+   "text": [
+    "Apple zieht sich offenbar weitgehend von seiner Datenbrille Vision Pro zurück. Wie Bloomberg berichtet, lässt sich das Gerät, das je nach Speicher 3.699 bis 4.199 Dollar kostet, in etwa 99 Prozent der US-Verkaufsstellen nicht mehr zur Abholung im Laden bestellen. Von 269 Apple Stores in den USA bieten nur noch drei – in Kalifornien, Illinois und New Jersey – diese Möglichkeit an, und selbst dort erst ab Februar. Ein Mitarbeiter sagte anonym, das Gerät „fühlt sich an wie ein totes Produkt“; ein anderer hat in drei Monaten nur eine einzige Anfrage nach einer Vorführung erlebt. Apple äußerte sich nicht.",
+    "Nach dem Bericht hat Apple die Entwicklung neuer Hardware für das Headset weitgehend gestoppt, Softwareprojekte wie ein KI-Werkzeug für 3-D-Objekte und ein eigenes Spiel beendet und Ingenieure zu wichtigeren Produkten wie smarten Brillen und Siri versetzt. Aktiv beworben wird nur noch der Einsatz im Gesundheitswesen, etwa in der Chirurgie. Offiziell arbeitet Apple weiter mit Entwicklern, will das Betriebssystem visionOS aktualisieren und schließt ein weiteres geschlossenes Headset nicht aus.",
+    "Die Vision Pro war im Juni 2023 vorgestellt worden und kam im Februar 2024 auf den Markt. Gewicht, Wärme, hoher Preis und ein schwaches Angebot an Anwendungen gelten als Probleme. Der seit September amtierende Apple-Chef John Ternus soll dem Gerät skeptischer gegenüberstehen als sein Vorgänger Tim Cook. Künftig rückt eine smarte Brille in den Mittelpunkt, die möglicherweise auf der Entwicklerkonferenz im Juni gezeigt wird und gegen Angebote von Meta und Google antreten soll."
+   ],
+   "quellen": [
+    [
+     "Börsen-Zeitung (Bloomberg)",
+     "https://www.boersen-zeitung.de/unternehmen-branchen/apple-faehrt-vertrieb-von-headset-vision-pro-zurueck"
+    ]
+   ],
+   "berichterstattung": [
+    "boersen-zeitung.de"
+   ]
+  },
+  {
+   "id": "wirt-08",
+   "rubrik": "wirtschaft",
+   "tags": [
+    "Logistik",
+    "Übernahme",
+    "Schweiz",
+    "Dänemark"
+   ],
+   "kicker": "Wirtschaft · Übernahme",
+   "titel": "1.200 Beschäftigte, 715 Millionen Franken Umsatz: Kühne+Nagel kauft den dänischen Straßenlogistiker Freja",
+   "deck": "Der Schweizer Logistikkonzern übernimmt die Spedition vollständig und will damit eine Lücke in seinem europäischen Landverkehrsnetz schließen.",
+   "text": [
+    "Kühne+Nagel baut sein Geschäft auf der Straße aus. Der Logistikkonzern aus Schindellegi hat am Donnerstag in einer Ad-hoc-Mitteilung nach den Regeln der Schweizer Börse SIX bekannt gegeben, sämtliche Anteile an der dänischen Freja Transport & Logistics Holding A/S zu übernehmen. Einen Kaufpreis nannte das Unternehmen nicht, ebenso wenig Angaben zur Finanzierung.",
+    "Freja wurde 1985 gegründet und beschäftigt rund 1.200 Menschen in sieben Ländern – in Skandinavien, Polen, China und den Niederlanden. Im Geschäftsjahr von Mai 2025 bis April 2026 setzte die Gruppe 715 Millionen Franken um. Ihr Kern ist der Straßentransport mit Teil- und Komplettladungen sowie Sammelgut, ergänzt um Kontraktlogistik, Luft- und Seefracht und Projektspedition. Verkäufer ist die dänische Familienholding USTC (A/S United Shipping & Trading Company) der Familie Østergaard, die auch in Schifffahrt und Energie tätig ist.",
+    "Kühne+Nagel begründet den Kauf mit dem dichten nordischen Netz und den Kundenbeziehungen von Freja: Damit schließe man eine Lücke im europäischen Landverkehr und schaffe eine ausbaufähige Plattform für Teil- und Komplettladungen. Konzernchef Stefan Paul sprach von einem Beispiel für den „disziplinierten“ Ansatz bei wertsteigernden Zukäufen. Der Erwerb soll den Gewinn je Aktie sofort erhöhen.",
+    "Abgeschlossen werden soll die Transaktion nach den üblichen Bedingungen, darunter die Freigabe durch die Wettbewerbsbehörden; einen Termin nannte Kühne+Nagel nicht. Freja-Verwaltungsratschef Torben Østergaard-Nielsen, Miteigentümer von USTC, bezeichnete den Schweizer Konzern als den richtigen Eigentümer für die nächste Wachstumsphase."
+   ],
+   "quellen": [
+    [
+     "Kühne+Nagel (Mitteilung)",
+     "https://newsroom.kuehne-nagel.com/kuehnenagel-to-acquire-freja-a-strategic-investment-strengthening-the-road-network-in-the-nordics-to-accelerate-profitable-growth/"
+    ],
+    [
+     "Kühne+Nagel Newsroom",
+     "https://newsroom.kuehne-nagel.com/tagfeed/en/tags/global"
+    ]
+   ],
+   "berichterstattung": [
+    "newsroom.kuehne-nagel.com",
+    "boersen-zeitung.de"
+   ]
+  },
+  {
+   "id": "wirt-09",
+   "rubrik": "wirtschaft",
+   "tags": [
+    "Cloud",
+    "Deutschland",
+    "Digitale Souveränität"
+   ],
+   "kicker": "Wirtschaft · Digitalwirtschaft",
+   "titel": "Schlüsselübergabe in Berlin: Thales und Google starten mit S3NS eine „souveräne“ Cloud für Deutschland",
+   "deck": "Nach der Testphase soll Google keinen Zugriff mehr auf drei Rechenzentren haben, Kunden zahlen dafür einen Aufschlag.",
+   "text": [
+    "Der Rüstungs- und Technologiekonzern Thales und Google Cloud bringen ihren gemeinsamen „souveränen“ Cloud-Dienst S3NS nach Deutschland. Bei einer symbolischen Schlüsselübergabe in Berlin übernahm Thales Deutschland am Mittwoch drei Rechenzentren und die operative Kontrolle von Google. Nach dem Ende der Testphase im ersten Quartal 2027 soll Google weder physisch noch technisch oder administrativ Zugriff haben. In Frankreich läuft ein vergleichbarer Dienst seit 2025 und hat nach Angaben der Börsen-Zeitung mehr als 100.000 Kunden.",
+    "Zielgruppe sind Behörden, Betreiber kritischer Infrastruktur und regulierte Branchen. „Der Markt ist definitiv da“, sagte Marcus Mühling, Chef von Thales Secure Cloud Deutschland. Kunden zahlen das 1,15- bis 1,2-Fache der regulären Google-Cloud-Preise. An der Testphase nehmen unter anderem PSI, SoftwareOne, Deloitte, Accenture, Bechtle, Adesso und die Deutsche Börse teil. Deren IT-Chef Christoph Böhm sagte, der Dienst könne die digitale Widerstandsfähigkeit des Finanzplatzes stärken.",
+    "Eine Investitionssumme wurde nicht genannt; Thales-Deutschland-Chef Christoph Ruffner sprach von einem zweistelligen Millionenbetrag, Google rechnet das Projekt seinem Investitionspaket von 5,5 Milliarden Euro für Deutschland zu. Vor dem regulären Start will Thales die Zertifizierungen des Bundesamts für Sicherheit in der Informationstechnik abschließen. Markus Richter, Staatssekretär im Digitalministerium, nannte den Start einen „Meilenstein“; der Bund wolle souveräne Angebote als Ankerkunde unterstützen."
+   ],
+   "quellen": [
+    [
+     "Börsen-Zeitung",
+     "https://www.boersen-zeitung.de/unternehmen-branchen/google-und-thales-starten-souveraenen-cloud-dienst-fuer-deutschland"
+    ]
+   ],
+   "berichterstattung": [
+    "boersen-zeitung.de"
+   ]
+  },
+  {
+   "id": "wirt-10",
+   "rubrik": "wirtschaft",
+   "tags": [
+    "Autoindustrie",
+    "Stellenabbau",
+    "Deutschland",
+    "Zulieferer"
+   ],
+   "kicker": "Wirtschaft · Stellenabbau",
+   "titel": "Mehrere Hundert Stellen bis 2030: Der Autozulieferer Marquardt verlagert Arbeit vom Stammsitz ins Ausland",
+   "deck": "Am Hauptsitz in Rietheim-Weilheim arbeiten rund 1.600 Menschen – die Familienfirma verweist auf Kostendruck und internationale Konkurrenz.",
+   "text": [
+    "Die Krise der Autoindustrie trifft einen weiteren Mittelständler aus Baden-Württemberg. Der Zulieferer Marquardt will an seinem Stammsitz in Rietheim-Weilheim im Landkreis Tuttlingen bis 2030 mehrere Hundert Arbeitsplätze abbauen und Aufgaben in andere Regionen verlagern. Das Unternehmen bestätigte die Pläne gegenüber dem SWR. Eine genaue Zahl und die betroffenen Bereiche nannte es nicht. Die Beschäftigten waren am 10. Dezember auf einer internen Veranstaltung informiert worden; mit der Arbeitnehmervertretung stehe man in engem Austausch.",
+    "Marquardt spricht von einer „wirtschaftlich sehr anspruchsvollen Situation“ und nennt die Lage der Autobranche, internationalen Wettbewerb und Kostendruck als Gründe. Eine neue regionale Organisation soll Mitte 2027 starten und danach schrittweise umgesetzt werden. Laut einem vom „Merkur“ zitierten Mitarbeiter sind Verlagerungen nach Rumänien, China und in die USA geplant; das Unternehmen hat das nicht bestätigt. Am Stammsitz arbeiten rund 1.600 Menschen, weltweit etwa 9.000 an 21 Standorten.",
+    "Es ist nicht der erste Einschnitt. Schon 2025 strich Marquardt weltweit rund 500 Stellen, etwa 150 davon am Hauptsitz. Anfang 2026 wurde für rund 1.000 Beschäftigte dort die Wochenarbeitszeit verkürzt, verbunden mit Einkommenseinbußen und einer Beschäftigungssicherung bis Ende 2026. Seit dem Abgang von Vorstandschef Björn Twiehaus Ende Juli führt Gesellschafter Harald Marquardt das Unternehmen kommissarisch.",
+    "Das 1925 gegründete Familienunternehmen stellt unter anderem Zugangssysteme für Autos, Bedienfelder für Haushaltsgeräte und Schalter für Elektrowerkzeuge her und setzte 2025 gut 1,4 Milliarden Euro um. Die Branche insgesamt schrumpft: Ende Juni 2026 arbeiteten in der deutschen Autoindustrie rund 691.500 Menschen, 42.300 weniger als ein Jahr zuvor und so wenige wie seit 2005 nicht."
+   ],
+   "quellen": [
+    [
+     "Münster Aktuell",
+     "https://ms-aktuell.de/welt/marquardt-stellenabbau-15-12-2026/"
+    ],
+    [
+     "inFranken.de (dpa)",
+     "https://www.infranken.de/deutschland/marquardt-streicht-hunderte-stellen-autoindustrie-neuausrichtung-rietheim-weilheim-wettbewerbsdruck-verlagerung-art-6418795"
+    ]
+   ],
+   "berichterstattung": [
+    "ms-aktuell.de",
+    "infranken.de",
+    "t-online.de"
+   ]
+  },
+  {
+   "id": "fin-01",
+   "rubrik": "finanzen",
+   "tags": [
+    "Großbritannien",
+    "Notenbanken",
+    "Leitzinsen"
+   ],
+   "kicker": "Leitzinsen · Bank of England",
+   "titel": "5 zu 4 für die Pause: Die Bank of England lässt den Leitzins überraschend bei 4 Prozent – eine Erhöhung im Februar bleibt möglich",
+   "deck": "Die Märkte hatten mit dem zweiten Zinsschritt in Folge gerechnet, doch eine knappe Mehrheit im Geldpolitischen Ausschuss will zunächst abwarten.",
+   "text": [
+    "Die Bank of England hat ihren Leitzins am Donnerstag entgegen den Markterwartungen nicht weiter angehoben. Der Geldpolitische Ausschuss stimmte mit 5 zu 4 Stimmen dafür, die Bank Rate bei 4 Prozent zu belassen; die vier unterlegenen Mitglieder wollten den Satz um 0,25 Punkte auf 4,25 Prozent erhöhen. Am Terminmarkt war zuvor eine Erhöhung eingepreist gewesen, die Konsensschätzung hatte auf 4,25 Prozent gelautet.",
+    "Zur Begründung hieß es, die seit der Erhöhung im November eingegangenen Daten rechtfertigten keinen zweiten Schritt unmittelbar hintereinander. Eine weitere Anhebung schon im Februar sei aber möglich. Die Energiepreise seien seit der letzten Sitzung gesunken, lägen aber noch über dem Niveau vor dem Konflikt im Nahen Osten. Die Inflation verharrte im November bei 3,6 Prozent, die Teuerung bei Dienstleistungen bei 3,7 Prozent. Bis zur Mitte des kommenden Jahres erwarten die Notenbanker einen Anstieg auf etwa 4 Prozent, weil die hohen Energiepreise auf die Haushaltsrechnungen durchschlagen – ein niedrigerer Höhepunkt als noch im November angenommen.",
+    "Ganz unerwartet kam die Pause nicht. In einer Reuters-Umfrage vom 8. bis 10. Dezember hatten 30 von 56 Ökonomen mit einem unveränderten Zins gerechnet. Jack Meaning von Barclays hatte exakt ein 5-zu-4-Votum für eine Pause vorhergesagt, ING-Ökonom James Smith hatte Notenbankchef Andrew Bailey als entscheidende Stimme bezeichnet. Elizabeth Martins von HSBC hatte angekündigt, im Fall einer Pause auf eine Erhöhung im Februar zu setzen.",
+    "Die Bank of England hatte den Leitzins im November mit 8 zu 1 Stimmen auf 4 Prozent angehoben, die erste Erhöhung seit August 2023. Fast alle befragten Ökonomen erwarten bis Ende März mindestens einen weiteren Schritt."
+   ],
+   "quellen": [
+    [
+     "Trading Economics – BoE Leaves Rates On Hold",
+     "https://tradingeconomics.com/united-kingdom/interest-rate/news/584571"
+    ],
+    [
+     "Forex Fundamentals – Bank of England Rate Decision, 17.12.2026",
+     "https://forexfundamentals.com/economic-calendar/boe/2026-12-17"
+    ],
+    [
+     "Global Banking & Finance (Reuters) – BoE to hold rates at 4.00% on December 17, say narrow majority",
+     "https://www.globalbankingandfinance.com/boe-hold-rates-4-00-december-17-narrow-majority-economists/"
+    ]
+   ],
+   "berichterstattung": [
+    "tradingeconomics.com",
+    "forexfundamentals.com",
+    "globalbankingandfinance.com"
+   ]
+  },
+  {
+   "id": "fin-02",
+   "rubrik": "finanzen",
+   "tags": [
+    "EZB",
+    "Leitzinsen",
+    "Eurozone"
+   ],
+   "kicker": "Leitzinsen · EZB",
+   "titel": "Dritter Schritt in diesem Jahr: Die EZB erhöht den Einlagensatz auf 2,75 Prozent – höchster Stand seit Februar 2025",
+   "deck": "Die Notenbank hebt die Zinsen wie erwartet um 0,25 Punkte an; offen ist, ob damit der Zyklus endet.",
+   "text": [
+    "Die Europäische Zentralbank hat ihre Leitzinsen am Donnerstag zum dritten Mal in diesem Jahr angehoben. Der Schritt um 25 Basispunkte war allgemein erwartet worden. Der Einlagensatz, der seit September bei 2,5 Prozent lag, steigt damit auf 2,75 Prozent – so hoch wie zuletzt im Februar 2025. In einer Reuters-Umfrage vom 7. bis 9. Dezember hatten alle 73 befragten Ökonomen mit diesem Schritt gerechnet. Die Sitzung war die vorletzte unter Präsidentin Christine Lagarde, die ihr Amt zum 7. Februar 2027 abgibt; als Nachfolger ist Pablo Hernández de Cos vorgesehen.",
+    "Hintergrund ist der Energiepreisschock infolge des Iran-Kriegs. Die Inflation im Euroraum lag im November nach der Vorabschätzung von Eurostat bei 3,7 Prozent, nach 4 Prozent im Oktober; Energie war 18,1 Prozent teurer als ein Jahr zuvor. Die Kernrate lag bei 2,4 Prozent. Bundesbankpräsident Joachim Nagel hatte eine Erhöhung im Dezember vorab als „sehr wahrscheinlich“ bezeichnet, weil Energiepreissprünge auf andere Preise und Löhne übergreifen könnten.",
+    "Umstritten ist, wie es weitergeht. Nur 34 der 73 Ökonomen hielten den Zyklus nach dem Dezember-Schritt für beendet, eine knappe Mehrheit erwartete eine weitere Erhöhung im ersten Quartal 2027. ING-Ökonom Carsten Brzeski meinte vorab, weitere Anhebungen würden im kommenden Jahr „mehr schaden als nützen“. Einige Analysten halten es dagegen für möglich, dass der neue Präsident im Februar ein Zeichen setzen will.",
+    "Am Aktienmarkt sorgte der Zinsschritt nicht für Unruhe: Der Dax schloss nach Angaben von Trading Economics deutlich fester. Mit dem Beschluss veröffentlichte die EZB auch neue Projektionen für Wachstum und Inflation."
+   ],
+   "quellen": [
+    [
+     "Trading Economics – DAX Moves Higher",
+     "https://tradingeconomics.com/germany/stock-market/news/511574"
+    ],
+    [
+     "cash-online – EZB-Zinsentscheid: Ökonomen erwarten dritte Zinserhöhung 2026",
+     "https://www.cash-online.de/a/ezb-zinsentscheid-oekonomen-erwarten-dritte-zinserhoehung-2026-733470/"
+    ],
+    [
+     "Khaleej Times (AFP) – ECB set to close tumultuous year with third rate hike",
+     "https://www.khaleejtimes.com/business/ecb-set-to-close-tumultuous-year-with-third-rate-hike-2"
+    ]
+   ],
+   "berichterstattung": [
+    "tradingeconomics.com",
+    "cash-online.de",
+    "khaleejtimes.com",
+    "stock3.com",
+    "aktiencheck.de"
+   ]
+  },
+  {
+   "id": "fin-03",
+   "rubrik": "finanzen",
+   "tags": [
+    "Japan",
+    "Notenbanken",
+    "Leitzinsen"
+   ],
+   "kicker": "Leitzinsen · Bank of Japan",
+   "titel": "1,5 Prozent, so viel wie seit 1995 nicht: Die Bank of Japan erhöht zum dritten Mal in diesem Jahr – zwei Ratsmitglieder stimmen dagegen",
+   "deck": "Tokio zieht die Geldpolitik so schnell an wie seit 1989 nicht mehr und stellt für 2027 weitere Schritte in Aussicht.",
+   "text": [
+    "Die Bank of Japan hat ihren Leitzins am Freitag um 0,25 Punkte auf 1,5 Prozent angehoben. Das ist der höchste Stand seit April 1995 und die dritte Erhöhung in diesem Jahr nach Juni und September. Damit straffen die Währungshüter ihre Politik so schnell wie in keinem Jahr seit 1989. Der Schritt entsprach der Konsensschätzung; am Markt waren nach einer Rede von Gouverneur Kazuo Ueda Ende November hohe Wahrscheinlichkeiten für eine Erhöhung eingepreist.",
+    "Der Beschluss fiel mit 7 zu 2 Stimmen. Die Ratsmitglieder Toichiro Asada und Ayano Sato stimmten dagegen; sie wollten zunächst die verzögerte Wirkung der bisherigen Erhöhungen abwarten. Beide hatten bereits im September gegen die Anhebung auf 1,25 Prozent votiert. Den Ausschlag gab die Teuerung: Die Kerninflation stieg im November auf 2,6 Prozent und lag damit den dritten Monat in Folge über dem Ziel von 2 Prozent. Dazu verweist die Notenbank auf eine robuste Unternehmensstimmung, die hohen US-Zinsen und die Schwäche des Yen.",
+    "Die Notenbank signalisierte weitere Erhöhungen im Jahr 2027, falls sich Wirtschaft und Preise wie prognostiziert entwickeln. Die Finanzierungsbedingungen seien weiterhin locker. Als Risiken nannte sie die Spannungen im Nahen Osten, Entwicklungen rund um künstliche Intelligenz und Wechselkursbewegungen.",
+    "Der Yen war Anfang Dezember über die Marke von 160 je Dollar gefallen. Finanzministerin Satsuki Katayama hat mehrfach betont, Japan sei zu erneuten Eingriffen bereit; Ende Juli und Anfang August hatte das Land eine Rekordsumme von 15,4 Billionen Yen für Stützungskäufe ausgegeben. Die nächste Sitzung ist für den 21. und 22. Januar angesetzt."
+   ],
+   "quellen": [
+    [
+     "Trading Economics – BoJ Raises Key Rate to Highest Level Since 1995",
+     "https://tradingeconomics.com/japan/interest-rate/news/511284"
+    ],
+    [
+     "Forex Fundamentals – Bank of Japan Rate Decision, 18.12.2026",
+     "https://forexfundamentals.com/economic-calendar/boj/2026-12-18"
+    ],
+    [
+     "Regards of Wall Street – Bank of Japan rate decision December 18, 2026",
+     "https://www.regardsofwallstreet.com/news/bank-of-japan-rate-decision-december-18-2026-what-time"
+    ]
+   ],
+   "berichterstattung": [
+    "tradingeconomics.com",
+    "forexfundamentals.com",
+    "regardsofwallstreet.com"
+   ]
+  },
+  {
+   "id": "fin-04",
+   "rubrik": "finanzen",
+   "tags": [
+    "DAX",
+    "Aktien",
+    "Börse"
+   ],
+   "kicker": "Aktienmarkt · Frankfurt",
+   "titel": "Plus 1,6 Prozent: Der Dax springt zurück über 25.000 Punkte – Infineon und Siemens Energy führen die KI-Erholung an",
+   "deck": "Nach dem Rutsch auf ein Dreiwochentief kaufen Anleger wieder Technologiewerte, der EZB-Zinsschritt bremst die Erholung nicht.",
+   "text": [
+    "Der deutsche Aktienmarkt hat sich am Donnerstag kräftig erholt. Der Dax gewann nach Angaben von Trading Economics 389 Punkte oder 1,57 Prozent auf 25.212 Punkte; eine weitere Meldung der Quelle nennt einen Schluss bei rund 25.171 Punkten und ein Plus von etwa 1,4 Prozent. Am Vortag war der Leitindex bei 24.823 Punkten auf ein Dreiwochentief gefallen.",
+    "Getragen wurde die Erholung von Technologie- und KI-Werten, nachdem die Begeisterung für Investitionen in künstliche Intelligenz zurückgekehrt war. An der Dax-Spitze stand Infineon mit einem Plus von 5,9 Prozent, Siemens Energy gewann 5,8 Prozent, Siemens 3,7 Prozent. Unter den Finanzwerten legte die Deutsche Bank um 3,2 Prozent zu, die Commerzbank um 0,8 Prozent. Hochtief stieg um 2,4 Prozent.",
+    "Die Zinsentscheidung der Europäischen Zentralbank, die ihre Leitzinsen wie erwartet um 0,25 Punkte anhob, brachte keine neue Unruhe. Rückenwind kam von der Konjunktur: Der Ifo-Geschäftsklimaindex stieg im Dezember zum achten Mal in Folge und erreichte den höchsten Stand seit dem Frühjahr 2023.",
+    "Am Freitag steht in Frankfurt der große Verfallstag an den Terminbörsen an, der letzte des Jahres; an solchen Tagen schwanken die Kurse oft stärker. In der Vorwoche hatte der Dax noch bei mehr als 25.600 Punkten notiert."
+   ],
+   "quellen": [
+    [
+     "Trading Economics – The DAX Index Closes 1.57% Higher",
+     "https://tradingeconomics.com/germany/stock-market/news/511574"
+    ],
+    [
+     "aktiencheck – Wochenausblick KW 51: EZB, BoE, BoJ, Ifo, Oracle und Micron",
+     "https://aktiencheck.de/artikel/wochenausblick-kw-51-ezb-boe-boj-zew-ifo-oracle-und-micron-welche-termine"
+    ]
+   ],
+   "berichterstattung": [
+    "tradingeconomics.com",
+    "aktiencheck.de"
+   ]
+  },
+  {
+   "id": "fin-05",
+   "rubrik": "finanzen",
+   "tags": [
+    "Wall Street",
+    "Aktien",
+    "Halbleiter"
+   ],
+   "kicker": "Aktienmarkt · New York",
+   "titel": "Nvidia plus 7 Prozent: Die Wall Street setzt die KI-Erholung fort – nachbörslich dämpft Micron mit seinem Ausblick",
+   "deck": "Nachlassende Sorgen um die Prüfung von Chipexporten nach China treiben die Technologiewerte, der Nasdaq 100 steigt im Handelsverlauf um 3 Prozent.",
+   "text": [
+    "Die US-Börsen haben am Donnerstag ihre Erholung kräftig ausgeweitet. Der S&P 500 lag im Handelsverlauf nach Angaben von Trading Economics rund 2 Prozent im Plus, der technologielastige Nasdaq 100 gewann 3 Prozent, der Dow Jones knapp 1 Prozent. Schon vor Handelsbeginn hatten die Terminkontrakte deutlich zugelegt. Getragen wurde der Aufschwung von neuer Zuversicht beim Thema künstliche Intelligenz.",
+    "Nvidia stieg um rund 7 Prozent, nachdem die Sorgen über eine Prüfung der Chipexporte nach China nachgelassen hatten. Micron gewann vor seinen Quartalszahlen nach Handelsschluss 6 Prozent; zuvor hatten bereits Oracle und Broadcom überzeugende Ergebnisse vorgelegt. Microsoft, Meta und Alphabet legten jeweils rund 2 Prozent zu, Visa, JPMorgan und Walmart traten auf der Stelle. Bremsend wirkten höhere Energiepreise und steigende Importpreise, die für eine weiter straffe Geldpolitik der Fed im kommenden Jahr sprechen.",
+    "Die Erwartungen an Micron waren hoch: Die Aktie hatte sich seit Jahresbeginn bis zum 10. Dezember um 158 Prozent verteuert, das Unternehmen hatte für das Quartal einen Umsatz von 61,5 Milliarden Dollar in Aussicht gestellt. Nach Börsenschluss dämpfte dann der Umsatzausblick des Speicherchipherstellers nach Angaben von Trading Economics die Zuversicht; an den asiatischen Börsen hielt die Rally am Freitag dennoch an.",
+    "Schlussstände der Indizes lagen bis Redaktionsschluss nicht in belegter Form vor."
+   ],
+   "quellen": [
+    [
+     "Trading Economics – US Stocks Extend Rebound",
+     "https://tradingeconomics.com/united-states/stock-market/news/510768"
+    ],
+    [
+     "Trading Economics – Japanese Shares Advance on AI Optimism",
+     "https://tradingeconomics.com/japan/stock-market/news/584764"
+    ],
+    [
+     "FourWeekMBA – Micron is up 158% into its Dec 17 results",
+     "https://fourweekmba.com/ai-micron-is-up-158-into-its-dec-17-results-it-guided-61-5b/"
+    ]
+   ],
+   "berichterstattung": [
+    "tradingeconomics.com",
+    "fourweekmba.com"
+   ]
+  },
+  {
+   "id": "fin-06",
+   "rubrik": "finanzen",
+   "tags": [
+    "Asien",
+    "Aktien",
+    "Japan"
+   ],
+   "kicker": "Aktienmarkt · Asien",
+   "titel": "Über 60.500 Punkte trotz Zinserhöhung: Der Nikkei steigt um 1,4 Prozent – und steuert auf ein Wochenplus von mehr als 5 Prozent zu",
+   "deck": "Tokios Anleger nehmen den Zinsschritt der Bank of Japan gelassen und folgen der Wall Street, Microns Ausblick bremst nur wenig.",
+   "text": [
+    "Die japanische Börse hat am Freitag an die kräftigen Gewinne des Vortags angeknüpft. Der Nikkei 225 stieg im Handelsverlauf um 1,4 Prozent auf mehr als 60.500 Punkte und lag damit auf Kurs für einen Wochengewinn von über 5 Prozent. Es war der zweite Anstieg in Folge. Die Anleger folgten der Rally an der Wall Street; der enttäuschende Umsatzausblick des US-Speicherchipherstellers Micron dämpfte die Stimmung nur etwas.",
+    "Die Zinserhöhung der Bank of Japan auf 1,5 Prozent war am Markt erwartet worden. Die Anleger achteten vor allem auf Hinweise zum Tempo weiterer Schritte, nachdem die Inflation im November angezogen hatte. Gesucht waren Technologie- und Industriewerte: Advantest gewann 3,3 Prozent, Fujikura 3,1 Prozent, SoftBank 2,2 Prozent. Mitsubishi Heavy Industries legte 3,9 Prozent zu, Nintendo 1,6 Prozent. Die Großbank Mitsubishi UFJ, die von höheren Zinsen profitiert, stieg um 1,5 Prozent.",
+    "Bereits am Donnerstag hatte der Nikkei um 2,99 Prozent auf 59.766 Punkte zugelegt, ein Einwochenhoch; eine weitere Meldung nennt einen Schluss bei 59.635 Punkten. Auslöser waren Berichte, wonach Anthropic rund 17 Milliarden Dollar für den Kauf von Nvidia-Chips aufnehmen will, sowie eine Vereinbarung zwischen US-Präsident Trump und Chinas Staatschef Xi zur Zusammenarbeit bei Halbleitern. SoftBank sprang um 11,2 Prozent, Kioxia um 10,7 Prozent. In Südkorea gewann der Kospi am Donnerstag rund 1,7 Prozent."
+   ],
+   "quellen": [
+    [
+     "Trading Economics – Japanese Shares Advance on AI Optimism",
+     "https://tradingeconomics.com/japan/stock-market/news/584764"
+    ],
+    [
+     "Trading Economics – Asian Stocks Rally on Renewed AI Optimism",
+     "https://tradingeconomics.com/japan/currency/news/584913"
+    ]
+   ],
+   "berichterstattung": [
+    "tradingeconomics.com"
+   ]
+  },
+  {
+   "id": "fin-07",
+   "rubrik": "finanzen",
+   "tags": [
+    "Öl",
+    "Rohstoffe",
+    "Nahost"
+   ],
+   "kicker": "Rohstoffe · Öl",
+   "titel": "Fünf Tankerangriffe an einem Tag: Brent steigt um gut 3 Prozent auf über 89 Dollar – und steuert auf ein Wochenplus von 5 Prozent zu",
+   "deck": "So viele Attacken auf Handelsschiffe wie noch nie seit Beginn des Iran-Kriegs treiben den Ölpreis, obwohl die Lieferungen aus dem Golf weiter fließen.",
+   "text": [
+    "Der Ölpreis hat seine Erholung am Donnerstag fortgesetzt. Die Nordseesorte Brent verteuerte sich um mehr als 3 Prozent auf über 89 Dollar je Barrel. Damit hat sie sich deutlich von ihrem Viermonatstief bei 83,2 Dollar entfernt, das sie zwei Handelstage zuvor erreicht hatte. Am Freitagmorgen hielt sich der Preis nahe 89 Dollar; auf Wochensicht zeichnete sich ein Plus von etwa 5 Prozent ab. Ein anderer Anbieter bezifferte den Preis am frühen Freitag auf rund 88,14 Dollar.",
+    "Auslöser waren neue Angriffe auf Tanker. Die britische Seesicherheitsbehörde UKMTO meldete für Donnerstag fünf Attacken auf Schiffe im Nahen Osten, so viele wie seit Beginn des Iran-Kriegs nicht. Die Furcht vor Lieferausfällen wuchs entsprechend. Zugleich flossen die Lieferungen bislang weiter: Die Ölexporte aus dem Nahen Osten lagen bei rund 23 Millionen Barrel pro Tag und damit nahe dem Vorkriegsniveau. Im Golf von Oman wurden mehr als 20 Tankerpaare beim Umladen von Ladung beobachtet.",
+    "Gegen weiter steigende Preise spricht die Prognose der Internationalen Energieagentur, die für das kommende Jahr ein Überangebot am Weltmarkt erwartet. Am Mittwoch hatte ein unerwarteter Rückgang der US-Rohölvorräte um rund 2,1 Millionen Barrel den Preis gestützt. Die Investmentbank Goldman Sachs rechnet wegen hoher Frachtkosten damit, dass Brent 2027 rund 7 Dollar über der US-Sorte WTI notiert."
+   ],
+   "quellen": [
+    [
+     "Trading Economics – Brent Steadies After Two-Day Rally",
+     "https://tradingeconomics.com/commodity/brent-crude-oil/news/584720"
+    ],
+    [
+     "Kalshi – Brent crude oil price on Dec 18, 2026",
+     "https://kalshi.com/markets/kxbrentw/brent-crude-oil-price-on-dec-18-2026-at-5-00-pm-est/kxbrentw-26dec1817"
+    ]
+   ],
+   "berichterstattung": [
+    "tradingeconomics.com",
+    "kalshi.com"
+   ]
+  },
+  {
+   "id": "fin-08",
+   "rubrik": "finanzen",
+   "tags": [
+    "Anleihen",
+    "USA",
+    "Zinsen"
+   ],
+   "kicker": "Anleihen · USA",
+   "titel": "4,98 Prozent: Die zehnjährige US-Rendite steigt um 8 Basispunkte – Anleger tauschen Staatsanleihen gegen KI-Aktien",
+   "deck": "Die Aktienrally, teureres Öl und robuste Konjunkturdaten treiben die Renditen den zweiten Tag in Folge von ihrem Dreimonatstief weg.",
+   "text": [
+    "Am US-Anleihemarkt sind die Renditen am Donnerstag kräftig gestiegen. Die Rendite zehnjähriger Staatsanleihen legte nach Angaben von Trading Economics um 8 Basispunkte auf 4,98 Prozent zu, nachdem sie bereits am Mittwoch um 6 Basispunkte gestiegen war. Zu Wochenbeginn hatte sie mit rund 4,85 Prozent noch auf dem niedrigsten Stand seit September gelegen. Am Freitagmorgen hielt sich die Rendite um 4,98 Prozent.",
+    "Treibende Kraft war die Erholung am Aktienmarkt: Mit der neuen Zuversicht bei KI-Werten ließ die Nachfrage nach sicheren Häfen nach, Anleger verkauften Staatsanleihen. Dazu kam der Ölpreis, der nach Angriffen auf Tanker im Nahen Osten um rund 3 Prozent stieg und die Inflationssorgen verstärkte.",
+    "Auch die Konjunkturdaten sprachen für höhere Zinsen. Die Erstanträge auf Arbeitslosenhilfe fielen auf den niedrigsten Stand seit den 1960er-Jahren, die Importpreise stiegen unerwartet. Bereits zuvor hatten robuste Einzelhandelsumsätze und hartnäckige Erzeugerpreise das Bild einer widerstandsfähigen Wirtschaft gezeichnet.",
+    "Am Markt wurde die Wahrscheinlichkeit einer weiteren Zinserhöhung der Fed im Januar zuletzt auf rund 84 Prozent veranschlagt. Rückenwind für die Renditen kam zudem aus dem Ausland: Die EZB und die Bank of Japan erhöhten ihre Leitzinsen, nur die Bank of England hielt still."
+   ],
+   "quellen": [
+    [
+     "Trading Economics – US 10 Year Treasury Note Yield Up to 4.98%",
+     "https://tradingeconomics.com/united-states/government-bond-yield/news/505191"
+    ],
+    [
+     "Trading Economics – US 10-Year Yield Rises for Second Session",
+     "https://tradingeconomics.com/united-states/government-bond-yield/news/509273"
+    ]
+   ],
+   "berichterstattung": [
+    "tradingeconomics.com"
+   ]
+  },
+  {
+   "id": "fin-09",
+   "rubrik": "finanzen",
+   "tags": [
+    "Fed",
+    "Leitzinsen",
+    "USA"
+   ],
+   "kicker": "Leitzinsen · Federal Reserve",
+   "titel": "„Noch einige Male erhöhen“: Fed-Präsidentin Hammack stimmt auf weitere Zinsschritte ein – Märkte setzen zu 84 Prozent auf den Januar",
+   "deck": "Eine Woche nach der jüngsten Erhöhung der US-Notenbank mehren sich die Stimmen für eine weitere Straffung im neuen Jahr.",
+   "text": [
+    "In der US-Notenbank wächst die Bereitschaft zu weiteren Zinserhöhungen. Die Präsidentin der Federal Reserve Bank of Cleveland, Hammack, sagte nach Angaben von Trading Economics, die Fed werde die Zinsen im kommenden Jahr „noch einige Male anheben müssen“. Fed-Gouverneurin Michelle Bowman nannte es eine zentrale Aufgabe, die hartnäckige Inflation einzudämmen, die zum Teil auf den kriegsbedingten Energiepreisschock und den KI-Boom zurückgehe.",
+    "Die Fed hatte ihren Leitzins am 9. Dezember um 0,25 Punkte auf eine Spanne von 4,00 bis 4,25 Prozent angehoben. In ihren Projektionen waren die Mitglieder des Offenmarktausschusses gespalten, ob im kommenden Jahr zwei oder drei weitere Erhöhungen folgen sollen. Zuvor hatte bereits der Präsident der New Yorker Fed, John Williams, weitere Schritte für wahrscheinlich erklärt.",
+    "Die Marktteilnehmer haben ihre Erwartungen entsprechend angepasst. Am Freitag lag die eingepreiste Wahrscheinlichkeit einer Erhöhung um 0,25 Punkte im Januar bei rund 84 Prozent, nach etwa 82 Prozent am Vortag; ein weiterer Schritt im März gilt als möglich. Gestützt wird diese Sicht von den jüngsten Daten: Die Erstanträge auf Arbeitslosenhilfe sanken auf den tiefsten Stand seit den 1960er-Jahren, die Importpreise stiegen unerwartet.",
+    "Die Inflation liegt weiter deutlich über dem Ziel von 2 Prozent: Im November stiegen die Verbraucherpreise nach Angaben des Arbeitsministeriums um 3,7 Prozent gegenüber dem Vorjahr. Gold, das keine Zinsen abwirft, gerät durch die Aussicht auf höhere Zinsen unter Druck."
+   ],
+   "quellen": [
+    [
+     "Trading Economics – US 10-Year Yield Holds Advance",
+     "https://tradingeconomics.com/united-states/government-bond-yield/news/505191"
+    ],
+    [
+     "Trading Economics – US 10-Year Yield Rebounds from 3-Month Low",
+     "https://tradingeconomics.com/united-states/government-bond-yield/news/509273"
+    ],
+    [
+     "Kalshi – Gold digest",
+     "https://kalshi.com/markets/kxgoldevent/gold-at-3-00am-et-bank-of-japan-decision/kxgoldevent-18dec260300"
+    ]
+   ],
+   "berichterstattung": [
+    "tradingeconomics.com",
+    "kalshi.com"
+   ]
+  },
+  {
+   "id": "fin-10",
+   "rubrik": "finanzen",
+   "tags": [
+    "Gold",
+    "Rohstoffe",
+    "Edelmetalle"
+   ],
+   "kicker": "Rohstoffe · Edelmetalle",
+   "titel": "Rund 3.679 Dollar: Gold fängt sich nach dem Ausverkauf – doch die Aussicht auf höhere US-Zinsen deckelt die Erholung",
+   "deck": "Ein schwächerer Dollar hilft dem Edelmetall am Donnerstag, auf Wochensicht droht dennoch der zweite Verlust in Folge.",
+   "text": [
+    "Der Goldpreis hat sich nach dem Einbruch zur Wochenmitte stabilisiert. Am frühen Freitag kostete eine Feinunze rund 3.678,80 Dollar und damit kaum mehr oder weniger als 24 Stunden zuvor; gegenüber dem 11. Dezember lag der Preis etwa 0,8 Prozent höher. Nach einem Ausverkauf am Mittwoch half am Donnerstag ein schwächerer Dollar dem Edelmetall bei der Erholung.",
+    "Belastet wird Gold von der Aussicht auf weiter steigende US-Zinsen. Da das Metall keine Zinsen abwirft, verliert es an Attraktivität, wenn Anleihen höhere Renditen bieten – und die zehnjährige US-Rendite stieg am Donnerstag auf 4,98 Prozent. Händler sahen die Wahrscheinlichkeit einer weiteren Erhöhung durch die Fed im Januar zuletzt bei mehr als 80 Prozent. Die Notenbank hatte ihren Leitzins am 9. Dezember auf 4,00 bis 4,25 Prozent angehoben.",
+    "Mitte des Monats hatte das Edelmetall noch höher notiert: Am 13. Dezember lag der Preis bei 3.732,50 Dollar, nachdem Gold am 11. Dezember mit fallendem Dollar und sinkenden Renditen um 1,2 Prozent zugelegt hatte. Auf Wochensicht steuerte Gold nach einer Übersicht von Trading Economics am Freitag auf den zweiten Verlust in Folge zu, ebenso wie Silber."
+   ],
+   "quellen": [
+    [
+     "Kalshi – Gold perpetual, AI Digest vom 18. Dezember",
+     "https://kalshi.com/perps/KXGOLDPERP"
+    ],
+    [
+     "Kalshi – Gold at 3:00am ET, Bank of Japan decision",
+     "https://kalshi.com/markets/kxgoldevent/gold-at-3-00am-et-bank-of-japan-decision/kxgoldevent-18dec260300"
+    ],
+    [
+     "Trading Economics – Marktübersicht (Brent Steadies After Two-Day Rally)",
+     "https://tradingeconomics.com/commodity/brent-crude-oil/news/584720"
+    ]
+   ],
+   "berichterstattung": [
+    "kalshi.com",
+    "tradingeconomics.com"
+   ]
+  },
+  {
+   "id": "krypto-01",
+   "rubrik": "krypto",
+   "tags": [
+    "Krypto",
+    "Zcash",
+    "Quantencomputer",
+    "Protokoll"
+   ],
+   "kicker": "Krypto · Protokoll · Zcash",
+   "titel": "Block 3.685.000: Zcash schaltet mit NU8 quantenresistente transparente Adressen frei – die abgeschirmten Transaktionen folgen erst später",
+   "deck": "Das Netzwerk-Upgrade bringt hashbasierte Bonsai-Signaturen, schließt den alten Sapling-Pool für Einzahlungen und verlangt von Wallets einen neuen Transaktionstyp.",
+   "text": [
+    "Zcash hat am Donnerstag sein Netzwerk-Upgrade NU8 aktiviert. Die Umstellung war für Block 3.685.000 angesetzt, den die Kette nach Angaben der Zcash Foundation gegen 3.22 Uhr UTC erreichen sollte. Das Fachportal The Block meldete im Tagesverlauf den Start der quantenresistenten transparenten Adressen. Vorausgegangen war die stabile Version 8.0.0 der Node-Software Zebra, deren Betreiber die Foundation zum sofortigen Update aufgerufen hatte. Auf dem Testnetz hatte eine kurzfristige Änderung der Transaktionsspezifikation zuvor eine vorübergehende Kettenspaltung ausgelöst.",
+    "Kern des Upgrades ist Bonsai (ZIP 274), ein hashbasiertes Signaturverfahren, das von SPHINCS+ abgeleitet ist. Es stützt sich nicht auf elliptische Kurven, deren Diskreter-Logarithmus-Problem ein ausreichend großer Quantenrechner mit dem Shor-Algorithmus lösen könnte, sondern allein auf Hashfunktionen. Der Preis ist die Größe: Eine einzelne Bonsai-Signatur umfasst 7.812 Byte. Die neuen Post-Quanten-Adressen (ZIP 273) sind transparent, Beträge und Zahlungsbeziehungen bleiben also öffentlich sichtbar. Die Mindestgebühr für eine Transaktion mit einem einzelnen Schlüssel liegt laut den Berichten künftig bei 4.000 Zatoshi. Das neue Format V7 weist Gebühren zudem explizit aus.",
+    "Wichtig für Halter: Bestehende ZEC werden nicht automatisch quantenresistent. Wer den Schutz will, muss Guthaben aktiv auf die neuen Adressen umziehen, und Wallets müssen den Transaktionstyp V7 erst unterstützen. Die abgeschirmten Transaktionen bleiben mit NU8 ausdrücklich ohne Quantenschutz. Gleichzeitig schließt das Upgrade den älteren Shielded-Pool Sapling (ZIP 219) für neue Einzahlungen; Abhebungen bleiben möglich. Der Finanzierungsstrom von 8 Prozent, der bisher an Zcash Community Grants ging, fließt nach ZIP 1018 nun in eine sogenannte Lockbox für künftige Entwicklung und Rechtsverteidigung.",
+    "Zebra 8.0.0 wird nur bis etwa 12. Januar 2027 unterstützt (Block 3.777.123); bis dahin wird ein weiteres Pflicht-Upgrade erwartet. Auch andere Netzwerke stellen sich um: Solana-Mitgründer Anatoly Yakovenko nannte das Ziel einer Post-Quanten-Finalität im ersten Quartal laut The Block „ziemlich einfach“."
+   ],
+   "quellen": [
+    [
+     "Decrypt",
+     "https://decrypt.co/385211/zcash-quantum-resistant-upgrade-mainnet"
+    ],
+    [
+     "Crypto Briefing",
+     "https://cryptobriefing.com/zcash-zebra-8-post-quantum-nu8-upgrade/"
+    ],
+    [
+     "The Block (Archiv 17.12.)",
+     "https://www.theblock.co/directory/archive/2026/12"
+    ]
+   ],
+   "berichterstattung": [
+    "decrypt.co",
+    "cryptobriefing.com",
+    "theblock.co"
+   ]
+  },
+  {
+   "id": "krypto-02",
+   "rubrik": "krypto",
+   "tags": [
+    "Krypto",
+    "Regulierung",
+    "DeFi",
+    "SEC"
+   ],
+   "kicker": "Krypto · Regulierung · SEC",
+   "titel": "Nicht jeder Kreditpool ist ein Wertpapier: Die SEC grenzt bestimmte Lending-Pools von der Registrierungspflicht ab – die erwartete Weihnachtsklarstellung",
+   "deck": "Die Börsenaufsicht hatte Leitlinien zu Krypto-Kreditstrategien „um die Feiertage“ in Aussicht gestellt; Kern der Debatte ist, ob Erträge aus Code oder aus Management stammen.",
+   "text": [
+    "Die US-Börsenaufsicht SEC hat nach einem Bericht des Fachportals The Block vom 16. Dezember klargestellt, dass bestimmte Kreditpools nicht unter die Registrierungspflicht für Wertpapiere fallen. Welche Bedingungen ein Pool im Einzelnen erfüllen muss, geht aus der vorliegenden Meldung nicht hervor. Die Klarstellung kommt nicht überraschend: SEC-Mitarbeiter hatten Anfang Dezember erklärt, die Behörde habe rund 250 Kommentare zu ihrem Krypto-Vorschlag erhalten und könne „um die Feiertage“ erste Leitlinien zu Krypto-Kreditstrategien veröffentlichen.",
+    "Den Rahmen hatte Sebastian Gomez Abero, stellvertretender Direktor der Abteilung Corporation Finance, am 8. Dezember abgesteckt. Er warf die Frage auf, ob unveränderliche On-Chain-Kreditverträge überhaupt Investmentverträge im Sinne des Howey-Tests sein können. Nach diesem Test des Supreme Court liegt ein Wertpapier vor, wenn Anleger Geld in ein gemeinsames Unternehmen einbringen und Gewinne aus den Bemühungen Dritter erwarten. Bei unveränderlichen Verträgen, so Gomez Abero, könnten Erträge eher aus Code und Nutzerbeteiligung stammen als aus aktivem Management.",
+    "Ein Freibrief war das ausdrücklich nicht. Die Äußerungen seien weder Leitlinien der Kommission noch des Stabs, hieß es; keines der Modelle erhalte eine pauschale Ausnahme. Gomez Abero verwies auf Einzelfallgespräche mit dem Office of Chief Counsel bis hin zu No-Action-Anfragen und betonte, er stufe weder Aave noch dessen Pools als Wertpapiere ein. Kommissarin Hester Peirce hatte sich bereits im Juli zu renditeerzeugenden Vaults und Kreditstrategien mit Ermessensspielraum der Betreiber geäußert. Die Branche hatte am 26. Oktober in einem vertraulichen Papier argumentiert, dezentrale Kreditvergabe löse den Howey-Test nicht aus.",
+    "Parallel arbeitet die SEC an Eigenkapitalregeln für Broker-Dealer: Für bestimmte Kryptowerte, die keine Wertpapiere sind, ist ein Abschlag von 20 Prozent vorgesehen, für regelkonforme Zahlungs-Stablecoins von 2 Prozent."
+   ],
+   "quellen": [
+    [
+     "The Block (Archiv 16.12.)",
+     "https://www.theblock.co/directory/archive/2026/12"
+    ],
+    [
+     "Crypto Briefing",
+     "https://cryptobriefing.com/sec-crypto-lending-guidance-holidays/"
+    ],
+    [
+     "NCFA Canada",
+     "https://ncfacanada.org/defi-lending-securities-laws/"
+    ]
+   ],
+   "berichterstattung": [
+    "theblock.co"
+   ]
+  },
+  {
+   "id": "krypto-03",
+   "rubrik": "krypto",
+   "tags": [
+    "Krypto",
+    "Verwahrung",
+    "Regulierung",
+    "Robinhood"
+   ],
+   "kicker": "Krypto · Verwahrung · OCC",
+   "titel": "Zweiter Anlauf nach sechs Jahren: Robinhood beantragt eine nationale Treuhandbank-Lizenz für die Krypto-Verwahrung",
+   "deck": "Der Neobroker reiht sich in eine lange Schlange von Kryptofirmen beim Bankenaufseher OCC ein – während Regionalbanken gegen die neuen Chartas klagen.",
+   "text": [
+    "Robinhood will eine eigene Treuhandbank gründen. Nach Unterlagen, über die das Fachblatt American Banker berichtet, hat das Unternehmen am 8. Dezember beim Office of the Comptroller of the Currency (OCC) eine Charta als nationale Treuhandbank beantragt. Das Institut soll Robinhood-Kunden treuhänderische Verwahrung von Kryptowerten und damit verbundene Dienste anbieten, darunter Transaktionen auf Kundenanweisung. Es ist der zweite Versuch: Einen Antrag auf eine klassische Banklizenz hatte Robinhood vor sechs Jahren zurückgezogen. The Block griff den Antrag am 16. Dezember auf.",
+    "Eine nationale Treuhandbank darf keine Einlagen im klassischen Sinn annehmen und keine Kredite vergeben, wird aber bundesweit vom OCC beaufsichtigt und braucht keine einzelstaatlichen Lizenzen. Für Kryptofirmen ist das attraktiv, weil sie Verwahrung und Reserveverwaltung unter einem Bundesregime bündeln können. Ripple hatte im Oktober die endgültige Zulassung für die Ripple National Trust Bank erhalten, die die Reserven des Stablecoins RLUSD verwaltet; zugleich hatte Ripple seine Partnerschaft mit Robinhood ausgeweitet. Im Dezember 2025 waren unter anderem Circle, BitGo, Fidelity Digital Assets und Paxos vorläufig zugelassen worden.",
+    "Die Warteschlange wird länger: Payoneer erhielt am 25. November eine vorläufige Zusage für die PAYO Digital Bank, Moonpay beantragte am 23. November eine auf Stablecoins ausgerichtete Charta. Der Gegenwind wächst allerdings ebenfalls. Der Verband Independent Community Bankers of America hat das OCC am 2. Oktober verklagt, um die Regel und die Auslegung vom März 2026 zu kippen, auf denen die Lizenzen beruhen. Nach der Klageschrift hat das OCC unter der jetzigen Regierung 21 Treuhand-Chartas genehmigt oder vorläufig genehmigt, mindestens 13 davon für Digital-Asset-Firmen. Eine Stellungnahme von Robinhood-Chef Vlad Tenev zu dem Antrag liegt nicht vor."
+   ],
+   "quellen": [
+    [
+     "American Banker",
+     "https://www.americanbanker.com/news/robinhood-applies-for-national-trust-bank-charter-from-occ"
+    ],
+    [
+     "Ledger Insights",
+     "https://www.ledgerinsights.com/ripple-gets-final-occ-trust-bank-charter-expands-rlusd-partnerships-with-bny-robinhood/"
+    ],
+    [
+     "The Block (Archiv 16.12.)",
+     "https://www.theblock.co/directory/archive/2026/12"
+    ]
+   ],
+   "berichterstattung": [
+    "americanbanker.com",
+    "theblock.co"
+   ]
+  },
+  {
+   "id": "krypto-04",
+   "rubrik": "krypto",
+   "tags": [
+    "Krypto",
+    "Tokenisierung",
+    "Börsen"
+   ],
+   "kicker": "Krypto · Tokenisierung · Börsen",
+   "titel": "88 Hongkong-Aktien, elf iShares-ETFs, 55 Perpetuals: Kraken und Coinbase bauen das Angebot an Aktien auf der Blockchain aus",
+   "deck": "Binnen drei Tagen haben beide großen US-Kryptobörsen neue Brücken zum Aktienmarkt geschlagen – mit unterschiedlichen Produkten.",
+   "text": [
+    "Payward, die Muttergesellschaft der Kryptobörse Kraken, hat 88 in Hongkong notierte Aktien über ihr Tokenisierungsangebot xStocks auf die Blockchain gebracht. Als nächster Markt ist laut The Block Südkorea im Visier. Den Weg dafür hatte im Juli eine Partnerschaft mit dem Broker GTN geebnet, der Ausführung, Verwahrung und Buchführung für die hinter den Token liegenden Aktien übernimmt. Damals war angekündigt worden, zunächst Hongkong, danach Großbritannien, Europa und Südkorea zu erschließen; im November kamen 200 britische und europäische Titel hinzu.",
+    "Schon im Juli umfasste xStocks nach Firmenangaben mehr als 500 tokenisierte Aktien, ETFs und Börsengänge, verteilt über mehr als 100 Börsen, Self-Custody-Wallets und DeFi-Anwendungen. Im Juni hatte Payward ein Transaktionsvolumen von mehr als 30 Milliarden Dollar bei über 125.000 Haltern gemeldet. „Die größte Anlageklasse, die noch nicht tokenisiert wurde, ist der Rest der Welt“, sagte Mark Greenberg, globaler Leiter von Payward Services.",
+    "Coinbase geht zwei Wege. Am 16. Dezember startete die Börse Token, die Blackrocks Bitcoin-ETF IBIT und zehn weitere iShares-ETFs abbilden, auf ihrer eigenen Layer-2-Chain Base. Kurz zuvor hatte Coinbase US-Kunden laut CNBC Perpetual Futures auf 55 Aktien und zwei ETFs freigeschaltet. Perpetuals sind Terminkontrakte ohne Verfallsdatum, deren Kurs über periodische Ausgleichszahlungen, die Funding Rate, an den Basiswert gebunden wird.",
+    "Für Experten entscheidend ist der Unterschied: Tokenisierte Aktien sollen den Basiswert eins zu eins abbilden und sind durch hinterlegte Papiere gedeckt, Perpetuals sind dagegen reine Derivate mit Hebel. Beide Produkte verlagern den Handel in Zeiten und Märkte, die klassischen Börsen verschlossen sind."
+   ],
+   "quellen": [
+    [
+     "The Block (Archiv 16./17.12.)",
+     "https://www.theblock.co/directory/archive/2026/12"
+    ],
+    [
+     "Finance Magnates",
+     "https://www.financemagnates.com/cryptocurrency/payward-taps-gtn-to-expand-xstocks-into-hong-kong-and-other-global-markets/"
+    ],
+    [
+     "Techmeme (nach CNBC)",
+     "https://www.techmeme.com/261215/p38"
+    ]
+   ],
+   "berichterstattung": [
+    "theblock.co",
+    "financemagnates.com",
+    "cnbc.com",
+    "reuters.com",
+    "coingape.com",
+    "newsbtc.com"
+   ]
+  },
+  {
+   "id": "krypto-05",
+   "rubrik": "krypto",
+   "tags": [
+    "Krypto",
+    "Bitcoin",
+    "On-Chain",
+    "Quantencomputer"
+   ],
+   "kicker": "Krypto · On-Chain · Bitcoin",
+   "titel": "Umzug statt Kauf: VanEck warnt, die vermeintliche Akkumulation der Bitcoin-Wale sei vor allem ein Wechsel der Adresstypen",
+   "deck": "Seit dem Post-Quanten-Hinweis der NSA schichten Börsen Hunderttausende Bitcoin auf frische Adressen um – und verzerren damit beliebte On-Chain-Kennzahlen.",
+   "text": [
+    "Wer in den On-Chain-Daten dieser Wochen eine Kaufwelle großer Bitcoin-Adressen zu erkennen glaubt, sollte genauer hinsehen. Der Vermögensverwalter VanEck kommt nach einem Bericht von Crypto Briefing vom 17. Dezember zu dem Schluss, dass die angebliche „Akkumulation“ der sogenannten Wale überwiegend aus Coins besteht, die auf neue Adresstypen umziehen. Die Auswertung soll echte Marktnachfrage von technischen Verschiebungen trennen.",
+    "Hintergrund ist die Umschichtung nach dem Post-Quanten-Hinweis des US-Geheimdienstes NSA vom 2. Dezember. Nach Glassnode-Daten fiel der quantenexponierte Bestand, also Bitcoin, deren öffentlicher Schlüssel bereits auf der Kette sichtbar ist, zwischen dem 3. und 12. Dezember von 7,27 Millionen auf rund 6,36 Millionen BTC. Binance bewegte demnach rund 340.000 bis 399.000 BTC auf neue Adressen, Upbit rund 189.000 bis 200.000 BTC. Etwa 90 Prozent des Rückgangs gehen auf das Ende der Mehrfachverwendung von Adressen zurück. CryptoQuant beziffert den Rückgang laut The Block auf 919.000 BTC. Die Angaben der Datenanbieter weichen damit voneinander ab.",
+    "Für Analysten ist das ein Problem: Kennzahlen wie die Zahl großer Adressen oder Netto-Zuflüsse zu Wal-Wallets messen Bewegungen, nicht Eigentümerwechsel. Wenn eine Börse Bestände auf frische Adressen verteilt, kann das wie ein Zukauf aussehen, obwohl sich am wirtschaftlichen Eigentum nichts ändert. Strukturell bleiben laut Glassnode etwa 1,86 Millionen BTC gefährdet, darunter mehr als 1,1 Millionen BTC in frühen P2PK-Skripten, bei denen der öffentliche Schlüssel direkt im Output steht und die sich durch Routineüberweisungen nicht absichern lassen.",
+    "Auch Notenbanken beschäftigt das Thema: EZB-Präsidentin Christine Lagarde erklärte laut Crypto Briefing, die Zentralbank schütze ihre Post-Quanten-Verschlüsselung vor KI-Bedrohungen, mit Blick auf das Jahr 2030."
+   ],
+   "quellen": [
+    [
+     "Crypto Briefing (Meldungen 17.12.)",
+     "https://cryptobriefing.com/category/finance"
+    ],
+    [
+     "Crypto Briefing (Glassnode-Daten)",
+     "https://cryptobriefing.com/bitcoin-quantum-exposed-supply-drops-824000-btc/"
+    ],
+    [
+     "The Block (Archiv 16.12.)",
+     "https://www.theblock.co/directory/archive/2026/12"
+    ]
+   ],
+   "berichterstattung": [
+    "cryptobriefing.com",
+    "theblock.co"
+   ]
+  },
+  {
+   "id": "ki-01",
+   "rubrik": "ki",
+   "tags": [
+    "KI",
+    "Regulierung",
+    "USA",
+    "Sicherheit"
+   ],
+   "kicker": "KI · Regulierung · USA",
+   "titel": "Eine Bundesbehörde nur für KI: Altman und Brockman werben in Washington für eine neue Aufsicht – 36 Staaten fordern bei der UN Pflichttests",
+   "deck": "Der Vorschlag von OpenAI trifft auf Forderungen von Anthropic nach externen Prüfern und auf Bernie Sanders, der KI-Chefs strafrechtlich belangen will.",
+   "text": [
+    "OpenAI-Chef Sam Altman und Präsident Greg Brockman werben in Washington für eine eigene Bundesbehörde für künstliche Intelligenz. Nach einem Bericht von Axios wollten beide am Dienstag in der Hauptstadt sein; sie schlagen dem Kongress und der Regierung Trump eine KI-Behörde vor, die mit einer internationalen Stelle zusammenarbeiten soll. Gegenüber Fox Business sagte Altman, die Behörde solle branchenweite Sicherheitsstandards und Grenzen festlegen, um Cyberangriffe und einen Kontrollverlust über KI-Systeme zu verhindern; die Ausgestaltung überlasse er dem Kongress. Auf dem Programm stand auch ein Treffen mit Senator Mark Warner, dem künftigen Vorsitzenden des Geheimdienstausschusses.",
+    "Altman sprach sich zudem für eine Haftung von KI-Managern für bestimmte Handlungen aus, zog aber eine Grenze beim Missbrauch durch Dritte. Der Staat solle sich auf Fähigkeiten an der Spitze der Entwicklung konzentrieren, kleinere Modelle sollten weiter veröffentlicht werden dürfen. Weiter geht Senator Bernie Sanders: Er forderte, KI-Chefs strafrechtlich zu verfolgen, wenn ihre Produkte illegale Cyberangriffe ermöglichen, und verlangte eine Pause bei fortgeschrittener KI.",
+    "Auch Anthropic hat einen Vorschlag vorgelegt. Das Unternehmen wünscht sich für 2027 ein Gesetz, das große KI-Firmen verpflichtet, externe Sicherheitsprüfer mit Zugang auf Mitarbeiterebene aufzunehmen, dazu Sicherheitsvorkehrungen und Regeln gegen Interessenkonflikte. Bei den Vereinten Nationen verlas der norwegische Diplomat Andreas Motzfeldt Kravik eine Erklärung von 36 Staaten, darunter Deutschland, Frankreich, Kanada und Singapur, die verpflichtende Tests vor der Markteinführung und unabhängige Bewertungen von Spitzenmodellen verlangt.",
+    "Die Vorstöße fallen in eine Woche, in der Präsident Donald Trump beim G20-Gipfel in Florida ein „globalistisches Regime“ zur Beschränkung von KI „völlig“ ablehnte, zugleich aber Gespräche über Leitplanken mit Chinas Staatschef Xi Jinping ankündigte."
+   ],
+   "quellen": [
+    [
+     "Fox News (Liveblog)",
+     "https://www.foxnews.com/live-news/ai-news-models-safety-openai-anthropic-12-15-26"
+    ],
+    [
+     "Techmeme (nach Axios)",
+     "https://www.techmeme.com/261215/p30"
+    ],
+    [
+     "Techmeme",
+     "https://www.techmeme.com/261215/p44"
+    ]
+   ],
+   "berichterstattung": [
+    "axios.com",
+    "foxnews.com",
+    "apnews.com",
+    "politico.com",
+    "cnbc.com",
+    "bloomberg.com",
+    "breitbart.com",
+    "thehill.com",
+    "newsmax.com",
+    "fortune.com",
+    "gizmodo.com",
+    "fedscoop.com",
+    "nextgov.com",
+    "pymnts.com",
+    "theinformation.com"
+   ]
+  },
+  {
+   "id": "ki-02",
+   "rubrik": "ki",
+   "tags": [
+    "KI",
+    "Finanzierung",
+    "Start-ups",
+    "Sicherheit"
+   ],
+   "kicker": "KI · Finanzierung · Start-ups",
+   "titel": "580 Millionen Dollar in drei Runden: Investoren setzen auf KI-Prüfer, Interpretierbarkeit und Agenten-Schwärme",
+   "deck": "Goodfire, Irregular und All Purpose sammeln binnen weniger Tage je rund 200 Millionen Dollar ein – alle drei zu Milliardenbewertungen.",
+   "text": [
+    "Während die großen KI-Labore um Kredite für Chips verhandeln, fließt Risikokapital in die Werkzeuge rund um die Modelle. Das Start-up Goodfire hat laut Semafor 200 Millionen Dollar bei einer Bewertung von 2,1 Milliarden Dollar nach der Finanzierung eingesammelt. Goodfire arbeitet an Interpretierbarkeit, also an Methoden, mit denen sich nachvollziehen lässt, welche internen Vorgänge in einem neuronalen Netz zu einer bestimmten Ausgabe führen. Das Feld gilt als Baustein der KI-Sicherheitsforschung, weil es erlauben soll, unerwünschtes Verhalten von Modellen zu erkennen, bevor es auftritt.",
+    "Ebenfalls 200 Millionen Dollar erhielt Irregular aus Tel Aviv, wie CNBC berichtet. Die Runde führte Greenoaks an, die Bewertung liegt bei 1,5 Milliarden Dollar. Irregular testet KI-Systeme auf Sicherheitslücken und gefährliche Fähigkeiten, eine Dienstleistung, nach der durch Forderungen nach externen Prüfungen von Spitzenmodellen die Nachfrage steigt.",
+    "Die dritte Runde ging an All Purpose, ein erst im August gegründetes Unternehmen ohne Umsatz. Es sammelte in drei Runden insgesamt 180 Millionen Dollar ein, die jüngste Serie-A-Runde führte der Investor NEA an. Die Bewertung liegt nach Angaben des Wall Street Journal über einer Milliarde Dollar. Beteiligt sind mehr als 20 weitere Geldgeber, darunter Menlo Ventures, First Round Capital, Sequoia Capital, Mozilla Ventures und Databricks. All Purpose entwickelt eine Steuerungsschicht für Teams von KI-Agenten, die das Unternehmen „Schwärme“ nennt, und betont, dass Menschen sehen und kontrollieren können sollen, was die Agenten tun. Chef ist Andrew Schoen, wissenschaftliche Leiterin Furong Huang, Technikchef John Dickerson.",
+    "Das Geld soll in Forschungsteams, Rechenkapazität und Kooperationen mit Hochschulen fließen. Die Bewertungen beruhen bei allen drei Firmen auf Erwartungen, nicht auf Umsätzen."
+   ],
+   "quellen": [
+    [
+     "Crypto Briefing",
+     "https://cryptobriefing.com/all-purpose-raises-180m-ai-agent-swarms/"
+    ],
+    [
+     "Techmeme (nach Semafor, CNBC, WSJ)",
+     "https://www.techmeme.com/261215/p38"
+    ],
+    [
+     "Techmeme (nach CNBC)",
+     "https://www.techmeme.com/261215/p30"
+    ]
+   ],
+   "berichterstattung": [
+    "wsj.com",
+    "cnbc.com",
+    "semafor.com",
+    "siliconangle.com",
+    "globes.co.il",
+    "pymnts.com",
+    "finsmes.com",
+    "cryptobriefing.com"
+   ]
+  },
+  {
+   "id": "ki-03",
+   "rubrik": "ki",
+   "tags": [
+    "KI",
+    "Google",
+    "Modelle",
+    "Urheberrecht"
+   ],
+   "kicker": "KI · Modelle · Google",
+   "titel": "Erst der Bauplan, dann der Klang: Google stellt das Musikmodell Lyria 4 vor – und darf künftig mit Texten der New York Times trainieren",
+   "deck": "Dazu kommen ein neues Entscheidungsmodell und kostenlose Computersteuerung in den Gemini-Apps; die Leistungsangaben stammen von Google.",
+   "text": [
+    "Google hat mit Lyria 4 eine neue Version seines Musikgenerators vorgestellt. Anders als viele Vorgänger erzeugt das Modell nach Angaben des Konzerns nicht sofort Audio, sondern entwirft zunächst eine Gliederung des Songs mit Zeitmarken, etwa für Strophe, Refrain und Übergänge. Erst danach rendert es den Klang in 48 Kilohertz. Nutzer sollen so einzelne Abschnitte oder Instrumente getrennt bearbeiten können, ohne das ganze Stück neu erzeugen zu müssen. Über das Modell berichteten unter anderem The Verge, Ars Technica und Venturebeat.",
+    "Zugleich brachte Google das Modell Gemini Decision 2. Es soll schneller sein und Inhalte aus verschiedenen Medien sowie sehr lange Eingaben genauer verarbeiten. Nach Darstellung von Google teilt es sich den ersten Platz im Decision Index des Analysehauses Artificial Analysis; eine unabhängige Überprüfung dieser Angabe lag zunächst nicht vor. In den Gemini-Apps für Mac und Windows ist die sogenannte Computersteuerung, bei der die KI selbständig klickt und tippt, nun für englischsprachige Nutzer in vier Ländern kostenlos. Neu sind auch Verknüpfungen mit Apple-Apps.",
+    "Auf der Inhalteseite hat Google einen mehrjährigen Lizenzvertrag mit der New York Times geschlossen. Nach Angaben einer Quelle, auf die sich das Branchenportal The Wrap beruft, darf Google Modelle mit Texten der Zeitung trainieren und in seinen Diensten Zusammenfassungen und Auszüge in Echtzeit anzeigen. Finanzielle Details wurden nicht bekannt. Lizenzverträge dieser Art gelten als Gegenmodell zu Klagen wegen der unerlaubten Nutzung urheberrechtlich geschützter Texte für das Training großer Sprachmodelle."
+   ],
+   "quellen": [
+    [
+     "Techmeme",
+     "https://www.techmeme.com/261215/p44"
+    ],
+    [
+     "Techmeme (nach The Wrap)",
+     "https://www.techmeme.com/261215/p38"
+    ]
+   ],
+   "berichterstattung": [
+    "blog.google",
+    "theverge.com",
+    "venturebeat.com",
+    "arstechnica.com",
+    "cnet.com",
+    "siliconangle.com",
+    "9to5google.com",
+    "zdnet.com",
+    "appleinsider.com",
+    "digitaltrends.com",
+    "thewrap.com",
+    "engadget.com",
+    "washingtonpost.com",
+    "reuters.com"
+   ]
+  },
+  {
+   "id": "ki-04",
+   "rubrik": "ki",
+   "tags": [
+    "KI",
+    "Chips",
+    "Rechenzentren",
+    "Nvidia"
+   ],
+   "kicker": "KI · Chips · Rechenzentren",
+   "titel": "Bis zu 364 Tage Zahlungsziel: Nvidia gewährt Amazon und Meta ungewöhnlich lange Fristen – Oracle verkauft frei gewordene GPUs mit Aufschlag weiter",
+   "deck": "Die Meldungen zeigen, wie angespannt die Finanzierung der KI-Infrastruktur ist; ein erster Leistungsvergleich sieht OpenAIs eigenen Chip vorn.",
+   "text": [
+    "Nvidia lässt großen Kunden beim Bezahlen seiner KI-Chips deutlich mehr Zeit als üblich. Nach Informationen der Financial Times hat der Konzern Amazon bis zu 364 Tage und Meta 90 Tage Zahlungsziel eingeräumt, beides weit über den Standardbedingungen. Über den Bericht schrieben auch Bloomberg, Semafor und Investor's Business Daily. Lange Zahlungsziele binden Kapital beim Lieferanten; bei Investoren nähren sie die Frage, wie viel der KI-Nachfrage der Chiphersteller selbst vorfinanziert.",
+    "Wie beweglich der Markt für Rechenleistung geworden ist, zeigt Oracle. Der Konzern erklärte in seiner Telefonkonferenz zu den Quartalszahlen, er habe GPU-Kapazität, die Microsoft nicht mehr abnehmen wollte, binnen Stunden mit 12 Prozent Aufschlag weiterverkauft. Zugleich meldete Oracle laut Financial Times, das Rechenzentrum in Abilene (Texas) für OpenAI vor dem Zeitplan fertiggestellt zu haben, während andere OpenAI-Projekte Berichten zufolge Verzögerungen haben.",
+    "OpenAI arbeitet daneben an eigener Hardware. Das Analysehaus SemiAnalysis veröffentlichte einen Vergleich, nach dem OpenAIs Chip mit dem Codenamen „Jalapeño“ das Nvidia-System Vera Rubin NVL72 bei der Leistung pro Watt übertrifft. Gemessen wurde mit dem offenen Meta-Modell Muse Spark Open in einem Inferenz-Test für KI-Agenten. Inferenz bezeichnet den laufenden Betrieb eines fertig trainierten Modells, im Unterschied zum Training. Die Analyse bezieht sich auf einen einzelnen Benchmark; eine unabhängige Bestätigung oder Angaben zu Stückzahlen gibt es nicht.",
+    "Für den Bau neuer Kapazitäten hat Taiwans Chipfertiger TSMC unterdessen nach Angaben von Texas' Gouverneur Greg Abbott Brazos County für einen Fertigungscampus über 22,6 Milliarden Dollar mit 2.099 Arbeitsplätzen ausgewählt; der Bundesstaat steuert mehr als 260 Millionen Dollar an Zuschüssen bei."
+   ],
+   "quellen": [
+    [
+     "Techmeme (nach Financial Times, TechCrunch)",
+     "https://www.techmeme.com/261215/p30"
+    ],
+    [
+     "Techmeme (nach SemiAnalysis, Bloomberg)",
+     "https://www.techmeme.com/261215/p45"
+    ],
+    [
+     "Techmeme",
+     "https://www.techmeme.com/261215/p38"
+    ]
+   ],
+   "berichterstattung": [
+    "ft.com",
+    "bloomberg.com",
+    "semafor.com",
+    "investors.com",
+    "livemint.com",
+    "coindesk.com",
+    "techcrunch.com",
+    "cnbc.com",
+    "wsj.com",
+    "datacenterdynamics.com",
+    "reuters.com"
+   ]
+  },
+  {
+   "id": "ki-05",
+   "rubrik": "ki",
+   "tags": [
+    "KI",
+    "Sicherheit",
+    "Cyberangriff"
+   ],
+   "kicker": "KI · Sicherheit · Cyberangriff",
+   "titel": "20 Milliarden Dollar Bewertung, zweiter Vorfall in einem Jahr: Google legt die Zusammenarbeit mit dem Datenlieferanten Mercor nach einem Hackerangriff auf Eis",
+   "deck": "Das Start-up liefert Trainingsdaten für die großen Labore; parallel warnt Anthropic-Chef Amodei vor einer „Hackpocalypse“ durch KI-Kryptoforschung.",
+   "text": [
+    "Google hat seine Arbeit mit dem KI-Datenlieferanten Mercor vorerst ausgesetzt. Nach einem Bericht des Magazins Forbes, der sich auf informierte Personen beruft, wurde Mercor Ende vergangenen Monats Ziel eines schweren Cyberangriffs; Google untersucht den Vorfall. Mercor wird mit rund 20 Milliarden Dollar bewertet und vermittelt Fachleute, die Daten für das Training von KI-Modellen aufbereiten und bewerten. Zu den Kunden zählen laut den Berichten OpenAI und Google. Es ist demnach der zweite größere Sicherheitsvorfall bei Mercor in diesem Jahr. Eine ausführliche Stellungnahme des Unternehmens lag zunächst nicht vor.",
+    "Der Fall zeigt eine Schwachstelle der Branche: Datenlieferanten sitzen an einer Schnittstelle, an der Trainingsdaten, Bewertungsrichtlinien und teils unveröffentlichte Modellversionen mehrerer konkurrierender Labore zusammenlaufen. Ein Einbruch dort kann Informationen über mehrere Anbieter zugleich offenlegen.",
+    "Vor den Folgen leistungsfähiger KI für die IT-Sicherheit warnte auch Anthropic-Chef Dario Amodei. Nach einem Bericht von Crypto Briefing vom Donnerstag sprach er von einer möglichen „Hackpocalypse“: Durchbrüche in der Kryptografie-Forschung mit Hilfe von KI könnten Schwachstellen sehr schnell offenlegen, nötig sei eine weltweite Abstimmung. Hugging-Face-Chef Clément Delangue hatte Amodei wenige Tage zuvor vorgehalten, die meisten KI-Anwendungen seien risikoarm, etwa Wettermodelle.",
+    "Am selben Tag berichtete Crypto Briefing, ehemalige OpenAI-Mitarbeiter erhöben den Vorwurf, aus einem Bericht über einen Sicherheitsvorfall bei Hugging Face seien Sicherheitsdetails gestrichen worden. Einzelheiten und Stellungnahmen der Betroffenen lagen zunächst nicht vor."
+   ],
+   "quellen": [
+    [
+     "Fox News (Liveblog)",
+     "https://www.foxnews.com/live-news/ai-news-models-safety-openai-anthropic-12-15-26"
+    ],
+    [
+     "Techmeme (nach Forbes)",
+     "https://www.techmeme.com/261215/p44"
+    ],
+    [
+     "Crypto Briefing (Meldungen 17.12.)",
+     "https://cryptobriefing.com/category/finance"
+    ]
+   ],
+   "berichterstattung": [
+    "forbes.com",
+    "theinformation.com",
+    "foxnews.com",
+    "cryptobriefing.com"
+   ]
+  },
+  {
+   "id": "wiss-01",
+   "rubrik": "wissenschaft",
+   "tags": [
+    "Wissenschaft",
+    "Astronomie",
+    "Erkenntnis"
+   ],
+   "kicker": "Wissenschaft · Astronomie · Entdeckung",
+   "titel": "11.000-mal weniger Kohlenstoff als die Sonne: Astronomen finden die chemisch ursprünglichste Galaxie",
+   "deck": "Ein Team um Sarah Bosman aus Heidelberg ist zufällig auf eine junge Galaxie gestoßen, die eine Milliarde Jahre nach dem Urknall noch fast nur aus Wasserstoff und Helium besteht.",
+   "text": [
+    "Nach dem Urknall gab es im Kosmos praktisch nur Wasserstoff und Helium. Schwerere Elemente wie Kohlenstoff und Sauerstoff entstanden erst in Sternen und verteilten sich mit deren Explosionen. Die ersten Sterne bildeten sich vermutlich schon 100 bis 200 Millionen Jahre nach dem Urknall. Umso überraschender ist der Fund, den ein internationales Team um Sarah Bosman (Universität Heidelberg und Max-Planck-Institut für Astronomie) und Frederick Davies (MPIA) jetzt in „Nature“ beschreibt: Die Galaxie UMP-DLA-1, die wir so sehen, wie sie rund 1,1 Milliarden Jahre nach dem Urknall war, ist noch fast unberührt.",
+    "Entdeckt wurde sie per Zufall. Das Programm GHOSTLy wollte mit dem Spektrografen GHOST am Gemini-South-Teleskop in Chile eigentlich das kosmische Netz aus Gas vermessen. Dabei fiel auf, dass das Licht des fernen Quasars J1941−4500 auf seinem Weg durch eine Gaswolke gefiltert wurde, deren Spektrum kaum Spuren schwerer Elemente zeigt. Kohlenstoff ist dort rund 11.000-mal seltener als in der Sonne – der niedrigste Wert, der je in einer Galaxie gemessen wurde. Die Galaxie selbst leuchtet zu schwach, um sie direkt zu sehen; die Forscher schätzen, dass sie wahrscheinlich weniger als 10.000 Sterne enthält. Die Milchstraße hat 100 bis 400 Milliarden.",
+    "Der Befund deutet darauf hin, dass sich die Elemente der ersten Sternengeneration ungleichmäßiger im All verteilt haben als angenommen. Das Gas liegt nach Angaben der Autoren als erstes bekanntes Reservoir unter einer Schwelle, unterhalb der sich kaum kleine, langlebige Sterne bilden können; dort dürften vor allem massereiche Sterne entstehen. Das Verhältnis von Sauerstoff zu Kohlenstoff könnte auf die Überreste der allerersten Sterne hinweisen.",
+    "Die Autoren mahnen zur Vorsicht: Es handelt sich um ein einzelnes Objekt, die Wasserstoffmenge hängt von Modellannahmen über das Quasarlicht ab, Eisen ließ sich nur als Obergrenze bestimmen, und ob tatsächlich Sterne der allerersten Generation im Spiel waren, lässt sich aus dem Muster allein nicht unterscheiden. Folgebeobachtungen mit dem Spektrografen X-Shooter am Very Large Telescope sind geplant."
+   ],
+   "quellen": [
+    [
+     "Nature (Bosman et al.)",
+     "https://www.nature.com/articles/s41586-026-11349-y"
+    ],
+    [
+     "bild der wissenschaft",
+     "https://wissenschaft.de/artikel/astronomen-entdecken-urspruenglichste-galaxie-des-universums"
+    ],
+    [
+     "arXiv (Vorabfassung)",
+     "https://arxiv.org/pdf/2610.16509"
+    ]
+   ],
+   "berichterstattung": [
+    "wissenschaft.de",
+    "sci.news",
+    "sciencedaily.com"
+   ]
+  },
+  {
+   "id": "wiss-02",
+   "rubrik": "wissenschaft",
+   "tags": [
+    "Wissenschaft",
+    "Biologie",
+    "Erkenntnis"
+   ],
+   "kicker": "Wissenschaft · Evolutionsbiologie · Erkenntnis",
+   "titel": "Seit 540 Millionen Jahren fast unverändert: Das Erbgut der Priapswürmer gibt Einblick in die Frühzeit der Tiere",
+   "deck": "Forscher haben erstmals das vollständige Genom zweier Priapuliden auf Chromosomenebene entschlüsselt – und finden darin trotz großer Stabilität eine alte Verdopplung des gesamten Erbguts.",
+   "text": [
+    "Priapuliden, wegen ihrer Form im Englischen „penis worms“ genannt, sind unscheinbare Meereswürmer, die sich im Sediment eingraben. Ihre fossilen Vorfahren reichen rund 540 Millionen Jahre bis ins frühe Kambrium zurück, heute sind nur noch 22 Arten bekannt, zwischen 0,2 Millimetern und 39 Zentimetern lang. Sie gehören zu den Häutungstieren, der riesigen Gruppe, zu der auch Insekten, Krebse und Fadenwürmer zählen. Ein Team mit 21 Autoren unter Federführung der Queen Mary University of London hat nun in „Nature“ die Genome zweier schwedischer Arten vorgestellt, Halicryptus spinulosus und Priapulus caudatus.",
+    "Die beiden Linien haben sich vor etwa 450 Millionen Jahren getrennt. Dennoch ist ihr Erbgut erstaunlich ähnlich aufgebaut: Die eine Art hat 13, die andere 14 Chromosomen, und acht davon entsprechen sich direkt. Im Vergleich zu Gliederfüßern und Fadenwürmern, deren Erbgut im Lauf der Evolution stark umgebaut wurde und viele Gene verloren hat, blieb die Anordnung der Gene bei den Priapuliden weitgehend erhalten. Für die Forscher sind sie damit eine Art Referenz, um zu rekonstruieren, wie das Genom der frühen Häutungstiere aussah.",
+    "Überrascht hat das Team ein Befund: Anhand verdoppelter Gengruppen auf verschiedenen Chromosomen schließen die Forscher, dass sich das gesamte Erbgut in der Linie der Priapuliden irgendwann verdoppelt hat. Solche Genomverdopplungen gelten oft als Treibstoff für neue Körperbaupläne – die Priapuliden haben sich danach aber kaum aufgefächert. Die Autoren werten das als Hinweis, dass eine Verdopplung allein keine schnelle Evolution auslöst.",
+    "Einschränkend gilt: Die Studie stützt sich auf nur zwei Arten, und die Genomverdopplung ist erschlossen, nicht direkt beobachtet. Warum die Würmer ihre alte Genomorganisation so lange bewahrt haben, ist offen. Mitautor Alex de Mendoza vermutet eine Mischung aus Lebensweise, Generationsdauer und Art der Entwicklung."
+   ],
+   "quellen": [
+    [
+     "Nature (Marlétaz et al.)",
+     "https://doi.org/10.1038/s41586-026-11425-3"
+    ],
+    [
+     "ScienceDaily (Queen Mary University of London)",
+     "https://www.sciencedaily.com/releases/2026/12/261217005629.htm"
+    ]
+   ],
+   "berichterstattung": [
+    "sciencedaily.com"
+   ]
+  },
+  {
+   "id": "wiss-03",
+   "rubrik": "wissenschaft",
+   "tags": [
+    "Wissenschaft",
+    "Chemie",
+    "Durchbruch"
+   ],
+   "kicker": "Wissenschaft · Chemie · Durchbruch",
+   "titel": "Gallium statt Quecksilber: Mit flüssigem Metall und Licht holen Forscher in Sydney bis zu 95 Prozent des Goldes aus Elektroschrott",
+   "deck": "Ein neues Laborverfahren löst Edelmetalle aus Platinen und Steckern und trennt sie mit Licht und Wasser wieder ab; ob es im großen Maßstab funktioniert, ist noch offen.",
+   "text": [
+    "Weltweit fallen jedes Jahr rund 62 Milliarden Kilogramm Elektroschrott an, weniger als ein Viertel davon wird geregelt recycelt. Dabei stecken in Prozessoren, vergoldeten Steckverbindern oder Solarmodulen wertvolle Metalle in dünnen Schichten. Ein Team der University of Sydney um den Doktoranden Luis Campos, Francois Allioux und Kourosh Kalantar-Zadeh stellt in der Fachzeitschrift „Advanced Functional Materials“ ein Verfahren vor, das diese Metalle zurückgewinnen soll.",
+    "Die Forscher greifen ein altes Prinzip auf: die Amalgamierung, bei der Gold traditionell mit giftigem Quecksilber gebunden wird. Statt Quecksilber nutzen sie Gallium, ein Metall, das schon bei 29,76 Grad schmilzt. Die Bauteile werden in das flüssige Gallium getaucht, das die Edelmetalle aus dünnen Schichten binnen Minuten aufnimmt. Gold und Silber lösen sich bei etwa 100 Grad, Platin und Palladium bei etwa 200 Grad. Anschließend trennt eine lichtgetriebene Reaktion in Wasser die Edelmetalle wieder vom Gallium, das sich erneut verwenden lässt. Das Team spricht von „photothermischer Entlegierung“.",
+    "Nach einem Durchgang gewannen die Forscher im Labor rund 95 Prozent des Goldes, 85 Prozent des Silbers, 84 Prozent des Platins und 92 Prozent des Palladiums zurück, mit Reinheiten von 95 bis 99,8 Prozent. Das Verfahren funktioniere auch für die Platinmetalle Rhodium, Ruthenium und Iridium und könnte sich womöglich auch für Rückstände aus Bergbau und Industrie eignen.",
+    "Die Zahlen stammen allerdings aus Laborversuchen. Angaben zu Kosten und Energiebedarf im industriellen Maßstab fehlen bislang, das Team testet die Methode nach eigenen Angaben noch an mehr Produktarten und in größerem Umfang. Eine Ausgründung namens LiquiMetals prüft die kommerzielle Nutzung."
+   ],
+   "quellen": [
+    [
+     "Advanced Functional Materials",
+     "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.80012"
+    ],
+    [
+     "University of Sydney",
+     "https://www.sydney.edu.au/news-opinion/news/2026/12/15/engineers-unlock-precious-metals-from-e-waste-using-liquid-metal.html"
+    ],
+    [
+     "bild der wissenschaft",
+     "https://wissenschaft.de/artikel/neues-verfahren-extrahiert-edelmetalle-aus-elektroschrott"
+    ]
+   ],
+   "berichterstattung": [
+    "wissenschaft.de",
+    "sydney.edu.au",
+    "eurekalert.org",
+    "scimex.org",
+    "interestingengineering.com",
+    "saurenergy.com"
+   ]
+  },
+  {
+   "id": "wiss-04",
+   "rubrik": "wissenschaft",
+   "tags": [
+    "Wissenschaft",
+    "Neurowissenschaft",
+    "Erkenntnis"
+   ],
+   "kicker": "Wissenschaft · Neurowissenschaft · Erkenntnis",
+   "titel": "Kurzer Dopamin-Schub, kürzere Sekunden: Messungen im Gehirn von Parkinson-Patienten zeigen, wie der Botenstoff das Zeitgefühl prägt",
+   "deck": "Forscher haben während Operationen den Dopaminspiegel im Gehirn in Millisekunden-Auflösung gemessen; die Studie umfasst allerdings nur fünf Patienten.",
+   "text": [
+    "Dass der Botenstoff Dopamin mit unserem Zeitempfinden zu tun hat, vermuten Hirnforscher seit Langem. Direkt beim Menschen nachweisen ließ sich das bisher kaum. Ein Team um Renata Sadibolova von der University of Roehampton in London und Kenneth Kishida von der Wake Forest University hat dafür eine seltene Gelegenheit genutzt. Die Ergebnisse sind vorab online in der Fachzeitschrift „Brain“ erschienen.",
+    "Fünf Parkinson-Patienten lösten eine Zeitschätzaufgabe, während ihnen Elektroden für eine Tiefe Hirnstimulation eingesetzt wurden – noch bevor der Stimulator implantiert war. Dabei maßen die Forscher die Dopaminkonzentration im Nucleus caudatus, einem Teil des Striatums, auf die Millisekunde genau. Die Teilnehmer sahen einen weißen Kreis für 500 bis 1.100 Millisekunden aufblitzen und sollten sagen, ob die Dauer eher am kurzen oder am langen Ende lag. Eine gesunde Vergleichsgruppe löste dieselbe Aufgabe ohne Messung.",
+    "Kurze Dopaminspitzen führten dazu, dass die Patienten die Zeitspannen als kürzer einschätzten, als sie waren. Ein anhaltend höherer Dopaminspiegel machte die Schätzungen dagegen genauer. Die Gesunden lagen insgesamt richtiger als die Patienten, deren Gehirn krankheitsbedingt weniger Dopamin bildet. Für den Botenstoff Serotonin fanden die Forscher keine vergleichbaren Effekte.",
+    "Die Aussagekraft ist begrenzt: Die Messungen stammen von nur fünf Menschen mit Parkinson und wurden während einer Operation gewonnen; ob sie sich auf Gesunde übertragen lassen, ist offen. Die Forscher wollen nun prüfen, ob sich Dopaminschwankungen gezielt nutzen lassen, etwa mit rhythmischer Musik oder einem Metronom, um Bewegungsabläufe von Patienten zu verbessern."
+   ],
+   "quellen": [
+    [
+     "Brain (Sadibolova et al.)",
+     "https://academic.oup.com/brain/advance-article/doi/10.1093/brain/awag336/8841150"
+    ],
+    [
+     "bild der wissenschaft",
+     "https://wissenschaft.de/artikel/wie-dopamin-unser-zeitgefuehl-beeinflusst"
+    ]
+   ],
+   "berichterstattung": [
+    "wissenschaft.de"
+   ]
+  },
+  {
+   "id": "wiss-05",
+   "rubrik": "wissenschaft",
+   "tags": [
+    "Wissenschaft",
+    "Planetenforschung",
+    "Erkenntnis"
+   ],
+   "kicker": "Wissenschaft · Planetenforschung · Erkenntnis",
+   "titel": "Die Wellen kommen von außen: Daten der Sonnensonde Parker stellen Blitze auf der Venus erneut infrage",
+   "deck": "Plasmawellen, die als Zeichen für Gewitter auf unserem Nachbarplaneten galten, entstehen wohl eher im Magnetschweif der Venus – bewiesen ist damit aber nichts.",
+   "text": [
+    "Ob es auf der Venus blitzt, ist seit Jahrzehnten umstritten. Einige Raumsonden haben nahe dem Planeten sogenannte Whistler-Wellen registriert, Plasmawellen, die auf der Erde typischerweise von Blitzen ausgelöst werden. Andere Sonden fanden keine. David Malaspina und Keirra Kernan von der University of Colorado in Boulder haben nun Daten der Nasa-Sonde Parker Solar Probe ausgewertet, die auf ihrem Weg zur Sonne zwischen 2018 und 2024 mehrfach an der Venus vorbeiflog. Die Studie ist im „Journal of Geophysical Research: Space Physics“ erschienen.",
+    "Nur vier Vorbeiflüge kamen nahe genug, und nur zwei lieferten verwertbare Daten. Die meisten stammen von einer Passage im Jahr 2024, bei der Parker bis auf etwa 390 Kilometer an die Oberfläche herankam und den Magnetschweif des Planeten durchquerte. Die gemessenen Wellen passen in Frequenz und Schwankungen zu Whistlern, was frühere Messungen bestätigt.",
+    "Entscheidend ist ihre Richtung: Die Energie der Wellen floss auf den Planeten zu. Von Blitzen erzeugte Whistler auf der Erde breiten sich dagegen nach außen aus. Die Forscher folgern, dass diese Wellen wohl nicht von Gewittern stammen. Zumindest ein Teil entstehe vermutlich hinter dem Planeten im Magnetschweif, wo sich Magnetfeldlinien neu verbinden und dabei Elektronenströme antreiben.",
+    "Ein Beweis, dass es auf der Venus keine Blitze gibt, ist das ausdrücklich nicht. Der Datensatz ist mit zwei Vorbeiflügen klein, und womöglich können Sonden im Orbit Venus-Blitze grundsätzlich nicht erfassen. Die Autoren halten daher Messungen direkt in der Atmosphäre für nötig – auch weil Blitze für künftige Raumsonden eine Gefahr wären und bei der Deutung von Hinweisen auf Vulkanismus oder Phosphin eine Rolle spielen."
+   ],
+   "quellen": [
+    [
+     "Journal of Geophysical Research: Space Physics",
+     "https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2026JA035680"
+    ],
+    [
+     "bild der wissenschaft",
+     "https://wissenschaft.de/artikel/gibt-es-blitze-auf-der-venus"
+    ]
+   ],
+   "berichterstattung": [
+    "wissenschaft.de"
+   ]
+  },
+  {
+   "id": "fuss-01",
+   "rubrik": "fussball",
+   "status": "geruecht",
+   "tags": [
+    "Transfer",
+    "Bundesliga",
+    "RB Leipzig"
+   ],
+   "kicker": "Transfermarkt · Bundesliga",
+   "titel": "Nusa: Der Leipziger soll sich laut Sky mit Arsenal einig sein – RB will ihn über den Winter halten",
+   "deck": "Der Norweger bevorzugt offenbar London, doch Sportchef Marcel Schäfer stellt sich gegen einen Wechsel im Januar.",
+   "text": [
+    "Antonio Nusa soll sich laut Sky mit dem FC Arsenal auf einen Wechsel geeinigt haben; das berichtete ran am Donnerstagabend unter Berufung auf den Sender. Leipzig stellt sich jedoch quer: „Wir werden Antonio über den Winter hinaus bei RB Leipzig halten“, sagte Sportchef Marcel Schäfer. Laut der britischen Zeitung „The Independent“ verlangt der Klub für einen Verkauf rund 100 Millionen Euro, auch Chelsea und Paris St.-Germain sollen interessiert sein. Der norwegische Nationalspieler kommt in dieser Saison auf zehn Tore und neun Vorlagen in 22 Einsätzen, sein Vertrag läuft bis 2029."
+   ],
+   "transfer": {
+    "spieler": "Antonio Nusa",
+    "von": "RB Leipzig",
+    "nach": "FC Arsenal (Interesse)",
+    "abloese": "Forderung laut „The Independent“ ca. 100 Mio. €",
+    "vertrag": "in Leipzig bis 2029"
+   },
+   "quellen": [
+    [
+     "ran (mit Sky)",
+     "https://ran.joyn.de/sports/fussball/bundesliga/bundesligist-macht-wohl-ernst-bei-dfb-juwel-bundesliga-transfergeruechte-news-81219"
+    ],
+    [
+     "Football365",
+     "https://www.football365.com/news/antonio-nusa-reaches-verdict-joining-arsenal-rb-leipzig-set-terms-january-transfer"
+    ]
+   ]
+  },
+  {
+   "id": "fuss-02",
+   "rubrik": "fussball",
+   "status": "geruecht",
+   "tags": [
+    "Transfer",
+    "Bundesliga",
+    "Borussia Dortmund"
+   ],
+   "kicker": "Transfermarkt · Bundesliga",
+   "titel": "Ritter: Dortmunds U19-Verteidiger soll sich laut Sky mit Schalke einig sein – Streit um die Ablöse",
+   "deck": "Der 18-Jährige soll schon im Winter wechseln, doch die Vereine liegen beim Preis noch auseinander.",
+   "text": [
+    "Borussia Dortmund könnte im Winter ein Abwehrtalent an den FC Schalke 04 abgeben: Laut Sky ist sich der 18-jährige Romeo Ritter mit den Gelsenkirchenern einig. Offen ist demnach noch die Ablöse, der BVB verlange rund 500.000 Euro, Schalke biete weniger. Der Linksfuß ist Stammspieler der Dortmunder U19 und kann in der Innenverteidigung wie als Linksverteidiger spielen. Im Sommer war er bei der Asienreise der Profis dabei, ein Pflichtspiel für die erste Mannschaft hat er aber noch nicht bestritten."
+   ],
+   "transfer": {
+    "spieler": "Romeo Ritter",
+    "von": "Borussia Dortmund (U19)",
+    "nach": "FC Schalke 04",
+    "abloese": "Forderung laut Sky ca. 500.000 €"
+   },
+   "quellen": [
+    [
+     "ran (mit Sky)",
+     "https://ran.joyn.de/sports/fussball/bundesliga/union-supertalent-guether-fuer-mega-abloese-zum-fc-bayern-bundesliga-transfergeruechte-news-81219"
+    ]
+   ]
+  },
+  {
+   "id": "verm-01",
+   "rubrik": "vermoegen",
+   "tags": [
+    "Private Equity",
+    "Fundraising",
+    "USA"
+   ],
+   "kicker": "Vermögen · Private Equity",
+   "titel": "8 Milliarden Dollar im ersten Anlauf: American Industrial Partners füllt seinen neunten Fonds bis zur Obergrenze",
+   "deck": "Der Industrie-Spezialist sammelt 60 Prozent mehr ein als beim Vorgänger – und zeigt, dass große Häuser 2026 leichter an Geld kommen als kleine.",
+   "text": [
+    "Der New Yorker Finanzinvestor American Industrial Partners (AIP) hat seinen neunten Buyout-Fonds in einem einzigen Closing bei der Obergrenze von 8 Milliarden Dollar geschlossen. Das berichtete das Fachportal Private Equity Professional am Donnerstag. Der American Industrial Partners Capital Fund IX ist damit 60 Prozent größer als Fund VIII, der im Oktober 2023 bei 5 Milliarden Dollar geschlossen hatte; der 2019 aufgelegte Fund VII war mit 3 Milliarden Dollar nicht einmal halb so groß. Investoren, die rund 90 Prozent des Kapitals von Fund VIII gestellt hatten, zeichneten erneut.",
+    "Das Geld kommt von Stiftungen, Pensionskassen, Versicherern, Finanzinstituten und beratenen Kunden, mit starkem Gewicht amerikanischer Pensionspläne. AIP kauft Mehrheiten an Industrieunternehmen – über Abspaltungen von Konzernen, Börsenrückzüge, die Umwandlung von Schulden in Eigentum und andere verwickelte Lagen – und setzt eigene Teams aus Ingenieuren in den Firmen ein. In diesem Jahr nahm das Haus etwa Avanos Medical für 1,3 Milliarden Dollar von der Börse und kaufte Honeywell das Unternehmen Intelligrated ab; im Dezember stieg es per Rekapitalisierung bei der Innovative Chemical Products Group ein, wobei rund 970 Millionen Dollar Schulden wegfielen. AIP verwaltet nach eigenen Angaben mehr als 26 Milliarden Dollar, seit Januar 2025 hält Blackstone über seine GP-Stakes-Sparte eine Minderheit.",
+    "Der Abschluss passt in die Bilanz, die das Fachmagazin Private Equity International am Donnerstag für 2026 zog: Das Fundraising habe die Wende geschafft, getragen von Megafonds großer Häuser. Kleinere Neulinge müssen dagegen kämpfen und spezialisieren sich zunehmend. So sucht Third Harbor, eine Abspaltung von Mill Point Capital, nach einem Bericht desselben Magazins 550 Millionen Dollar für ihren ersten Fonds für den unteren Mittelstand."
+   ],
+   "quellen": [
+    [
+     "Private Equity Professional",
+     "https://peprofessional.com/2026/12/american-industrial-partners-closes-ninth-fund-at-8-billion-hard-cap/"
+    ],
+    [
+     "Private Equity International",
+     "https://www.privateequityinternational.com/fundraising-turns-a-corner-in-2026-buoyed-by-mega-funds-story-of-the-year/"
+    ],
+    [
+     "Private Equity International",
+     "https://www.privateequityinternational.com/mill-point-spin-out-third-harbor-seeks-550m-for-debut-fund/"
+    ]
+   ],
+   "berichterstattung": [
+    "peprofessional.com",
+    "privateequityinternational.com"
+   ]
+  },
+  {
+   "id": "verm-02",
+   "rubrik": "vermoegen",
+   "tags": [
+    "Asset Management",
+    "UBS",
+    "Großbritannien"
+   ],
+   "kicker": "Vermögen · Asset Management",
+   "titel": "Rund 70 Milliarden Pfund: UBS Asset Management übernimmt ein Riesenmandat von Scottish Widows",
+   "deck": "Die Schweizer verwalten künftig Indexaktien für das britische Betriebsrentengeschäft der Lloyds-Tochter.",
+   "text": [
+    "UBS Asset Management hat einen der größten Verwaltungsaufträge des Jahres gewonnen. Für das Workplace-Pensions-Geschäft von Scottish Widows, also die betriebliche Altersvorsorge, soll die Fondssparte der UBS ein Mandat für Indexaktien aus entwickelten Märkten verwalten. Es umfasst rund 70 Milliarden Pfund, umgerechnet etwa 78 Milliarden Franken, wie das Schweizer Finanzportal finews.ch am Donnerstag unter Berufung auf eine Mitteilung der Bank berichtete. Die Vermögenswerte sollen Mitte 2027 übertragen werden.",
+    "Scottish Widows gehört seit 2000 zur Lloyds Banking Group, betreut nach den Angaben mehr als sechs Millionen Kunden in Großbritannien und hat rund 280 bis 300 Milliarden Pfund in der Administration. Vorstandschefin Chira Barua sprach nach Darstellung von finews.ch von einer bedeutenden Partnerschaft; die UBS bringe umfassende Anlageexpertise mit. Beide Seiten wollen die Zusammenarbeit vertiefen und gemeinsam neue Lösungen prüfen.",
+    "Konditionen wie Gebühren nennt der Bericht nicht, ebenso wenig ein wörtliches Zitat der UBS. Ein Link auf die Originalmitteilung der Bank fehlt in dem Bericht; die Angaben zu Umfang und Zeitplan stammen aus der Darstellung von finews.ch."
+   ],
+   "quellen": [
+    [
+     "finews.ch",
+     "https://www.finews.ch/news/banken/75087-ubs-asset-management-scottish-widows-mandat"
+    ]
+   ],
+   "berichterstattung": [
+    "finews.ch"
+   ]
+  },
+  {
+   "id": "verm-03",
+   "rubrik": "vermoegen",
+   "tags": [
+    "Private Equity",
+    "KKR",
+    "Deutschland"
+   ],
+   "kicker": "Vermögen · Private Equity",
+   "titel": "Rund 600 Beschäftigte kehren zurück: Körber holt sich einen Teil des Software-Gemeinschaftsunternehmens mit KKR zurück",
+   "deck": "Der Hamburger Technologiekonzern übernimmt alle Anteile an Infios und führt das kundenspezifische Lagergeschäft wieder selbst – das SaaS-Geschäft bleibt eigenständig.",
+   "text": [
+    "Der Hamburger Technologiekonzern Körber dreht einen Teil seiner Partnerschaft mit dem Finanzinvestor KKR zurück. Körber will alle Anteile an der Infios GmbH erwerben und damit die alleinige Kontrolle über einen Teil des Geschäfts mit Software für Lagerverwaltung und -steuerung übernehmen, wie die Börsen-Zeitung am Mittwoch berichtete. Das Vorhaben ist beim Bundeskartellamt angemeldet. Das kundenspezifische Geschäft geht an die Supply-Chain-Sparte der Körber AG zurück, das Software-as-a-Service-Geschäft für Lagerverwaltung bleibt bei Infios.",
+    "Nach Angaben des Blattes haben Körber und Infios eine verbindliche Vereinbarung unterzeichnet. Körber übernimmt das Global-Solutions-Geschäft mit rund 600 Beschäftigten in Europa, die meisten davon in Bad Nauheim bei Frankfurt; Infios zählt insgesamt 2.000 Mitarbeiter. Körber-Finanzchef Stefan Kirschke gibt den Vorsitz der Infios-Geschäftsführung an Richard Stewart ab, bleibt aber im Beirat. Körber will so nach eigener Darstellung sein Angebot an integrierten Lösungen für automatisierte Lager ausbauen.",
+    "Das Gemeinschaftsunternehmen war vor rund fünf Jahren entstanden und wurde 2021 laut Finanzkreisen mit 1,5 Milliarden Euro bewertet; seit März des vergangenen Jahres firmiert es als Infios. Zum Umsatz des Joint Ventures und zum Kaufpreis gibt es keine Angaben. Körber selbst setzt mit 13.000 Beschäftigten 3,1 Milliarden Euro um und wurde von Morgan Stanley und der Kanzlei Latham beraten."
+   ],
+   "quellen": [
+    [
+     "Börsen-Zeitung",
+     "https://www.boersen-zeitung.de/unternehmen-branchen/kkr-gibt-teil-des-software-joint-venture-mit-koerber-ag-an-den-technologiekonzern-zurueck"
+    ]
+   ],
+   "berichterstattung": [
+    "boersen-zeitung.de"
+   ]
+  },
+  {
+   "id": "verm-04",
+   "rubrik": "vermoegen",
+   "tags": [
+    "Privatbanken",
+    "Immobilien",
+    "Schweiz"
+   ],
+   "kicker": "Vermögen · Privatbanken",
+   "titel": "Von der Mobiliar nach Zürich: Maerki Baumann verstärkt sein Team für Immobilienfonds und -aktien",
+   "deck": "Cédric Lang soll der Privatbank helfen, das Geschäft mit Pensionskassen auszubauen.",
+   "text": [
+    "Die Zürcher Privatbank Maerki Baumann baut ihre Abteilung für indirekte Immobilienanlagen aus. Zum Jahresanfang kommt Cédric Lang als Senior Portfolio Manager, wie finews.ch am Donnerstag berichtete. Er berichtet an Rolf Frey, der die Abteilung leitet. Mit der Verstärkung will die Bank nach eigenen Angaben ihr institutionelles Geschäft weiterentwickeln.",
+    "Lang war zuletzt im Asset Management der Versicherung Mobiliar für die indirekten Immobilien verantwortlich. Dort betreute er seit April 2021 mehrere Mandate und führte einen Immobilienfonds strategisch, operativ und finanziell. Zuvor hatte er bei der Zürcher Kantonalbank als Aktienanalyst Immobilienanlagen bewertet.",
+    "Das Team von Maerki Baumann legt das Geld institutioneller Kunden wie Pensionskassen in Schweizer Immobilienfonds und Immobilienaktien an. Seit Mitte 2025 stehen zwei hauseigene Immobilien-Dachfonds zudem qualifizierten Privatanlegern offen. Angaben zum verwalteten Volumen der Abteilung enthält der Bericht nicht."
+   ],
+   "quellen": [
+    [
+     "finews.ch",
+     "https://www.finews.ch/news/banken/75089-maerki-baumann-cedric-lang-senior-portfolio-manager-indirekte-immobilienanlagen"
+    ]
+   ],
+   "berichterstattung": [
+    "finews.ch"
+   ]
+  },
+  {
+   "id": "verm-05",
+   "rubrik": "vermoegen",
+   "tags": [
+    "Wealth Management",
+    "Fusionen",
+    "USA"
+   ],
+   "kicker": "Vermögen · Wealth Management",
+   "titel": "Fast 50 Milliarden Dollar unter einem Namen: RedBird-Beteiligung Arax bündelt drei Beratungshäuser zu Arax Wealth",
+   "deck": "Vier Jahre nach der Gründung tritt die Plattform mit mehr als 240 Beratern unter einer Marke auf – der Umzug läuft bis Anfang 2027.",
+   "text": [
+    "Die vom Finanzinvestor RedBird unterstützte Arax Investment Partners führt ihre drei Vermögensberatungen unter einer Marke zusammen. U.S. Capital Wealth Advisors, Arax Advisory Partners und Ashton Thomas Private Wealth firmieren künftig als Arax Wealth, wie das Fachportal InvestmentNews berichtete. Die Plattform kommt nach Abschluss laufender Übernahmen auf mehr als 240 Finanzberater und fast 50 Milliarden Dollar verwaltetes oder beratenes Vermögen.",
+    "Der Wechsel erfolgt schrittweise: U.S. Capital zieht noch im Dezember 2026 um, die beiden anderen Einheiten folgen Anfang 2027. Gegründet hatte Arax 2022 Haig Ariyan. Wachstumschefin Amy Rizzo sprach davon, die gemeinsame Stärke sichtbarer zu machen; Mike Zabik von RedBird lobte den raschen Aufbau in nur vier Jahren.",
+    "Der Schritt steht für ein Muster in der amerikanischen Branche: Von Private Equity finanzierte Plattformen kaufen unabhängige Vermögensberater zusammen und vereinheitlichen danach die Marken. Zahlen zu Umsatz oder Ertrag der Gruppe nennt der Bericht nicht."
+   ],
+   "quellen": [
+    [
+     "InvestmentNews",
+     "https://www.investmentnews.com/ria-news/ria-moves-wealthspire-waverly-make-1b-plus-additions-in-ohio-ny/269365"
+    ]
+   ],
+   "berichterstattung": [
+    "investmentnews.com"
+   ]
+  },
+  {
+   "id": "koepfe-01",
+   "rubrik": "koepfe",
+   "tags": [
+    "Köpfe",
+    "Wirtschaft",
+    "Banken"
+   ],
+   "kicker": "Köpfe · Förderbank",
+   "titel": "Mirko Sedlacek: Das KfW-Eigengewächs wird Finanzvorstand der Staatsbank",
+   "deck": "Der 46-Jährige folgt im Juli 2027 auf Bernd Loewen, der nach 18 Jahren im Vorstand in den Ruhestand geht.",
+   "text": [
+    "Die staatliche Förderbank KfW hat die Nachfolge an der Spitze ihres Finanzressorts geregelt. Mirko Sedlacek wird zum 1. Juli 2027 Mitglied des Vorstands und übernimmt die Bereiche Finance, Human Resources, Organisation und Consulting sowie die Zentralen Services. Bereits vom 1. Januar 2027 an soll er als Generalbevollmächtigter auf die Rolle des Finanzchefs vorbereitet werden, wie die KfW Anfang Dezember mitteilte.",
+    "Sedlacek ist, wie Vorstandschef Stefan Wintels betont, ein „Eigengewächs“: Er kam 2004 als Trainee in die KfW Entwicklungsbank, arbeitete von 2007 bis 2019 in Markt- und Risikofunktionen der KfW IPEX-Bank, unter anderem in der Projektfinanzierung erneuerbarer Energien und im Kreditrisikomanagement. 2019 kehrte er in die Muttergesellschaft zurück und leitete die Konzernentwicklung und Volkswirtschaft, seit Juli 2024 ist er Bereichsleiter Finanzen.",
+    "Sein Vorgänger Bernd Loewen, 61, scheidet Ende Juni 2027 nach 18 Jahren im Vorstand aus und geht in den Ruhestand. Er war am 1. Juli 2009 zur KfW gekommen und arbeitete unter drei Vorstandschefs. Laut Börsen-Zeitung trieb er zuletzt den Umbau des Planungs- und Steuerungsprozesses voran.",
+    "Zugleich verlängerte die Bank den Vertrag von Vorstandsmitglied Melanie Kehr bis Ende August 2032. Der Vorstand bleibt damit bei sechs Mitgliedern."
+   ],
+   "quellen": [
+    [
+     "KfW (Pressemitteilung)",
+     "https://www.kfw.de/Über-die-KfW/Newsroom/Aktuelles/Pressemitteilungen-Details_915840.html"
+    ],
+    [
+     "Börsen-Zeitung",
+     "https://www.boersen-zeitung.de/personen/sedlacek-soll-cfo-der-kfw-werden"
+    ]
+   ],
+   "berichterstattung": [
+    "kfw.de",
+    "boersen-zeitung.de"
+   ]
+  },
+  {
+   "id": "koepfe-02",
+   "rubrik": "koepfe",
+   "tags": [
+    "Köpfe",
+    "Fernsehen",
+    "Prominente"
+   ],
+   "kicker": "Köpfe · Fernsehen",
+   "titel": "Hans Sigl: „Da habe ich dann eine Auszeit“ – der Schauspieler verabschiedet sich zwei Monate aus den sozialen Netzwerken",
+   "deck": "Im Januar und Februar 2027 will der Fernsehstar ohne Instagram und Co. auskommen – und empfiehlt das auch anderen.",
+   "text": [
+    "Der Schauspieler Hans Sigl legt zum Jahresbeginn eine Pause von den sozialen Medien ein. „Dann ist Januar, Februar … Da habe ich dann eine Auszeit und verabschiede mich davon“, sagte er in der Radiosendung „Einfach Franzi“ bei Radio Regenbogen im Gespräch mit der früheren Schwimmerin Franziska van Almsick. Das österreichische Portal weekend.at griff die Aussagen auf.",
+    "Sigl räumte ein, dass er beruflich stark auf Smartphone und soziale Netzwerke angewiesen sei. Die Auszeit nehme er sich trotzdem – und rät auch anderen dazu: „Ich muss es weiterempfehlen, weil alle, die ein Smartphone in der Hand haben, verbringen zu viel Zeit damit.“ Nach etwa zwei Wochen ohne Bildschirm merke man, „dass sich deine Synapsen wieder beruhigen“.",
+    "Wer es selbst ausprobieren wolle, könne klein anfangen, sagte Sigl: Ein Wochenende ohne Handy reiche für den Einstieg. Auch zum Umgang mit Fans äußerte er sich. Fotos mache er grundsätzlich gern – nur nicht im Wellnessbereich eines Hotels, im Bademantel oder in Badehose.",
+    "Wann genau er sich in den sozialen Netzwerken zurückmeldet, ließ Sigl offen; angekündigt ist die Pause für die Monate Januar und Februar."
+   ],
+   "quellen": [
+    [
+     "weekend.at",
+     "https://www.weekend.at/promitalk/hans-sigl-social-media-pause"
+    ]
+   ],
+   "berichterstattung": [
+    "weekend.at"
+   ]
+  },
+  {
+   "id": "koepfe-03",
+   "rubrik": "koepfe",
+   "tags": [
+    "Köpfe",
+    "Politik",
+    "SPD"
+   ],
+   "kicker": "Köpfe · Politik",
+   "titel": "Lars Klingbeil: „Ich habe mich entschieden“ – der Vizekanzler tritt nicht wieder als SPD-Chef an",
+   "deck": "Beim Parteitag in Bremen Mitte Januar wählt die SPD ihre gesamte Spitze neu – Klingbeil will Finanzminister bleiben.",
+   "text": [
+    "Lars Klingbeil gibt den SPD-Vorsitz ab. „Ich habe mich entschieden. Ich werde auf dem Parteitag im Januar nicht erneut als Vorsitzender kandidieren“, sagte der Vizekanzler und Bundesfinanzminister in einem Instagram-Video. Der Bundesparteitag findet Mitte Januar in Bremen statt; dort wird nach dem Rückzug der Co-Vorsitzenden Bärbel Bas die gesamte Parteispitze neu gewählt.",
+    "Für die Zukunft der Partei sei vor allem ein „geschlossenes Auftreten“ entscheidend, betonte Klingbeil laut Euronews. Der Parteitag solle den Beginn eines neuen Kapitels markieren. Seine Regierungsämter will er behalten und die neue Führung unterstützen. Im Juni 2025 war Klingbeil mit 64,9 Prozent im Amt bestätigt worden – nach Angaben der Berliner Zeitung das schlechteste Ergebnis eines SPD-Vorsitzenden ohne Gegenkandidaten.",
+    "Um die Nachfolge bewerben sich bislang zwei bekannte Namen: Der frühere Bundesarbeitsminister Hubertus Heil hat seine Kandidatur erklärt, Mecklenburg-Vorpommerns Ministerpräsidentin Manuela Schwesig will Teil einer Doppelspitze werden. Wer mit ihr antreten soll, ist noch offen. Bremens Bürgermeister Andreas Bovenschulte sagte ab und sicherte Schwesig seine „volle Unterstützung“ zu."
+   ],
+   "quellen": [
+    [
+     "Euronews",
+     "https://de.euronews.com/2026/12/11/ruckzug-lars-klingbeil-tritt-nicht-erneut-als-spd-parteichef-an"
+    ],
+    [
+     "Berliner Zeitung",
+     "https://www.berliner-zeitung.de/article/klingbeil-kandidiert-nicht-wieder-als-spd-chef-10692722"
+    ]
+   ],
+   "berichterstattung": [
+    "euronews.com",
+    "berliner-zeitung.de",
+    "thestar.com.my"
+   ]
+  },
+  {
+   "id": "koepfe-04",
+   "rubrik": "koepfe",
+   "tags": [
+    "Köpfe",
+    "Sport",
+    "Darts"
+   ],
+   "kicker": "Köpfe · Darts",
+   "titel": "Beau Greaves: Nach dem Coup gegen James Wade wartet bei der Darts-WM Gabriel Clemens",
+   "deck": "Die Engländerin besiegte im Londoner Ally Pally einen der gesetzten Spieler glatt mit 3:0 – am Sonntag geht es gegen den deutschen Profi.",
+   "text": [
+    "Beau Greaves hat bei der Darts-Weltmeisterschaft 2027 im Londoner Alexandra Palace für eine der Überraschungen der ersten Runde gesorgt. Die Engländerin besiegte am Abend des 12. Dezember ihren Landsmann James Wade, die Nummer acht der Setzliste, glatt mit 3:0 Sätzen. Der Sender ran sprach von einer „Sensation“.",
+    "Ein gesetzter Spieler, der in der ersten Runde ohne Satzgewinn ausscheidet – das gehört zu den Ergebnissen, über die bei einer WM im Ally Pally lange gesprochen wird. Für Greaves bedeutet der Sieg den Einzug in die zweite Runde.",
+    "Dort wartet am Sonntag, 20. Dezember, mit Gabriel Clemens ein deutscher Gegner. Für die deutschen Zuschauer wird die Partie damit zu einem der interessantesten Duelle der Runde. Gelingt Greaves auch gegen Clemens ein Sieg, steht sie in der dritten Runde der Weltmeisterschaft."
+   ],
+   "quellen": [
+    [
+     "ran",
+     "https://ran.joyn.de/sports/darts/darts-wm/darts-wm2027-beau-greaves-sorgt-fuer-sensation-max-hopp-kennt-zweitrunden-gegner-231327"
+    ]
+   ],
+   "berichterstattung": [
+    "joyn.de"
+   ]
+  },
+  {
+   "id": "koepfe-05",
+   "rubrik": "koepfe",
+   "tags": [
+    "Köpfe",
+    "Rüstung",
+    "Deutschland"
+   ],
+   "kicker": "Köpfe · Aufsichtsrat",
+   "titel": "Jutta Dönges: Die frühere Uniper-Chefin soll für den Bund in den Verwaltungsrat des Panzerbauers KNDS einziehen",
+   "deck": "Der Staat steigt für rund 6,6 Milliarden Euro mit 50 Prozent bei dem Leopard-Hersteller ein und bekommt drei von zehn Sitzen.",
+   "text": [
+    "Jutta Dönges soll eine der drei Vertreterinnen und Vertreter des Bundes im Verwaltungsrat des deutsch-französischen Panzerbauers KNDS werden. Das berichtet die Börsen-Zeitung. Der Bund steht kurz davor, für rund 6,6 Milliarden Euro 50 Prozent an dem Hersteller des Kampfpanzers Leopard zu übernehmen; der Vertrag mit der Wegmann-Holding der bisherigen Eigentümerfamilien Bode und Braunbehrens sollte am Donnerstag notariell beurkundet werden. Die Bundesbeteiligung erhält drei von zehn Sitzen im Board, an dessen Spitze der frühere Airbus-Chef Tom Enders steht. Das Finanzministerium äußerte sich nicht.",
+    "Dönges bringt Erfahrung mit Staatsbeteiligungen mit. Die frühere Goldman-Sachs-Bankerin war Geschäftsführerin der Finanzagentur des Bundes, die Bundesanleihen ausgibt, danach Finanzchefin und zeitweise Interimschefin des verstaatlichten Energiekonzerns Uniper. Im November 2025 wurde sie Finanzvorstand der Continental-Abspaltung Aumovio, legte das Mandat aber Anfang Oktober 2026 nieder und schied Ende Oktober „im besten gegenseitigen Einvernehmen“ aus. Sie saß zudem in den Aufsichtsräten von Commerzbank und Tui.",
+    "Der Kaufpreis beruht auf einer Unternehmensbewertung von 11,2 Milliarden Euro – so viel, wie Investoren beim im Herbst verschobenen Börsengang geboten hätten – plus einem Aufschlag von einer Milliarde Euro. Die Abwicklung übernimmt die Förderbank KfW."
+   ],
+   "quellen": [
+    [
+     "Börsen-Zeitung",
+     "https://www.boersen-zeitung.de/unternehmen-branchen/topmanagerin-jutta-doenges-soll-fuer-den-bund-ins-board-des-panzerkonzerns-knds-einruecken"
+    ]
+   ],
+   "berichterstattung": [
+    "boersen-zeitung.de"
+   ]
+  },
+  {
+   "id": "gut-01",
+   "rubrik": "gut",
+   "tags": [
+    "Gute Nachricht",
+    "Medizin"
+   ],
+   "kicker": "Gute Nachrichten · Medizin",
+   "titel": "Erstes Mittel gegen das „zweite Skelett“: Die EU-Arzneimittelbehörde empfiehlt Garetosmab bei der seltenen Krankheit FOP",
+   "deck": "Bei Fibrodysplasia ossificans progressiva verknöchern Muskeln, Sehnen und Bänder – nun soll es erstmals ein Medikament geben, das neue Knochenbildung außerhalb des Skeletts verhindert.",
+   "text": [
+    "Für Menschen mit der sehr seltenen Erbkrankheit Fibrodysplasia ossificans progressiva (FOP) rückt die erste gezielte Behandlung in Europa näher. Der Ausschuss für Humanarzneimittel (CHMP) der Europäischen Arzneimittel-Agentur hat auf seiner Sitzung vom 7. bis 10. Dezember empfohlen, das Medikament Pasatru mit dem Wirkstoff Garetosmab des Herstellers Regeneron zuzulassen.",
+    "Bei FOP bildet sich nach und nach zusätzlicher Knochen in Muskeln, Sehnen und Bändern, der die Beweglichkeit der Betroffenen immer weiter einschränkt. Pasatru wäre den Berichten zufolge das erste Arzneimittel in der EU, das diese Knochenbildung außerhalb des Skeletts verhindern soll. Die Empfehlung gilt für Erwachsene.",
+    "Insgesamt sprach sich der Ausschuss für zehn neue Arzneimittel aus. Dazu gehören ein mRNA-Grippeimpfstoff von Moderna für Menschen ab 50 Jahren, ein Mittel gegen wiederkehrendes Herzrasen sowie – unter Auflagen – Präparate gegen das Mantelzell-Lymphom und gegen die seltene Gallenwegserkrankung primär sklerosierende Cholangitis. Ein Mittel gegen Tumoren der Sehnenscheiden lehnte der Ausschuss ab.",
+    "Die Empfehlungen sind noch keine Zulassung: Die endgültige Entscheidung über die Zulassung trifft die Europäische Kommission."
+   ],
+   "quellen": [
+    [
+     "Lovguiden (EMA-Bericht)",
+     "https://www.lovguiden.dk/en/det-offentlige/eu-laegemiddelagentur/2026-12-11-ema-recommends-ten-new-medicines-rejects-pimjetmi-over-market-exclusivity"
+    ],
+    [
+     "Indian Pharma Post",
+     "https://www.indianpharmapost.com/regulatory/lite/ema-recommends-10-new-drugs-for-approval-22639"
+    ]
+   ],
+   "berichterstattung": [
+    "lovguiden.dk",
+    "indianpharmapost.com"
+   ]
+  },
+  {
+   "id": "gut-02",
+   "rubrik": "gut",
+   "tags": [
+    "Gute Nachricht",
+    "Artenschutz",
+    "Afrika"
+   ],
+   "kicker": "Gute Nachrichten · Artenschutz",
+   "titel": "Von rund 750 auf mehr als 2.000 Tiere: In Äthiopiens Bale-Bergen erholen sich die Bergnyalas",
+   "deck": "Eine Zählung von Forschern der Universität Addis Abeba zeigt, dass sich die seltenen Antilopen im Gaysay-Gebiet seit 2008 fast verdreifacht haben.",
+   "text": [
+    "Die Bergnyala, eine nur in Äthiopien heimische Antilopenart, ist in ihrem wichtigsten Rückzugsgebiet deutlich zahlreicher geworden. Forscher der Universität Addis Abeba zählten 2025 im Gaysay-Gebiet des Bale-Mountains-Nationalparks 2.033 bis 2.123 Tiere. 2008 waren es noch 714 bis 776 gewesen, 2013 rund 1.100. Für 1994 nennt der Bericht gerade einmal 145 Tiere. Die Untersuchung wurde mit einem Zuschuss der Artenschutzkommission der Weltnaturschutzunion IUCN gefördert.",
+    "Gewachsen ist vor allem der Nachwuchs: Die Zahl erwachsener Weibchen stieg von 364 auf 1.050, die der Jungtiere von 67 auf 236. Die Teams zählten an neun Orten, die schon 2008 untersucht worden waren, an sechs aufeinanderfolgenden Tagen – zu Fuß und zu Pferd, im dichten Wald anhand von Kotspuren.",
+    "Als wichtigen Grund nennt der Bericht, dass im Kerngebiet von Gaysay 2025 kein Weidevieh mehr anzutreffen war, während 2008 noch überall Rinder und Schafe grasten. Der Nationalpark beherbergt schätzungsweise zwei Drittel des weltweiten Bestands.",
+    "Die Forscher betonen, dass die Zahlen nur für das Gaysay-Gebiet gelten und nicht für die ganze Art. Die Ergebnisse seien aber eine hoffnungsvolle Botschaft – vorausgesetzt, Schutz, Überwachung und die Arbeit vor Ort würden fortgesetzt."
+   ],
+   "quellen": [
+    [
+     "Karmactive",
+     "https://www.karmactive.com/mountain-nyala-population-recovery-bale-mountains-gaysay-185-percent-iucn/"
+    ]
+   ],
+   "berichterstattung": [
+    "karmactive.com"
+   ]
+  },
+  {
+   "id": "gut-03",
+   "rubrik": "gut",
+   "tags": [
+    "Gute Nachricht",
+    "Artenschutz",
+    "USA"
+   ],
+   "kicker": "Gute Nachrichten · Artenschutz",
+   "titel": "252 statt 232: Das seltene Mount-Graham-Rothörnchen in Arizona legt weiter zu",
+   "deck": "Knapp zehn Jahre nach einem verheerenden Waldbrand zählen Biologen wieder mehr Tiere – und volle Vorratslager.",
+   "text": [
+    "Eines der seltensten Säugetiere Nordamerikas erholt sich langsam. Auf dem Mount Graham im Südosten Arizonas leben nach der diesjährigen Herbstzählung schätzungsweise 252 Rothörnchen der Unterart Mount-Graham-Rothörnchen – 20 mehr als im Vorjahr, ein Plus von knapp neun Prozent. Das gab das Arizona Game and Fish Department am 7. Dezember bekannt; an der Zählung waren auch der Coronado National Forest und die US-Wildtierbehörde Fish and Wildlife Service beteiligt.",
+    "Gezählt werden nicht die Tiere selbst, sondern ihre aktiven Vorratslager: Jedes Hörnchen legt einen Haufen mit Zapfen an und verteidigt ihn. Die leitende Biologin Brittany Garza verwies auf die vielen frischen grünen Zapfen in den Lagern – ein Zeichen für ein gutes Nahrungsangebot in diesem Jahr.",
+    "Die Unterart steht seit 1987 unter dem Schutz des US-Artenschutzgesetzes. 2017 zerstörte das Frye-Feuer große Teile des Hochlagenwaldes, auf den die Tiere angewiesen sind, und ließ den Bestand auf einen gefährlich niedrigen Stand sinken.",
+    "Gesichert ist die Art damit noch nicht: Waldbrände, Insektenplagen, wärmere und trockenere Jahre sowie die Konkurrenz durch in den 1940er-Jahren eingeführte Abert-Hörnchen bleiben Gefahren. Der Trend der vergangenen Jahre zeigt aber nach oben."
+   ],
+   "quellen": [
+    [
+     "Nature World News",
+     "https://www.natureworldnews.com/articles/74314/20261208/endangered-mount-graham-red-squirrel-count-rises-252-20-last-year-arizona.htm"
+    ]
+   ],
+   "berichterstattung": [
+    "natureworldnews.com"
+   ]
+  },
+  {
+   "id": "gut-04",
+   "rubrik": "gut",
+   "tags": [
+    "Gute Nachricht",
+    "Naturschutz",
+    "Asien"
+   ],
+   "kicker": "Gute Nachrichten · Naturschutz",
+   "titel": "Sensoren im Garnelenteich: Hongkong macht alte Feuchtgebiete zum Schutz vor Sturmfluten fit",
+   "deck": "Im Naturschutzgebiet Mai Po rüstet der WWF traditionelle Gezeitenteiche mit elektrischen Schleusen und mehr als 100 Messfühlern aus.",
+   "text": [
+    "Im Nordwesten Hongkongs bekommen jahrhundertealte Garnelenteiche eine neue Aufgabe. Im 380 Hektar großen Naturschutzgebiet Mai Po, das die Umweltstiftung WWF-Hongkong seit 1983 betreut, werden die traditionellen Gezeitenteiche, auf Kantonesisch „Gei Wai“, mit elektrischen Schleusentoren, Sensoren und Wettervorhersagen verknüpft. So sollen sie bei Starkregen und Sturmfluten gezielt Wasser aufnehmen können, wie das Umweltportal Mongabay berichtet.",
+    "Seit Juli 2024 hat der WWF 17 seiner 21 Teiche mit intelligenten Schleusen ausgestattet und mehr als 100 vernetzte Messfühler installiert. Das Projekt soll 2029 abgeschlossen sein. Ein zweites Pilotprojekt läuft im benachbarten Feuchtgebiet Lut Chau, getragen von örtlichen Naturschützern, der Organisation The Nature Conservancy und einem Verband traditioneller Fischer.",
+    "Nach dem Supertaifun Ragasa im September 2025 nahmen die Teiche von Mai Po Sturmflutwasser auf; dem Bericht zufolge blieben dadurch mehr als 5.000 Häuser in der Umgebung verschont. Fachleute wie Elin Chan mahnen allerdings, die Teiche könnten den Hochwasserschutz nicht allein leisten.",
+    "Auch die Natur profitiert: Zwischen Mai und August werden die Teiche abgelassen, damit Zugvögel wie der seltene Schwarzgesichtlöffler und der Graureiher dort Nahrung finden. Mai Po macht ein Viertel des 1.500 Hektar großen Ramsar-Schutzgebiets Inner Deep Bay aus."
+   ],
+   "quellen": [
+    [
+     "Mongabay",
+     "https://news.mongabay.com/2026/12/hong-kong-turns-traditional-shrimp-ponds-into-smart-wetlands-to-curb-flooding/"
+    ]
+   ],
+   "berichterstattung": [
+    "mongabay.com"
+   ]
+  },
+  {
+   "id": "gut-05",
+   "rubrik": "gut",
+   "tags": [
+    "Gute Nachricht",
+    "Mitmenschlichkeit",
+    "Tierschutz"
+   ],
+   "kicker": "Gute Nachrichten · Mitmenschlichkeit",
+   "titel": "Mehr als 500 Tiere gerettet: In Karachi fährt ein Tierfutterhändler nachts als „Ein-Mann-Ambulanz“ durch die Stadt",
+   "deck": "Seit 2019 versorgt Syed Faisal verletzte Katzen, Hunde, Eulen und Schlangen – finanziert mit kleinen Spenden aus der Nachbarschaft.",
+   "text": [
+    "Tagsüber beliefert Syed Faisal im Karachier Viertel Scheme 33 Kunden mit Vogel- und Papageienfutter. Von 17 Uhr bis 5 Uhr morgens ist er mit seinem Motorrad unterwegs, um verletzte Tiere zu retten. Seine „One Man Ambulance“ hat nach seinen Angaben inzwischen mehr als 500 Tieren geholfen – streunenden Katzen und Hunden, aber auch Vögeln, Adlern, Eulen, Schlangen und Mungos. Das Umweltportal Mongabay hat ihn porträtiert.",
+    "Angefangen hat alles 2019, als Faisal für eine von einem Fahrzeug angefahrene Katze anhielt. Heute sammelt er zusätzlich übrig gebliebenes Essen aus Hochzeitssälen und Metzgereien, um hungrige Tiere zu füttern. Behandlung, Impfung und Kastration kosten je Tier etwa 5.000 bis 20.000 pakistanische Rupien, umgerechnet rund 18 bis 72 Dollar. Das Geld kommt aus kleinen Beiträgen von Nachbarn, manche Tierärzte gewähren Rabatt.",
+    "Einfach ist die Arbeit nicht: Mitunter verweigern ihm Hausverwaltungen den Zutritt zu Wohnanlagen. Faisal wünscht sich deshalb mehr Hilfe von der Stadt: eine Tierarztpraxis in jedem Viertel, saubere Futterplätze und einen gemeinsamen Käfig, in dem verletzte Tiere sicher warten können, bis Helfer eintreffen."
+   ],
+   "quellen": [
+    [
+     "Mongabay",
+     "https://news.mongabay.com/2026/12/how-a-one-man-motorcycle-ambulance-helps-save-karachi-wildlife-strays-interview-with-syed-faisal/"
+    ]
+   ],
+   "berichterstattung": [
+    "mongabay.com"
+   ]
+  },
+  {
+   "id": "gut-06",
+   "rubrik": "gut",
+   "tags": [
+    "Gute Nachricht",
+    "Artenschutz",
+    "Europa"
+   ],
+   "kicker": "Gute Nachrichten · Artenschutz",
+   "titel": "Neun Prozent Wachstum im Jahr: Finnlands Seeadler sind zurück – an der Ostsee wie in Lappland",
+   "deck": "Eine Auswertung von mehr als 50 Jahren Beobachtungsdaten zeigt, wie sich der einst seltene Greifvogel erholt hat.",
+   "text": [
+    "Der Seeadler, einst wegen Verfolgung und Umweltgiften in Europa selten geworden, hat sich in Finnland eindrucksvoll erholt. Forscher der Universitäten Turku und Helsinki sowie der Schweizerischen Vogelwarte haben dafür Daten aus mehr als 50 Jahren ausgewertet – von der finnischen Ostseeküste und aus Lappland. Die Studie erschien in der Fachzeitschrift „Oikos“.",
+    "Grundlage waren Angaben zu 2.468 Nestern in fast 1.000 Revieren sowie die Lebensgeschichten von 7.179 einzelnen Vögeln, die über Beringung, Wiederfunde und genetische Bestimmung verfolgt wurden. Das Ergebnis: Beide Bestände wuchsen über die Jahrzehnte um rund neun Prozent pro Jahr.",
+    "Bemerkenswert ist, dass sich beide Populationen in sehr unterschiedlichen Lebensräumen ähnlich schnell erholten, auch wenn sich ihre Zusammensetzung unterscheidet. Die langen Datenreihen zeigen, wie weit sich eine Art zurückkämpfen kann, die einst durch Verfolgung und Verschmutzung an den Rand gedrängt worden war."
+   ],
+   "quellen": [
+    [
+     "Human Progress (nach Universität Turku)",
+     "https://humanprogress.org/finlands-white-tailed-eagle-populations-have-grown/"
+    ]
+   ],
+   "berichterstattung": [
+    "humanprogress.org"
+   ]
+  },
+  {
+   "id": "gut-07",
+   "rubrik": "gut",
+   "tags": [
+    "Gute Nachricht",
+    "Medizin",
+    "Estland"
+   ],
+   "kicker": "Gute Nachrichten · Medizin",
+   "titel": "Krebstherapie aus eigener Herstellung: Estland erlaubt erstmals eine im Land produzierte CAR-T-Zelltherapie",
+   "deck": "Rund 20 Patientinnen und Patienten mit Blutkrebs im Jahr könnten profitieren, die ersten schon im Januar.",
+   "text": [
+    "Die estnische Arzneimittelbehörde hat eine im eigenen Land hergestellte CAR-T-Zelltherapie gegen Blutkrebs zugelassen. Sie erteilte eine sogenannte Krankenhausausnahme für eine Therapie, die sich gegen das Merkmal CD19 auf Krebszellen richtet. Das berichtete der estnische Rundfunk ERR am 10. Dezember.",
+    "Bei einer CAR-T-Therapie werden Abwehrzellen des Patienten im Labor so verändert, dass sie Krebszellen erkennen und angreifen; danach bekommt der Patient die Zellen zurück. Die estnische Therapie ist für Menschen gedacht, deren Blutkrebs auf herkömmliche Behandlungen nicht anspricht – nach den Angaben etwa 20 Patientinnen und Patienten im Jahr.",
+    "Die ersten von ihnen könnten bereits im Januar behandelt werden. Für ein kleines Land ist eine eigene Herstellung ein bemerkenswerter Schritt, denn solche Zelltherapien sind aufwendig und werden sonst meist von großen Pharmakonzernen im Ausland produziert."
+   ],
+   "quellen": [
+    [
+     "EU Agenda (nach ERR News)",
+     "https://euagenda.eu/news/955184"
+    ]
+   ],
+   "berichterstattung": [
+    "euagenda.eu"
+   ]
+  },
+  {
+   "id": "gut-08",
+   "rubrik": "gut",
+   "tags": [
+    "Gute Nachricht",
+    "Umwelt",
+    "Indonesien"
+   ],
+   "kicker": "Gute Nachrichten · Umwelt",
+   "titel": "Erstmals haften Konzerne für den Rauch: Indonesiens Oberstes Gericht gibt elf Anwohnern recht – drei Zellstofffirmen müssen Torfmoore schützen",
+   "deck": "Die Bewohner Süd-Sumatras hatten gemeinsam mit Greenpeace gegen Lieferanten von Asia Pulp & Paper geklagt.",
+   "text": [
+    "Indonesiens Oberstes Gericht hat am 9. Dezember der Revision von elf Anwohnern aus der Provinz Süd-Sumatra und Greenpeace Indonesien teilweise stattgegeben. Drei Zellstoffunternehmen, langjährige Lieferanten des Papierkonzerns Asia Pulp & Paper (APP), müssen die Torfmoore in ihren Konzessionsgebieten schützen und wiederherstellen. Das Gericht sah sie in der verschuldensunabhängigen Haftung für Umweltschäden durch Brände und für ihren Beitrag zum Rauchsmog, berichtet das Umweltportal Mongabay.",
+    "Die Firmen müssen eigene Torfmoor-Richtlinien festlegen, die Entwässerung von Torfböden aussetzen, die Funktion der Moore wiederherstellen und Umweltgruppen die Kontrolle erlauben. Laut der Klage brannten in den drei Konzessionen von 2015 bis 2020 rund 254.787 Hektar. Ein Gericht in Palembang hatte die Klage 2025 noch für unzulässig erklärt; das Oberste Gericht hob diese Entscheidung auf.",
+    "Greenpeace und die Anwälte der Kläger sprechen vom ersten Fall in Indonesien, in dem Anwohner Unternehmen erfolgreich nach dem Prinzip der Gefährdungshaftung wegen Rauchsmogs verklagt haben. Über Entschädigungen ist noch nicht entschieden, das vollständige Urteil liegt noch nicht vor. APP erklärt, die meisten Brände hätten außerhalb der Konzessionen begonnen."
+   ],
+   "quellen": [
+    [
+     "Mongabay",
+     "https://news.mongabay.com/2026/12/indonesian-residents-win-landmark-supreme-court-ruling-over-haze-causing-fires/"
+    ]
+   ],
+   "berichterstattung": [
+    "mongabay.com"
+   ]
+  },
+  {
+   "id": "gut-09",
+   "rubrik": "gut",
+   "tags": [
+    "Gute Nachricht",
+    "Artenschutz",
+    "Costa Rica"
+   ],
+   "kicker": "Gute Nachrichten · Artenschutz",
+   "titel": "Rund 1.500 Tiere und wachsend: Costa Ricas Tapire wandern wieder durch einen Korridor, in dem sie 1999 als verschwunden galten",
+   "deck": "Eine Studie zeigt, dass die meisten befragten Anwohner die bedrohten Tiere gern auf ihrem Land sehen.",
+   "text": [
+    "Der bedrohte Mittelamerikanische Tapir findet im Nordwesten Costa Ricas wieder seinen Weg zwischen zwei Nationalparks. Der biologische Korridor Tenorio–Miravalles verbindet den Nationalpark am Vulkan Tenorio mit dem Nationalpark Miravalles Jorge Manuel Dengo; 1999 galt er als frei von Tapiren. Eine im Fachblatt „Oryx“ veröffentlichte Studie der Ökologin Sofía Pastor-Parajeles zeigt nun, dass die Tiere den Korridor nutzen – und dass die Menschen dort dabei eine Schlüsselrolle spielen.",
+    "Das Team befragte 31 Landwirte, Viehzüchter und Beschäftigte im Tourismus. 28 von ihnen reagierten positiv darauf, dass Tapire ihr Land durchqueren; Anbieter von Ökotourismus sehen in den Tieren sogar ein Geschäft. Ackerbauern wünschen sich wegen Ernteschäden bessere Entschädigungen und geförderte Zäune. „Die meisten nehmen an, dass Menschen Barrieren sind, aber sie können auch Helfer sein“, sagte Pastor-Parajeles laut Mongabay.",
+    "Costa Rica ist nach dem Bericht das einzige Land, in dem der Tapirbestand wächst, auf etwa 1.500 Tiere. Das Land hat 44 biologische Korridore, die rund ein Drittel seiner Fläche abdecken, und mehr als 160 Schutzgebiete. Auch in der Nachbarschaft geht es voran: Belize hat im November rund 1.400 Hektar bereitgestellt, um seinen Maya-Wald-Korridor zu schließen."
+   ],
+   "quellen": [
+    [
+     "Mongabay",
+     "https://news.mongabay.com/2026/12/costa-rican-wildlife-corridor-provides-safe-passage-for-tapirs/"
+    ],
+    [
+     "Oryx (Studie)",
+     "https://www.cambridge.org/core/journals/oryx/article/matrix-resistance-and-the-acceptance-of-wildlife-corridor-connectivity-and-humantapir-interactions/8A7A841982013B00015B613C4992F100"
+    ]
+   ],
+   "berichterstattung": [
+    "mongabay.com"
+   ]
+  },
+  {
+   "id": "gut-10",
+   "rubrik": "gut",
+   "tags": [
+    "Gute Nachricht",
+    "Artenschutz",
+    "USA"
+   ],
+   "kicker": "Gute Nachrichten · Artenschutz",
+   "titel": "Mehr als 700 Stimmen für weniger als 300 Tiere: In Kansas wird eine Stromtrasse um das Revier der Schwarzfußiltisse herumgeführt",
+   "deck": "Die geplante Leitung hätte das einzige Auswilderungsgebiet des Bundesstaats durchschnitten.",
+   "text": [
+    "Eine rund 290 Kilometer (180 Meilen) lange Stromleitung in Kansas wird umgeplant, um einen der seltensten Säuger Nordamerikas zu schützen. Die Regulierungsbehörde Kansas Corporate Commission und der Versorger Sunflower Electric haben eine neue Trasse angekündigt, die die Butte Creek Ranches umgeht. Vorausgegangen war Druck der Naturschutzorganisation Defenders of Wildlife und von mehr als 700 Menschen aus Kansas und anderen Regionen, berichtet das Portal Good Good Good.",
+    "Die Ranches sind das einzige Wiederansiedlungsgebiet für Schwarzfußiltisse in Kansas und zählen zu den fünf wichtigsten Standorten des staatlichen Rettungsprogramms. Auf rund 6.640 Acres leben dort zahlreiche Präriehundkolonien, von denen die Iltisse abhängen: Sie nutzen deren Baue und jagen die Präriehunde. Bau und Zufahrtswege der ursprünglich geplanten Leitung hätten diese Kolonien beschädigen können.",
+    "In freier Wildbahn leben weniger als 300 Schwarzfußiltisse, etwa 10 Prozent davon auf den Butte-Creek-Ranches. 2027 dienen die privaten Flächen seit 20 Jahren als Rückzugsort für die Art – ein Jubiläum, das nun nicht von Baggern überschattet wird."
+   ],
+   "quellen": [
+    [
+     "Good Good Good",
+     "https://www.goodgoodgood.co/articles/endangered-species-kansas-black-footed-ferrets"
+    ]
+   ],
+   "berichterstattung": [
+    "goodgoodgood.co"
+   ]
+  },
+  {
+   "id": "muc-01",
+   "rubrik": "muenchen",
+   "tags": [
+    "München",
+    "Konzerte",
+    "Karten",
+    "Backstage"
+   ],
+   "kicker": "München · Konzerte · Backstage",
+   "titel": "Emil Bulls feiern 30 Jahre mit zwei Heimspielen im Backstage – Vorverkauf startet heute um 12 Uhr",
+   "deck": "Die Münchner Band beendet ihre Jubiläumstour am 17. und 18. Dezember 2027 im Backstage Werk; zur selben Zeit gehen auch die Grailknights in den Verkauf.",
+   "text": [
+    "Die Münchner Alternative-Metal-Band Emil Bulls geht 2027 zu ihrem 30-jährigen Bestehen auf große Tour. Die „Thirty Years Anniversary Tour 2027“ umfasst 17 Konzerte und endet dort, wo die Band zu Hause ist: mit zwei Abenden im Backstage Werk am 17. und 18. Dezember 2027. Der exklusive Vorverkauf beginnt am heutigen Freitag, 18. Dezember, um 12 Uhr bei Eventim, wie der Veranstalter Concertvisions mitteilt.",
+    "Die Emil Bulls wurden 1995 in Hohenschäftlarn südlich von München gegründet; Frontmann Christoph von Freydorf ist seit den Anfängen dabei. Bekannt wurde die Band mit dem Album „Angel Delivery Service“ (2001), auf dem eine Metal-Version von a-has „Take On Me“ steht. Es folgten unter anderem „The Black Path“, „Oceanic“ und „Sacrifice to Venus“; das jüngste Studioalbum „Love Will Fix It“ erreichte 2024 Platz drei der deutschen Albumcharts.",
+    "Einheitliche Ticketpreise gibt es laut einem Bericht von ms-aktuell noch nicht. Für das Konzert in Wiesbaden werden 47,60 Euro im Vorverkauf und 50 Euro an der Abendkasse genannt; Münchner Preise stehen in den Quellen nicht. Ein Termin für einen allgemeinen Vorverkauf nach der exklusiven Phase ist ebenfalls nicht genannt.",
+    "Ebenfalls heute um 12 Uhr startet bei Eventim der exklusive Vorverkauf für die Grailknights, die ihr 25-jähriges Bestehen mit einer Deutschland-Tour im Oktober 2027 feiern. In München spielt die Band am Donnerstag, 28. Oktober 2027, im Backstage. Der allgemeine Vorverkauf folgt laut Medienkonverter am Montag, 21. Dezember, ebenfalls mittags. Preise sind noch nicht veröffentlicht."
+   ],
+   "karten": {
+    "vorverkauf": "exklusiv ab Fr, 18.12.2026, 12 Uhr (Eventim)",
+    "termin": "Fr, 17.12. und Sa, 18.12.2027",
+    "ort": "Backstage Werk",
+    "preise": "für München noch nicht genannt (Wiesbaden: 47,60 € im VVK)",
+    "stelle": "Eventim",
+    "link": "https://www.concertvisions.net/emil-bulls-jubilaeumstour-2027/"
+   },
+   "quellen": [
+    [
+     "Concertvisions",
+     "https://www.concertvisions.net/emil-bulls-jubilaeumstour-2027/"
+    ],
+    [
+     "ms-aktuell",
+     "https://ms-aktuell.de/welt/emil-bulls-jubilaeumstour-17-12-2026/"
+    ],
+    [
+     "Medienkonverter",
+     "https://www.medienkonverter.de/artikel/grailknights-feiern-25-jahre-mit-deutschland-tour-im-oktober-2027"
+    ]
+   ],
+   "berichterstattung": [
+    "concertvisions.net",
+    "ms-aktuell.de",
+    "medienkonverter.de"
+   ]
+  },
+  {
+   "id": "muc-02",
+   "rubrik": "muenchen",
+   "tags": [
+    "München",
+    "Konzerte",
+    "Karten",
+    "Tollwood"
+   ],
+   "kicker": "München · Konzerte · Tollwood",
+   "titel": "Tollwood-Sommer 2027 steht: John Fogerty komplettiert 32 Konzerte – Wanda und Dieter Thomas Kuhn ausverkauft",
+   "deck": "Ein halbes Jahr vor dem ersten Abend ist das Programm der Musik-Arena fertig; laut Tollwood sind fünf Konzerte schon ausverkauft, für weitere gibt es nur Restkarten.",
+   "text": [
+    "Das Tollwood-Sommerfestival hat sein Konzertprogramm für 2027 komplett: Mit Louis Tomlinson und John Fogerty stehen alle 32 Konzerte der Musik-Arena im Olympiapark Süd fest, wie das Festival am 16. Dezember mitteilte. Fogerty, Sänger, Gitarrist und Songschreiber von Creedence Clearwater Revival, spielt am Dienstag, 6. Juli 2027, um 19 Uhr (Einlass 18 Uhr). 2025 hatte er auf „Legacy: The Creedence Clearwater Revival Years“ 20 CCR-Songs mit seiner Familienband neu eingespielt. Das Konzert ist unbestuhlt, hinten gibt es begrenzt Sitzplätze; Zutritt ab sechs Jahren.",
+    "Eröffnet wird die Musik-Arena am 18. Juni von Alice Cooper. Zu den weiteren Namen gehören Jack Johnson (23. Juni), Simply Red (27. Juni), Queens of the Stone Age (28. Juni), Mark Forster (29. Juni), Angus & Julia Stone (30. Juni), Social Distortion mit The Pogues (8. Juli), Sarah Connor (9. Juli), The Wailers & Gentleman (11. Juli), Joe Bonamassa (12. Juli) und Amy Macdonald (13. Juli). Den Schluss macht am 18. Juli Dieter Thomas Kuhn mit seiner Abschiedstour.",
+    "Die Nachfrage ist hoch: Laut Tollwood sind fünf Konzerte bereits ausverkauft, für weitere gibt es nur noch Restkarten. Die Abendzeitung nennt Wanda am 16. Juli als ausverkauft, die Band spielt deshalb am 15. Juli ein Zusatzkonzert. Auch Dieter Thomas Kuhn war nach dem Vorverkaufsstart im Oktober schon am nächsten Tag ausverkauft.",
+    "Karten gibt es online bei München Ticket, an den bekannten Vorverkaufsstellen und über die Tollwood-Hotline 089/38 38 50 0; der Versand ist kostenlos. Das Festival wirbt ausdrücklich mit Konzertkarten als Weihnachtsgeschenk. Preise für das Fogerty-Konzert nennen die Quellen nicht."
+   ],
+   "karten": {
+    "vorverkauf": "läuft; fünf Konzerte ausverkauft (u. a. Wanda 16.7., Dieter Thomas Kuhn)",
+    "termin": "18.6.–18.7.2027; John Fogerty Di, 6.7.2027, 19 Uhr",
+    "ort": "Tollwood Musik-Arena, Olympiapark Süd",
+    "stelle": "München Ticket, Tollwood-Hotline 089/38 38 50 0, Eventim",
+    "link": "https://www.tollwood.de/2026/12/louis-tomlinson-und-john-fogerty-neu-dabei/"
+   },
+   "quellen": [
+    [
+     "Tollwood",
+     "https://www.tollwood.de/2026/12/louis-tomlinson-und-john-fogerty-neu-dabei/"
+    ],
+    [
+     "Abendzeitung",
+     "https://www.abendzeitung-muenchen.de/kultur/musik/tollwood-2027-mark-forster-und-ein-ganz-besonderer-abschied-in-muenchen-art-1164922"
+    ],
+    [
+     "IN München",
+     "https://www.in-muenchen.de/events/john-fogerty-tollwood-sommerfestival-2027.html"
+    ]
+   ],
+   "berichterstattung": [
+    "tollwood.de",
+    "abendzeitung-muenchen.de",
+    "in-muenchen.de",
+    "t-online.de",
+    "festivalpilot.app"
+   ]
+  },
+  {
+   "id": "muc-03",
+   "rubrik": "muenchen",
+   "tags": [
+    "München",
+    "Basketball",
+    "Karten",
+    "SAP Garden"
+   ],
+   "kicker": "München · Sport · Basketball",
+   "titel": "Pokal-Final-Four im SAP Garden: Bayern trifft auf Chemnitz, Alba auf Frankfurt – Tageskarten jetzt im Verkauf",
+   "deck": "Das Turnier um den Deutschen Basketball-Pokal steigt am 20. und 21. Februar 2027; das Wochenendpaket ist 20 Prozent günstiger als zwei Tageskarten.",
+   "text": [
+    "Das Teilnehmerfeld für das NETTO FINAL FOUR 2027 steht: Neben Gastgeber FC Bayern Basketball spielen die Skyliners Frankfurt, Alba Berlin und die Niners Chemnitz am 20. und 21. Februar im SAP Garden um den Deutschen Basketball-Pokal. Bayern und Frankfurt hatten sich am 12. Dezember qualifiziert, am Tag danach gewann Alba 121:112 in Hagen und Chemnitz 97:62 in Vechta.",
+    "Direkt nach dem Viertelfinale wurden die Halbfinals ausgelost: Frankfurt trifft auf Alba, der FC Bayern auf Chemnitz. Beide Halbfinals finden am Samstag statt, das Finale am Sonntag. Anwurfzeiten sind noch nicht veröffentlicht.",
+    "Karten verkauft FC Bayern Basketball über seinen Ticketshop. Zum Verkaufsstart gab es nur Wochenendtickets zum Frühbucherpreis, die Preise sollten nach Achtel- und Viertelfinale angepasst werden. Jetzt gibt es Tageskarten für Samstag oder Sonntag; das Wochenendpaket für alle drei Spiele kostet laut SAP Garden 20 Prozent weniger als die beiden Tageskarten einzeln. Konkrete Kategoriepreise nennen die Quellen nicht.",
+    "Ermäßigt sind Karten um 15 Prozent für Schüler, Jugendliche von 14 bis 17 Jahren, Auszubildende und Studierende, um 25 Prozent für Schwerbehinderte, Senioren ab 65 und Kinder bis 13 Jahre. Ein Kontingent für die Fans der vier Klubs soll nach Feststehen des Teilnehmerfelds folgen; die Fanblöcke werden zusammen mit den Ticketpreisen bekanntgegeben."
+   ],
+   "karten": {
+    "vorverkauf": "läuft; Kontingente für Fans der vier Klubs folgen",
+    "termin": "Sa, 20.2. (Halbfinals) und So, 21.2.2027 (Finale)",
+    "ort": "SAP Garden",
+    "preise": "Tageskarten; Wochenendpaket 20 % günstiger; Ermäßigung 15–25 %",
+    "stelle": "Ticketshop FC Bayern Basketball",
+    "link": "https://fcbayern.com/basketball/de/tickets/faq-final-four-2027"
+   },
+   "quellen": [
+    [
+     "SAP Garden",
+     "https://www.sapgarden.com/en/news/netto-final-four-2027-im-sap-garden-teilnehmerfeld-steht-fest"
+    ],
+    [
+     "FC Bayern Basketball",
+     "https://fcbayern.com/basketball/de/tickets/faq-final-four-2027"
+    ],
+    [
+     "Rhein-Neckar-Zeitung",
+     "https://www.rnz.de/sport/basketball_artikel,-Basketball-Berlin-und-Chemnitz-komplettieren-Pokal-Halbfinale-_arid,2510479.html"
+    ]
+   ],
+   "berichterstattung": [
+    "sapgarden.com",
+    "fcbayern.com",
+    "rnz.de",
+    "lz.de",
+    "rhein-zeitung.de",
+    "volksstimme.de"
+   ]
+  },
+  {
+   "id": "muc-04",
+   "rubrik": "muenchen",
+   "tags": [
+    "München",
+    "Feste",
+    "Karten",
+    "Fasching"
+   ],
+   "kicker": "München · Feste · Fasching",
+   "titel": "Fasching 2027: Am 5. Januar übernehmen die Narren – die Bälle im Deutschen Theater und im Bayerischen Hof sind buchbar",
+   "deck": "Die kurze Saison bis zum Aschermittwoch am 10. Februar beginnt mit der Inthronisation am Marienplatz; die Ballnächte starten am 15. Januar.",
+   "text": [
+    "Die Faschingssaison 2027 ist kurz: Rosenmontag fällt auf den 8. Februar, Aschermittwoch auf den 10. Februar. Offiziell beginnt die Narrenzeit am Dienstag, 5. Januar, um 11 Uhr mit der Inthronisation des Prinzenpaars Tobias I. und Julia II. auf dem Marienplatz; der Eintritt ist frei. Kostenlos sind auch der Faschingszug der Damischen Ritter am 31. Januar um 13.13 Uhr durch die Altstadt, „München narrisch“ vom 7. bis 9. Februar am Marienplatz und am Stachus sowie der Tanz der Marktweiber am Faschingsdienstag um 11 Uhr auf dem Viktualienmarkt.",
+    "Für die Ballnächte braucht es Karten. Im Ballsaal des Deutschen Theaters laufen der Oide Wiesn Bürgerball (15. Januar), der Große Narrhalla-Ball (16. Januar), der Ball der Sterne (28. Januar), der Ball der Nationen (29. Januar), die Gala-Nacht des deutschen Fußballs (30. Januar) und „ball total“ (5. Februar). Beim Narrhalla-Ball wird das Prinzenpaar mit dem Prinzenwalzer vorgestellt und der Karl-Valentin-Orden verliehen. Beim Ball der Sterne spielen die Münchner Symphoniker ein eigenes Konzertprogramm, zum Tanz das Orchester Hugo Strasser; Dresscode ist festliche Abendgarderobe. Bei „ball total“ ist im Parkett ein Drei-Gang-Menü im Preis enthalten.",
+    "Im Hotel Bayerischer Hof stehen der Pumuckl-Familienball (17. Januar), der Magnolienball (29. Januar), der Medizinerball (5. Februar) und am Faschingssamstag, 6. Februar, die Narrhalla-Party „Monaco Nights“ unter dem Motto „Fasching x Disco“ an (ab 16 Jahren, Kostüm erwünscht, Saalkarten auch an der Abendkasse ab 19 Uhr).",
+    "Karten für die Bälle im Deutschen Theater gibt es über München Ticket, für „Monaco Nights“ auch bei Eventim. Preise nennen die Veranstaltungsseiten nicht; beim Ball der Sterne wird empfohlen, das Menü vorab im Onlineshop zu bestellen."
+   ],
+   "karten": {
+    "vorverkauf": "läuft",
+    "termin": "Bälle vom 15.1. bis 6.2.2027; Inthronisation Di, 5.1.2027, 11 Uhr (frei)",
+    "ort": "Deutsches Theater (Ballsaal), Hotel Bayerischer Hof",
+    "stelle": "München Ticket; Monaco Nights auch Eventim und Abendkasse",
+    "link": "https://www.muenchen.de/veranstaltungen/fasching-in-muenchen"
+   },
+   "quellen": [
+    [
+     "muenchen.de",
+     "https://www.muenchen.de/veranstaltungen/fasching-in-muenchen"
+    ],
+    [
+     "IN München: Großer Narrhalla-Ball",
+     "https://www.in-muenchen.de/?p=1117347"
+    ],
+    [
+     "IN München: Ball der Sterne",
+     "https://www.in-muenchen.de/events/ball-der-sterne-deutsches-theater-ballsaal.html"
+    ]
+   ],
+   "berichterstattung": [
+    "muenchen.de",
+    "in-muenchen.de",
+    "abendzeitung-muenchen.de",
+    "munich.travel",
+    "rausgegangen.de"
+   ]
+  },
+  {
+   "id": "muc-05",
+   "rubrik": "muenchen",
+   "tags": [
+    "München",
+    "Klassik",
+    "Karten",
+    "Neujahr"
+   ],
+   "kicker": "München · Klassik · Neujahr",
+   "titel": "Walzer zum Jahresstart: Neujahrskonzerte im Cuvilliés-Theater, Prinzregententheater und Herkulessaal ab 39,60 Euro",
+   "deck": "Vom Neujahrstag bis zum 17. Januar spielen Münchner Ensembles Strauß, Suppè und Vivaldi; für einige Termine gibt es noch Karten.",
+   "text": [
+    "Wer das neue Jahr mit Walzern beginnen will, hat in München mehrere Möglichkeiten. Am Neujahrstag spielen die Residenz-Solisten zusammen mit Mitgliedern der Münchner Philharmoniker und des BR-Symphonieorchesters zweimal im Cuvilliés-Theater, um 16.30 und um 20 Uhr. Auf dem Programm stehen ausgewählte Meisterwerke der Klassik; Karten verkaufen München Ticket und Eventim, Preise nennt die Veranstaltungsseite nicht.",
+    "Die Münchner Symphoniker laden am Samstag, 2. Januar, und Sonntag, 3. Januar, jeweils um 11 Uhr ins Prinzregententheater. Unter der Leitung von Daniel Spaw erklingen Walzer und Polkas der Strauß-Dynastie, darunter die Neue Pizzicato-Polka und „Unter Donner und Blitz“, dazu Werke von Franz von Suppè, Carl Michael Ziehrer und Edward Elgars „Bavarian Dances“. Karten gibt es bei München Ticket ab 56,70 Euro.",
+    "Ebenfalls am 2. Januar, um 19.30 Uhr, gastiert das Dresdner Residenz Orchester mit „Festlicher Auftakt 2027“ im Herkulessaal der Residenz; Karten bei Eventim ab 57,90 Euro.",
+    "Günstiger ist die Münchner Neujahrs-Matinée am Sonntag, 17. Januar, um 11 Uhr im Herkulessaal: Die Kammerphilharmonie dacapo unter Franz Schottky kombiniert Vivaldis „Vier Jahreszeiten“ mit Alexander Kuralionok am Akkordeon und Strauss-Werken bis zum Kaiserwalzer. Karten kosten ab 39,60 Euro, für alle unter 25 in allen Kategorien 16,50 Euro; verkauft wird über Reservix."
+   ],
+   "karten": {
+    "vorverkauf": "läuft",
+    "termin": "Fr, 1.1. (16.30/20 Uhr); Sa/So, 2./3.1. (11 Uhr); Sa, 2.1. (19.30 Uhr); So, 17.1.2027 (11 Uhr)",
+    "ort": "Cuvilliés-Theater, Prinzregententheater, Herkulessaal",
+    "preise": "ab 39,60 € (Matinée, U25 16,50 €); Symphoniker ab 56,70 €; Dresdner ab 57,90 €",
+    "stelle": "München Ticket, Eventim, Reservix",
+    "link": "https://www.in-muenchen.de/events/neujahrskonzert-der-munchner-symphoniker.html"
+   },
+   "quellen": [
+    [
+     "IN München: Symphoniker",
+     "https://www.in-muenchen.de/events/neujahrskonzert-der-munchner-symphoniker.html"
+    ],
+    [
+     "IN München: Cuvilliés-Theater",
+     "https://www.in-muenchen.de/events/festkonzerte-im-cuvillies-theater-neujahrskonzert-i.html"
+    ],
+    [
+     "München Ticket/MVP: Neujahrs-Matinée",
+     "https://www.mvp.de/muenchen/veranstaltungen/muenchner-neujahrs-matinee-residenz-herkulessaal-muenchen/"
+    ]
+   ],
+   "berichterstattung": [
+    "in-muenchen.de",
+    "mvp.de",
+    "regioactive.de",
+    "muenchenevent.de"
+   ]
+  }
+ ],
+ "vortrag": {
+  "id": "vortrag",
+  "fachgebiet": "Medizin",
+  "tags": [
+   "Vortrag",
+   "Medizin"
+  ],
+  "titel": "Die Heizung dreht sich selbst hoch: Warum bekommen wir Fieber?",
+  "einstieg": "Wer mit Fieber im Bett liegt und trotz 39 Grad vor Kälte zittert, erlebt keinen Fehler des Körpers, sondern einen genau gesteuerten Plan.",
+  "text": [
+   "Normalerweise hält unser Körper seine Kerntemperatur erstaunlich konstant bei rund 37 Grad, mit kleinen Schwankungen über den Tag: Am frühen Morgen ist sie am niedrigsten, am späten Nachmittag am höchsten. Zuständig dafür ist der Hypothalamus, eine kleine Steuerzentrale im Zwischenhirn. Er arbeitet wie ein Thermostat: Er vergleicht ständig die gemessene Temperatur mit einem Sollwert und gleicht Abweichungen aus. Fieber bedeutet nun nicht, dass dieser Thermostat versagt, sondern dass er bewusst höher gestellt wird. Bei Erwachsenen spricht man meist ab 38 Grad von Fieber.",
+   "Den Anstoß geben in der Regel Krankheitserreger. Bestandteile von Bakterien oder Viren, sogenannte äußere Pyrogene, alarmieren Abwehrzellen wie Makrophagen. Diese schütten Botenstoffe aus, etwa die Interleukine 1 und 6 sowie den Tumornekrosefaktor – die inneren Pyrogene. Sie sorgen dafür, dass an den Blutgefäßen des Gehirns vermehrt Prostaglandin E2 entsteht. Dieser Stoff wirkt auf Nervenzellen im Hypothalamus und verstellt den Sollwert nach oben.",
+   "Jetzt fühlt sich der Körper zu kalt an, obwohl er normal warm ist – so wie ein Zimmer kühl wirkt, wenn man die Heizung von 20 auf 25 Grad dreht. Also wird Wärme gespart und erzeugt: Die Blutgefäße in der Haut ziehen sich zusammen, Hände und Füße werden kalt, und die Muskeln zittern, bis hin zum Schüttelfrost. Ist die neue Zieltemperatur erreicht, hört das Frieren auf. Sinkt der Sollwert wieder, etwa weil die Infektion abklingt oder ein fiebersenkendes Mittel wirkt, kehrt sich alles um: Die Haut wird gut durchblutet, man schwitzt und gibt Wärme ab.",
+   "Warum leistet sich der Körper diesen Aufwand? Fieber gilt als Schutzreaktion: Stoffwechsel und Immunabwehr laufen schneller, und manche Erreger vermehren sich bei höherer Temperatur schlechter. Experimente deuten darauf hin, dass Fieber hilft, Infektionen zu überstehen. Billig ist das nicht: Pro Grad über 37 steigt der Grundumsatz um etwa zehn bis zwölf Prozent, was für Menschen mit schwachem Herzen oder kranker Lunge belastend sein kann. Fiebersenkende Mittel wie Paracetamol oder Ibuprofen hemmen ein Enzym, das für die Bildung der Prostaglandine nötig ist, und stellen den Thermostat so wieder herunter.",
+   "Wichtig ist der Unterschied zur Überhitzung, etwa beim Hitzschlag: Dort ist der Sollwert normal, der Körper wird aber mit der Wärme nicht fertig, und Fiebermittel helfen nicht. Gefährlich wird Fieber selbst meist erst ab etwa 41 Grad. Wie viel der Nutzen beim Menschen genau ausmacht, ist noch nicht abschließend geklärt; vieles stammt aus Experimenten. Fachleute raten deshalb, Fieber nicht um jeden Preis zu senken, sondern dann, wenn es stark belastet – und bei Säuglingen oder Warnzeichen ärztlichen Rat einzuholen."
+  ],
+  "merksaetze": [
+   "Bei Fieber verstellt das Gehirn seinen Temperatur-Sollwert bewusst nach oben – wie bei einem Thermostat.",
+   "Schüttelfrost heizt den Körper auf den neuen Sollwert hoch, Schwitzen kühlt ihn danach wieder ab.",
+   "Fieber unterstützt die Abwehr, kostet aber Energie: pro Grad etwa zehn bis zwölf Prozent mehr Grundumsatz."
+  ],
+  "begriffe": [
+   [
+    "Hypothalamus",
+    "Steuerzentrale im Zwischenhirn, die unter anderem die Körpertemperatur regelt"
+   ],
+   [
+    "Pyrogene",
+    "fiebererzeugende Stoffe: von Erregern stammende (äußere) und vom Immunsystem gebildete Botenstoffe (innere)"
+   ],
+   [
+    "Prostaglandin E2",
+    "Gewebshormon, das im Gehirn den Temperatur-Sollwert anhebt; Fiebermittel bremsen seine Bildung"
+   ],
+   [
+    "Hyperthermie",
+    "Überwärmung ohne verstellten Sollwert, etwa beim Hitzschlag; Fiebermittel wirken hier nicht"
+   ]
+  ],
+  "quellen": [
+   [
+    "MSD Manual: Fieber",
+    "https://www.msdmanuals.com/de/profi/infektionskrankheiten/biologie-der-infektionskrankheiten/fieber"
+   ],
+   [
+    "DocCheck Flexikon: Fieber",
+    "https://flexikon.doccheck.com/de/Fieber"
+   ],
+   [
+    "gesundheitsinformation.de (IQWiG): Fieber bei Kindern",
+    "https://gesundheitsinformation.de/pdf/fieber-bei-kindern/gi-faltblatt-fieber.pdf"
+   ]
+  ]
+ },
+ "feuilleton": [
+  {
+   "id": "feuil-weisheit",
+   "art": "weisheit",
+   "tags": [
+    "Weisheit"
+   ],
+   "kicker": "Weisheit des Tages",
+   "titel": "Die Dosis macht das Gift",
+   "zitat": "„Alle Ding’ sind Gift, und nichts ohn’ Gift; allein die Dosis macht, dass ein Ding kein Gift ist.“",
+   "urheber": "Paracelsus (Theophrastus Bombast von Hohenheim), Septem Defensiones, Dritte Defension (verfasst 1538, gedruckt 1589); Schreibweise modernisiert",
+   "text": "Der Arzt und Naturforscher verteidigte sich mit diesem Satz gegen Kollegen, die ihm vorwarfen, giftige Stoffe als Arznei zu verwenden. Er gilt bis heute als Grundgedanke der Pharmakologie und Toxikologie – und passt zum heutigen Vortrag über das Fieber, das in Maßen nützt und im Übermaß schadet."
+  },
+  {
+   "id": "feuil-witz",
+   "art": "witz",
+   "tags": [
+    "Humor"
+   ],
+   "kicker": "Witz des Tages",
+   "titel": "Kurz vor Weihnachten",
+   "text": "Sagt die Ärztin nach einem Blick aufs Thermometer: „Sie haben 39 Grad.“ Seufzt der Patient: „Ausgerechnet eine Woche vor Weihnachten!“ – „Kopf hoch“, tröstet sie ihn, „für einen ordentlichen Glühwein wären Sie ohnehin viel zu kalt.“"
+  },
+  {
+   "id": "feuil-raetsel",
+   "art": "raetsel",
+   "tags": [
+    "Rätsel"
+   ],
+   "kicker": "Rätsel des Tages",
+   "titel": "Drei Tabletten",
+   "text": "Die Hausärztin gibt Ihnen drei Tabletten und sagt: „Nehmen Sie alle halbe Stunde eine, die erste gleich jetzt.“ Wie lange dauert es, bis Sie die letzte Tablette genommen haben?",
+   "loesung": "Eine Stunde. Die erste Tablette nehmen Sie sofort, die zweite nach 30 Minuten, die dritte nach 60 Minuten. Wer spontan „anderthalb Stunden“ sagt, zählt drei Abstände – es sind aber nur zwei."
+  }
+ ],
+ "muenchen_schlagzeilen": [
+  {
+   "titel": "Stadtrat beschließt Haushalt 2027: knapp 9,7 Milliarden Euro Ausgaben",
+   "satz": "Der Kämmerer erwartet bis Ende 2030 knapp 14,5 Milliarden Euro Schulden; OB Krause fordert einen strikten Sparkurs.",
+   "quelle": "t-online München",
+   "url": "https://muenchen.t-online.de/region/muenchen/id_101581094/muenchens-stadtrat-beschliesst-spar-haushalt-finanzlage-war-nie-so-ernst-.html"
+  },
+  {
+   "titel": "Parken wird teurer: In Altstadt und am Hauptbahnhof 3,60 statt 2,50 Euro",
+   "satz": "In den übrigen Parklizenzgebieten steigt die Tagesgebühr von 11 auf 18 Euro; der Starttermin folgt nach Umstellung der Automaten.",
+   "quelle": "Rathaus Umschau",
+   "url": "https://ru.muenchen.de/pdf/2026/ru-2026-12-17.pdf"
+  },
+  {
+   "titel": "Neues Parklizenzgebiet am Scharfreiterplatz startet am Montag",
+   "satz": "In Obergiesing-Fasangarten gilt ab 21. Dezember Bewohner- und Mischparken, Besucher dürfen mit Parkscheibe bis vier Stunden stehen.",
+   "quelle": "Rathaus Umschau",
+   "url": "https://ru.muenchen.de/pdf/2026/ru-2026-12-17.pdf"
+  },
+  {
+   "titel": "Ralph Siegel auf dem Nordfriedhof beigesetzt",
+   "satz": "Zur öffentlichen Trauerfeier kamen unter anderem Katja Ebstein, Thomas Gottschalk und Johnny Logan.",
+   "quelle": "dpa / Ad-hoc-News",
+   "url": "https://www.ad-hoc-news.de/unterhaltung/boulevard/ralph-siegel-wird-auf-muenchner-nordfriedhof-oeffentlich-beigesetzt/70683169"
+  },
+  {
+   "titel": "TSV 1860 erhöht Kapital der Profi-GmbH auf eine Million Euro",
+   "satz": "Die Erhöhung ist eine DFB-Voraussetzung für die Drittliga-Lizenz und wird laut Verein aus eigenen Mitteln bezahlt.",
+   "quelle": "sechzger.de",
+   "url": "https://sechzger.de/tsv-1860-muenchen-stellt-weichen-fuer-profifussball/"
+  }
+ ],
+ "vorverkauf": [
+  {
+   "start": "2026-12-18T12:00",
+   "veranstaltung": "Emil Bulls – Thirty Years Anniversary Tour",
+   "termin": "17. und 18.12.2027",
+   "ort": "Backstage Werk",
+   "stelle": "Eventim",
+   "url": "https://www.concertvisions.net/emil-bulls-jubilaeumstour-2027/",
+   "hinweis": "exklusiver Vorverkauf"
+  },
+  {
+   "start": "2026-12-18T12:00",
+   "veranstaltung": "Grailknights – 25 Jahre",
+   "termin": "28.10.2027",
+   "ort": "Backstage",
+   "stelle": "Eventim",
+   "url": "https://www.medienkonverter.de/artikel/grailknights-feiern-25-jahre-mit-deutschland-tour-im-oktober-2027",
+   "hinweis": "exklusiver Vorverkauf"
+  },
+  {
+   "start": "2026-12-21",
+   "veranstaltung": "Grailknights – 25 Jahre",
+   "termin": "28.10.2027",
+   "ort": "Backstage",
+   "stelle": "Eventim",
+   "url": "https://www.medienkonverter.de/artikel/grailknights-feiern-25-jahre-mit-deutschland-tour-im-oktober-2027",
+   "hinweis": "allgemeiner Vorverkauf, laut Quelle mittags"
+  }
+ ],
+ "aktionen": [
+  {
+   "kategorie": "Restaurants & Bars",
+   "titel": "Silvester-Dinner im Schwarzreiter",
+   "anbieter": "Hotel Vier Jahreszeiten Kempinski München",
+   "angebot": "7-Gänge-Menü mit Premium-Champagnerbegleitung und allen alkoholfreien Getränken, 650 € pro Person",
+   "wann": "Do, 31.12.2026, ab 19 Uhr",
+   "buchen_bis": "2026-12-31",
+   "hinweis": "Festliche Abendgarderobe; Reservierung über OpenTable; alternativ Silvester in der Schwarzreiter Tagesbar (4 Gänge, DJ, 235 €)",
+   "frueh": false,
+   "url": "https://www.kempinski.com/de/hotel-vier-jahreszeiten/restaurants-bars/culinary-highlights/festive-season/silvester-dinner-champagne"
+  },
+  {
+   "kategorie": "Restaurants & Bars",
+   "titel": "Weihnachts-Afternoon-Tea im Nymphenburg Zimmer",
+   "anbieter": "Hotel Vier Jahreszeiten Kempinski München",
+   "angebot": "Scones, Sandwiches und weihnachtliche Patisserie, 180 € für 2 Personen inkl. 1 Glas Champagner pro Person",
+   "wann": "Mi–So, 15–17 Uhr, bis 5.1.2027",
+   "buchen_bis": "2027-01-05",
+   "hinweis": "Reservierung über OpenTable, telefonisch oder per E-Mail; keine Storno- und Zahlungsbedingungen auf der Seite",
+   "frueh": false,
+   "url": "https://www.kempinski.com/de/hotel-vier-jahreszeiten/restaurants-bars/culinary-highlights/festive-season/weihnachts-afternoon-tea"
+  },
+  {
+   "kategorie": "Restaurants & Bars",
+   "titel": "Silvester im Spatenhaus an der Oper",
+   "anbieter": "Spatenhaus an der Oper (Kuffler)",
+   "angebot": "1. Stock: 6-Gänge-Menü für 149 € inkl. Champagner um Mitternacht; Erdgeschoss: Menü nach Baukasten, z. B. Kalbsfilet Wellington 49 €",
+   "wann": "Do, 31.12.2026, 17–21 Uhr oder 21.30–0.30 Uhr",
+   "buchen_bis": "2026-12-31",
+   "hinweis": "Reservierung per Telefon, E-Mail oder OpenTable; zu Anzahlung und Stornierung verweist die Seite auf die AGB",
+   "frueh": false,
+   "url": "https://www.kuffler.de/de/spatenhaus/silvester-2026.php"
+  },
+  {
+   "kategorie": "Kino",
+   "titel": "Silvester-Previews im City Kino",
+   "anbieter": "City Kinos München",
+   "angebot": "Silvesterabend mit Highlights der letzten Wochen und zwei Filmen, die erst 2027 ins Kino kommen",
+   "wann": "Do, 31.12.2026",
+   "buchen_bis": "2026-12-31",
+   "hinweis": "Filmtitel, Uhrzeit und Preis nennt die Seite noch nicht",
+   "frueh": false,
+   "url": "https://www.city-kinos.de/en/specials/city-kino-new-years-eve-previews"
+  },
+  {
+   "kategorie": "Kino",
+   "titel": "Late Night Ticket",
+   "anbieter": "Mathäser",
+   "angebot": "Alle Filme ab 21.30 Uhr für 6,99 €, Aufpreis bei Zusatzformaten",
+   "wann": "So–Do ab 21.30 Uhr",
+   "regelmaessig": true,
+   "url": "https://www.mathaeser.de/mm/events/detail/late-night-deal/5496"
+  },
+  {
+   "kategorie": "Sport",
+   "titel": "Familienticket FC Bayern Basketball",
+   "anbieter": "FC Bayern Basketball",
+   "angebot": "2 Erwachsene + 2 Kinder mit Getränkegutscheinen: 89 € (BMW Park), 99 € (SAP Garden)",
+   "wann": "bei Heimspielen",
+   "regelmaessig": true,
+   "url": "https://fcbayern.com/basketball/de/tickets/ticket-angebote"
+  },
+  {
+   "kategorie": "Freizeit & Erlebnis",
+   "titel": "Winter Swell: 20 % auf alle Surf-Sessions",
+   "anbieter": "o2 Surftown MUC",
+   "angebot": "20 % Rabatt auf alle Sessions mit dem Code SWELL20; zusätzlich 40 % auf eine zweite Session am selben Tag",
+   "wann": "bis 28.2.2027",
+   "buchen_bis": "2027-02-28",
+   "hinweis": "Zweite Session nur vor Ort am Check-in buchbar und nicht mit anderen Rabatten kombinierbar; Winter-Kit (Neoprenschuhe, Haube, Handschuhe) 10 € pro Session",
+   "frueh": false,
+   "url": "https://surftown.de/en/surf/deals"
+  },
+  {
+   "kategorie": "Freizeit & Erlebnis",
+   "titel": "MVG Christkindltram",
+   "anbieter": "MVG",
+   "angebot": "Gut 30-minütige Adventsfahrt durch die Altstadt; Erwachsene 5 €, Kinder (6–14) 3 €, unter 6 frei",
+   "wann": "Fr ab 15.30 Uhr, Sa/So ab 11 Uhr, letzte Fahrt 19.15 Uhr, bis 20.12.2026",
+   "buchen_bis": "2026-12-20",
+   "hinweis": "Abfahrt an der Wendeschleife Sendlinger Tor; Online-Tickets, Restkarten am Kiosk vor Ort",
+   "frueh": false,
+   "url": "https://www.swm.de/unternehmen/presse/pressemitteilungen/2026/11-2026/mvg-christkindltram-2026-weihnachten"
+  },
+  {
+   "kategorie": "Freizeit & Erlebnis",
+   "titel": "Münchner Eiszauber am Stachus",
+   "anbieter": "Münchner Eiszauber (muenchen.de)",
+   "angebot": "Eislaufen am Karlsplatz im Zeitblock: vormittags 8 € (Kinder bis 11: 6 €), abends 19.30–22 Uhr 14 € (Kinder 10 €)",
+   "wann": "täglich 10.30–22 Uhr, bis 10.1.2027",
+   "buchen_bis": "2027-01-10",
+   "hinweis": "Günstigster Block ist 10.30–13 Uhr; Schlittschuh- und Helmverleih gegen Gebühr; Motto-Abende wie „Tracht on Ice“",
+   "frueh": false,
+   "url": "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/muenchner-eiszauber"
+  },
+  {
+   "kategorie": "Theater & Konzerte",
+   "titel": "Spielzeit-Abo 2027",
+   "anbieter": "GOP Varieté-Theater München",
+   "angebot": "Vier Shows 2027 (Playback, Urban Soul, wild boys, Spotlight) auf besten verfügbaren Plätzen, 215 € statt 256 €",
+   "wann": "Shows vom 22.1.2027 bis 23.1.2028",
+   "hinweis": "Je Show ein übertragbarer Code; nicht für Premieren, Neujahrsgala und Gastspiele; keine Bestellfrist genannt",
+   "frueh": true,
+   "url": "https://www.variete.de/muenchen/events/spielzeit-abo"
+  },
+  {
+   "kategorie": "Theater & Konzerte",
+   "titel": "Preview-Rabatt: „Falco meets Amadeus“ und „Cinderella“",
+   "anbieter": "Deutsches Theater München",
+   "angebot": "25 % auf den Ticketpreis der ersten Vorstellung (Preview) jeder Produktion",
+   "wann": "Di, 29.12.2026 (Falco meets Amadeus); Mi, 6.1.2027 (Cinderella)",
+   "buchen_bis": "2027-01-06",
+   "hinweis": "Gilt nur für die Preview; alternativ ShowCard für 25 € mit bis zu 25 % auf alle Shows für ein Jahr",
+   "frueh": true,
+   "url": "https://www.deutsches-theater.de/angebote/"
+  },
+  {
+   "kategorie": "Theater & Konzerte",
+   "titel": "10-Euro-Tickets unter 30",
+   "anbieter": "Residenztheater",
+   "angebot": "Unter 30, Schüler und Studierende: 10 € in Platzgruppen 4–7, ab 14 Tage vorher",
+   "wann": "laufend",
+   "regelmaessig": true,
+   "url": "https://residenztheater.de/en/tickets/young-at-resi"
+  },
+  {
+   "kategorie": "Museen",
+   "titel": "1-Euro-Sonntag",
+   "anbieter": "Staatliche Museen",
+   "angebot": "1 € Eintritt, u. a. Pinakotheken, Brandhorst, Glyptothek, Nationalmuseum",
+   "wann": "jeden Sonntag",
+   "regelmaessig": true,
+   "url": "https://muenchen.de/sehenswuerdigkeiten/museen/guenstige-und-kostenlose-museen-muenchen"
+  },
+  {
+   "kategorie": "Museen",
+   "titel": "Halber Preis am Dienstag",
+   "anbieter": "Kunsthalle München",
+   "angebot": "50 % auf alle Tickets, aktuell „Barcelona moderna. Von Gaudí bis Picasso“",
+   "wann": "jeden Dienstag (außer Feiertage)",
+   "regelmaessig": true,
+   "url": "https://www.kunsthalle-muc.de/informationen/"
+  },
+  {
+   "kategorie": "Museen",
+   "titel": "Friday Late in der Villa Stuck",
+   "anbieter": "Museum Villa Stuck",
+   "angebot": "Erster Freitag im Monat, 18–22 Uhr, Eintritt frei",
+   "wann": "erster Freitag im Monat",
+   "regelmaessig": true,
+   "url": "https://muenchen.de/sehenswuerdigkeiten/museen/guenstige-und-kostenlose-museen-muenchen"
+  },
+  {
+   "kategorie": "Museen",
+   "titel": "extra+ im Lenbachhaus",
+   "anbieter": "Lenbachhaus",
+   "angebot": "Erster Donnerstag im Monat, 18–22 Uhr, in der Regel kostenlos",
+   "wann": "erster Donnerstag im Monat",
+   "regelmaessig": true,
+   "url": "https://muenchen.de/sehenswuerdigkeiten/museen/guenstige-und-kostenlose-museen-muenchen"
+  }
+ ],
+ "gewinnspiele": [
+  {
+   "art": "gewinnspiel",
+   "titel": "Tollwood-Silvesterparty auf der Theresienwiese",
+   "anbieter": "IN München",
+   "gewinn": "5 × 2 Karten für die Party am 31.12.2026, 19–6 Uhr",
+   "bis": "2026-12-21",
+   "teilnahme": "Online-Formular",
+   "pruefung": "etabliertes Stadtmagazin, eigene Seite, Formular ohne Kosten oder Kaufpflicht, Teilnahmebedingungen verlinkt; am 18.12. geprüft",
+   "url": "https://www.in-muenchen.de/verlosungen/die-grosse-tollwood-silvester-party-am-31-12-26-auf-der-theresienwiese.html"
+  },
+  {
+   "art": "gewinnspiel",
+   "titel": "Muffat Winterfest im Muffatwerk",
+   "anbieter": "IN München",
+   "gewinn": "3 × 2 Karten für den 5.1.2027, 20.30 Uhr (Gästeliste)",
+   "bis": "2026-12-29",
+   "teilnahme": "Online-Formular",
+   "pruefung": "etabliertes Stadtmagazin, eigene Seite, Formular ohne Kosten oder Kaufpflicht, Teilnahmebedingungen verlinkt; am 18.12. geprüft",
+   "url": "https://www.in-muenchen.de/verlosungen/muffat-winterfest-am-5-1-27-im-muffatwerk.html"
+  },
+  {
+   "art": "gewinnspiel",
+   "titel": "Helge Schneider in der Isarphilharmonie",
+   "anbieter": "IN München",
+   "gewinn": "3 × 2 Karten für den 9.2.2027, 20 Uhr",
+   "bis": "2027-01-14",
+   "teilnahme": "Online-Formular",
+   "pruefung": "etabliertes Stadtmagazin, eigene Seite, Formular ohne Kosten oder Kaufpflicht, Teilnahmebedingungen verlinkt; am 18.12. geprüft",
+   "url": "https://www.in-muenchen.de/verlosungen/helge-schneider-am-9-2-27-in-der-isarphilharmonie.html"
+  },
+  {
+   "art": "gewinnspiel",
+   "titel": "Editors in der Muffathalle",
+   "anbieter": "IN München",
+   "gewinn": "5 × 2 Karten für den 7.2.2027, 20 Uhr",
+   "bis": "2027-01-14",
+   "teilnahme": "Online-Formular",
+   "pruefung": "etabliertes Stadtmagazin, eigene Seite, Formular ohne Kosten oder Kaufpflicht, Teilnahmebedingungen verlinkt; am 18.12. geprüft",
+   "url": "https://www.in-muenchen.de/verlosungen/editors-am-7-2-27-in-der-muffathalle.html"
+  },
+  {
+   "art": "gewinnspiel",
+   "titel": "The Warning im Zenith",
+   "anbieter": "IN München",
+   "gewinn": "5 × 2 Karten für den 18.3.2027, 20 Uhr",
+   "bis": "2027-01-14",
+   "teilnahme": "Online-Formular",
+   "pruefung": "etabliertes Stadtmagazin, eigene Seite, Formular ohne Kosten oder Kaufpflicht, Teilnahmebedingungen verlinkt; am 18.12. geprüft",
+   "url": "https://www.in-muenchen.de/verlosungen/the-warning-am-18-3-27-im-zenith.html"
+  },
+  {
+   "art": "gewinnspiel",
+   "titel": "Tricky in der Muffathalle",
+   "anbieter": "IN München",
+   "gewinn": "3 × 2 Karten für den 30.1.2027 (Gästeliste)",
+   "bis": "2027-01-23",
+   "teilnahme": "Online-Formular",
+   "pruefung": "etabliertes Stadtmagazin, eigene Seite, Formular ohne Kosten oder Kaufpflicht, Teilnahmebedingungen verlinkt; am 18.12. geprüft",
+   "url": "https://www.in-muenchen.de/verlosungen/tricky-am-30-1-27-in-der-muffathalle.html"
+  },
+  {
+   "art": "rabatt",
+   "regelmaessig": true,
+   "titel": "Bayerische Staatsoper: Karten unter 30",
+   "anbieter": "Bayerische Staatsoper",
+   "gewinn": "Ausgewählte Vorstellungen für 20 €, im <30-Circle 10 €",
+   "teilnahme": "Registrierung mit Altersnachweis; Verkauf am ersten Montag im Monat ab 19 Uhr, max. 2 Karten pro Vorstellung",
+   "pruefung": "Veranstalter selbst, eigene Seite; am 15.12. geprüft",
+   "url": "https://www.staatsoper.de/en/lessthan30"
+  }
+ ],
+ "muenchen_stand": "2026-12-18"
+}
