@@ -1,294 +1,176 @@
 {
- "stand": "2026-12-18",
+ "stand": "2026-12-21",
  "artikel": [
   {
    "id": "muc-01",
    "rubrik": "muenchen",
-   "tags": [
-    "München",
-    "Konzerte",
-    "Karten",
-    "Backstage"
-   ],
-   "kicker": "München · Konzerte · Backstage",
-   "titel": "Emil Bulls feiern 30 Jahre mit zwei Heimspielen im Backstage – Vorverkauf startet heute um 12 Uhr",
-   "deck": "Die Münchner Band beendet ihre Jubiläumstour am 17. und 18. Dezember 2027 im Backstage Werk; zur selben Zeit gehen auch die Grailknights in den Verkauf.",
+   "tags": ["München", "Oper", "Karten", "Opernfestspiele"],
+   "kicker": "München · Oper · Opernfestspiele",
+   "titel": "Opernfestspiele 2027: Wartenummern ab 13. Januar, Vorverkaufstag an der Kasse am 16. Januar",
+   "deck": "Die Bayerische Staatsoper vollendet im Sommer ihren neuen Ring mit der „Götterdämmerung“; wer günstige Karten will, muss sich schon im Januar kümmern.",
    "text": [
-    "Die Münchner Alternative-Metal-Band Emil Bulls geht 2027 zu ihrem 30-jährigen Bestehen auf große Tour. Die „Thirty Years Anniversary Tour 2027“ umfasst 17 Konzerte und endet dort, wo die Band zu Hause ist: mit zwei Abenden im Backstage Werk am 17. und 18. Dezember 2027. Der exklusive Vorverkauf beginnt am heutigen Freitag, 18. Dezember, um 12 Uhr bei Eventim, wie der Veranstalter Concertvisions mitteilt.",
-    "Die Emil Bulls wurden 1995 in Hohenschäftlarn südlich von München gegründet; Frontmann Christoph von Freydorf ist seit den Anfängen dabei. Bekannt wurde die Band mit dem Album „Angel Delivery Service“ (2001), auf dem eine Metal-Version von a-has „Take On Me“ steht. Es folgten unter anderem „The Black Path“, „Oceanic“ und „Sacrifice to Venus“; das jüngste Studioalbum „Love Will Fix It“ erreichte 2024 Platz drei der deutschen Albumcharts.",
-    "Einheitliche Ticketpreise gibt es laut einem Bericht von ms-aktuell noch nicht. Für das Konzert in Wiesbaden werden 47,60 Euro im Vorverkauf und 50 Euro an der Abendkasse genannt; Münchner Preise stehen in den Quellen nicht. Ein Termin für einen allgemeinen Vorverkauf nach der exklusiven Phase ist ebenfalls nicht genannt.",
-    "Ebenfalls heute um 12 Uhr startet bei Eventim der exklusive Vorverkauf für die Grailknights, die ihr 25-jähriges Bestehen mit einer Deutschland-Tour im Oktober 2027 feiern. In München spielt die Band am Donnerstag, 28. Oktober 2027, im Backstage. Der allgemeine Vorverkauf folgt laut Medienkonverter am Montag, 21. Dezember, ebenfalls mittags. Preise sind noch nicht veröffentlicht."
+    "Die Münchner Opernfestspiele laufen 2027 vom 22. Juni bis 31. Juli, eröffnet am 20. Juni mit einer Festmesse. Den Auftakt machen vom 22. bis 24. Juni drei Abende der Ballettgala „Glanzlichter“ im Prinzregententheater. Höhepunkt ist die Premiere von Wagners „Götterdämmerung“ am 27. Juni im Nationaltheater: Regisseur Tobias Kratzer und Dirigent Vladimir Jurowski schließen damit ihren neuen Münchner „Ring des Nibelungen“ ab, der vom 17. bis 31. Juli in zwei kompletten Zyklen zu sehen ist. Am 16. Juli folgt im Prinzregententheater Brittens „Death in Venice“ in der Regie von Vasily Barkhatov, dirigiert von Edward Gardner.",
+    "Dazu kommen Repertoirevorstellungen von „Carmen“, „Macbeth“, „Madama Butterfly“, „Rigoletto“ und „Pique Dame“ sowie Liederabende, unter anderem mit Christian Gerhaher, Lisette Oropesa, Konstantin Krimmel, Anna Netrebko und Diana Damrau mit Jonas Kaufmann.",
+    "Der Kartenverkauf folgt dem üblichen Stufenplan. Ab Mittwoch, 13. Januar 2027, 9.30 Uhr, vergibt die Staatsoper telefonisch, online oder an der Kasse Wartenummern, eine pro Kunde; die Kundennummer sollte bereitliegen. Am Samstag, 16. Januar, ist der traditionelle Vorverkaufstag – ausschließlich an der Tageskasse am Marstallplatz 5 und nur für die günstigeren Kategorien V bis VIII der Vorstellungen im Nationaltheater. Schriftliche Bestellungen über das Online-Formular bearbeitet das Haus ab Montag, 1. Februar; alle sollen bis Mitte März erledigt sein. Der freie Verkauf online, telefonisch und an der Kasse beginnt am Donnerstag, 25. März. Preise nennen die Ankündigungen nicht.",
+    "Wer keine Karte bekommt: Bei „Oper für alle“ wird „Das Rheingold“ am 17. Juli um 20 Uhr laut Planung kostenlos auf den Max-Joseph-Platz übertragen und zugleich auf STAATSOPER.TV gestreamt."
    ],
    "karten": {
-    "vorverkauf": "exklusiv ab Fr, 18.12.2026, 12 Uhr (Eventim)",
-    "termin": "Fr, 17.12. und Sa, 18.12.2027",
-    "ort": "Backstage Werk",
-    "preise": "für München noch nicht genannt (Wiesbaden: 47,60 € im VVK)",
-    "stelle": "Eventim",
-    "link": "https://www.concertvisions.net/emil-bulls-jubilaeumstour-2027/"
+    "vorverkauf": "Wartenummern ab Mi, 13.1.2027, 9.30 Uhr · Vorverkaufstag Sa, 16.1.2027 (Kasse, Kat. V–VIII) · schriftlich ab 1.2. · frei ab Do, 25.3.2027",
+    "termin": "22.6.–31.7.2027; Premiere „Götterdämmerung“ So, 27.6.2027",
+    "ort": "Nationaltheater, Prinzregententheater u. a.",
+    "stelle": "Bayerische Staatsoper (Tageskasse Marstallplatz 5, online, Telefon)",
+    "link": "https://www.staatsoper.de/en/munich-opera-festival-2027"
    },
    "quellen": [
-    [
-     "Concertvisions",
-     "https://www.concertvisions.net/emil-bulls-jubilaeumstour-2027/"
-    ],
-    [
-     "ms-aktuell",
-     "https://ms-aktuell.de/welt/emil-bulls-jubilaeumstour-17-12-2026/"
-    ],
-    [
-     "Medienkonverter",
-     "https://www.medienkonverter.de/artikel/grailknights-feiern-25-jahre-mit-deutschland-tour-im-oktober-2027"
-    ]
+    ["Bayerische Staatsoper", "https://www.staatsoper.de/en/munich-opera-festival-2027"],
+    ["muc-blog", "https://muc-blog.com/muenchner-opernfestspiele-2027/"]
    ],
-   "berichterstattung": [
-    "concertvisions.net",
-    "ms-aktuell.de",
-    "medienkonverter.de"
-   ]
+   "berichterstattung": ["staatsoper.de", "muc-blog.com", "klassik-begeistert.de", "muenchen.travel", "munich.travel"]
   },
   {
    "id": "muc-02",
    "rubrik": "muenchen",
-   "tags": [
-    "München",
-    "Konzerte",
-    "Karten",
-    "Tollwood"
-   ],
-   "kicker": "München · Konzerte · Tollwood",
-   "titel": "Tollwood-Sommer 2027 steht: John Fogerty komplettiert 32 Konzerte – Wanda und Dieter Thomas Kuhn ausverkauft",
-   "deck": "Ein halbes Jahr vor dem ersten Abend ist das Programm der Musik-Arena fertig; laut Tollwood sind fünf Konzerte schon ausverkauft, für weitere gibt es nur Restkarten.",
+   "tags": ["München", "Zirkus", "Karten", "Circus Krone"],
+   "kicker": "München · Kultur · Zirkus",
+   "titel": "Circus Krone startet am ersten Weihnachtstag in die Winterspielzeit – Karten ab 22 Euro",
+   "deck": "Die traditionelle Weihnachtspremiere ist am 25. Dezember; bis 4. April 2027 stehen 161 Vorstellungen im Krone-Bau an der Marsstraße auf dem Plan.",
    "text": [
-    "Das Tollwood-Sommerfestival hat sein Konzertprogramm für 2027 komplett: Mit Louis Tomlinson und John Fogerty stehen alle 32 Konzerte der Musik-Arena im Olympiapark Süd fest, wie das Festival am 16. Dezember mitteilte. Fogerty, Sänger, Gitarrist und Songschreiber von Creedence Clearwater Revival, spielt am Dienstag, 6. Juli 2027, um 19 Uhr (Einlass 18 Uhr). 2025 hatte er auf „Legacy: The Creedence Clearwater Revival Years“ 20 CCR-Songs mit seiner Familienband neu eingespielt. Das Konzert ist unbestuhlt, hinten gibt es begrenzt Sitzplätze; Zutritt ab sechs Jahren.",
-    "Eröffnet wird die Musik-Arena am 18. Juni von Alice Cooper. Zu den weiteren Namen gehören Jack Johnson (23. Juni), Simply Red (27. Juni), Queens of the Stone Age (28. Juni), Mark Forster (29. Juni), Angus & Julia Stone (30. Juni), Social Distortion mit The Pogues (8. Juli), Sarah Connor (9. Juli), The Wailers & Gentleman (11. Juli), Joe Bonamassa (12. Juli) und Amy Macdonald (13. Juli). Den Schluss macht am 18. Juli Dieter Thomas Kuhn mit seiner Abschiedstour.",
-    "Die Nachfrage ist hoch: Laut Tollwood sind fünf Konzerte bereits ausverkauft, für weitere gibt es nur noch Restkarten. Die Abendzeitung nennt Wanda am 16. Juli als ausverkauft, die Band spielt deshalb am 15. Juli ein Zusatzkonzert. Auch Dieter Thomas Kuhn war nach dem Vorverkaufsstart im Oktober schon am nächsten Tag ausverkauft.",
-    "Karten gibt es online bei München Ticket, an den bekannten Vorverkaufsstellen und über die Tollwood-Hotline 089/38 38 50 0; der Versand ist kostenlos. Das Festival wirbt ausdrücklich mit Konzertkarten als Weihnachtsgeschenk. Preise für das Fogerty-Konzert nennen die Quellen nicht."
+    "Der Circus Krone eröffnet am Freitag, 25. Dezember, mit der traditionellen Weihnachtspremiere seine Winterspielzeit im Krone-Bau an der Marsstraße 43. Gespielt wird bis 4. April 2027, laut München Ticket an 161 Terminen. Angekündigt sind Artistik, Tierlehrer und Clowns; eine Besetzung mit Namen hat der Zirkus noch nicht veröffentlicht. Eine Vorstellung dauert etwa zweieinhalb Stunden einschließlich 20 Minuten Pause, Einlass ist rund eine Stunde vor Beginn.",
+    "Über die Feiertage gibt es täglich zwei bis drei Vorstellungen: am 25. Dezember um 14.30 und 18.30 Uhr, am 26. und 27. Dezember zusätzlich um 10.30 Uhr, vom 28. bis 31. Dezember jeweils um 15 und 19.30 Uhr, an Neujahr um 14.30 und 18.30 Uhr. Am 2. und 3. Januar stehen wieder drei Vorstellungen am Tag an.",
+    "Für die Premiere am 25. Dezember um 14.30 Uhr nennt der muc-blog folgende Preise: Logen 64 Euro, Ringplatz 54 Euro, Parkett und Balkon je 42 Euro, Seitenrang 29 Euro, der unnummerierte 1. Platz 22 Euro. Ermäßigt sind Kinder von 3 bis 11 Jahren, Rentner und Menschen mit Behinderung; Kinder unter drei Jahren haben freien Eintritt, aber keinen eigenen Platz.",
+    "Karten gibt es online über München Ticket; Rollstuhlplätze – der Saal hat vier – vermittelt nur München Ticket Barrierefrei unter 089/54 81 81 82. Die Tages- und Abendkasse öffnet jeweils eineinhalb Stunden vor Beginn. Am Einlass muss der QR-Code des Tickets vorgezeigt werden. Taschen über DIN A4 und Hunde sind nicht erlaubt, Parken auf dem Gelände kostet 4 Euro."
    ],
    "karten": {
-    "vorverkauf": "läuft; fünf Konzerte ausverkauft (u. a. Wanda 16.7., Dieter Thomas Kuhn)",
-    "termin": "18.6.–18.7.2027; John Fogerty Di, 6.7.2027, 19 Uhr",
-    "ort": "Tollwood Musik-Arena, Olympiapark Süd",
-    "stelle": "München Ticket, Tollwood-Hotline 089/38 38 50 0, Eventim",
-    "link": "https://www.tollwood.de/2026/12/louis-tomlinson-und-john-fogerty-neu-dabei/"
+    "vorverkauf": "läuft",
+    "termin": "Premiere Fr, 25.12.2026, 14.30 Uhr; Spielzeit bis So, 4.4.2027",
+    "ort": "Circus Krone-Bau, Marsstraße 43",
+    "preise": "22–64 € (Premiere), Ermäßigung für Kinder 3–11, Rentner, Menschen mit Behinderung",
+    "stelle": "München Ticket, Tageskasse",
+    "link": "https://www.muenchenticket.de/event/circus-krone-winterprogramm-2026-27-39357/"
    },
    "quellen": [
-    [
-     "Tollwood",
-     "https://www.tollwood.de/2026/12/louis-tomlinson-und-john-fogerty-neu-dabei/"
-    ],
-    [
-     "Abendzeitung",
-     "https://www.abendzeitung-muenchen.de/kultur/musik/tollwood-2027-mark-forster-und-ein-ganz-besonderer-abschied-in-muenchen-art-1164922"
-    ],
-    [
-     "IN München",
-     "https://www.in-muenchen.de/events/john-fogerty-tollwood-sommerfestival-2027.html"
-    ]
+    ["Circus Krone", "https://www.circus-krone.com/winterspielzeit-muenchen/"],
+    ["München Ticket", "https://www.muenchenticket.de/event/circus-krone-winterprogramm-2026-27-39357/"],
+    ["muc-blog", "https://muc-blog.com/circus-krone-winterprogramm/"]
    ],
-   "berichterstattung": [
-    "tollwood.de",
-    "abendzeitung-muenchen.de",
-    "in-muenchen.de",
-    "t-online.de",
-    "festivalpilot.app"
-   ]
+   "berichterstattung": ["circus-krone.com", "muenchenticket.de", "muc-blog.com", "in-muenchen.de", "weihnachtszirkusse.de"]
   },
   {
    "id": "muc-03",
    "rubrik": "muenchen",
-   "tags": [
-    "München",
-    "Basketball",
-    "Karten",
-    "SAP Garden"
-   ],
-   "kicker": "München · Sport · Basketball",
-   "titel": "Pokal-Final-Four im SAP Garden: Bayern trifft auf Chemnitz, Alba auf Frankfurt – Tageskarten jetzt im Verkauf",
-   "deck": "Das Turnier um den Deutschen Basketball-Pokal steigt am 20. und 21. Februar 2027; das Wochenendpaket ist 20 Prozent günstiger als zwei Tageskarten.",
+   "tags": ["München", "Feste", "Karten", "Tollwood"],
+   "kicker": "München · Feste · Silvester",
+   "titel": "Tollwood-Silvesterparty: Fünf Bühnen, Mitternachtswalzer statt Feuerwerk – Karten für 38,50 Euro",
+   "deck": "Auf der Theresienwiese feiert das Winterfestival am 31. Dezember ab 19 Uhr mit Jamaram, Falschgeld und Club Harry Klein ins Jahr 2027.",
    "text": [
-    "Das Teilnehmerfeld für das NETTO FINAL FOUR 2027 steht: Neben Gastgeber FC Bayern Basketball spielen die Skyliners Frankfurt, Alba Berlin und die Niners Chemnitz am 20. und 21. Februar im SAP Garden um den Deutschen Basketball-Pokal. Bayern und Frankfurt hatten sich am 12. Dezember qualifiziert, am Tag danach gewann Alba 121:112 in Hagen und Chemnitz 97:62 in Vechta.",
-    "Direkt nach dem Viertelfinale wurden die Halbfinals ausgelost: Frankfurt trifft auf Alba, der FC Bayern auf Chemnitz. Beide Halbfinals finden am Samstag statt, das Finale am Sonntag. Anwurfzeiten sind noch nicht veröffentlicht.",
-    "Karten verkauft FC Bayern Basketball über seinen Ticketshop. Zum Verkaufsstart gab es nur Wochenendtickets zum Frühbucherpreis, die Preise sollten nach Achtel- und Viertelfinale angepasst werden. Jetzt gibt es Tageskarten für Samstag oder Sonntag; das Wochenendpaket für alle drei Spiele kostet laut SAP Garden 20 Prozent weniger als die beiden Tageskarten einzeln. Konkrete Kategoriepreise nennen die Quellen nicht.",
-    "Ermäßigt sind Karten um 15 Prozent für Schüler, Jugendliche von 14 bis 17 Jahren, Auszubildende und Studierende, um 25 Prozent für Schwerbehinderte, Senioren ab 65 und Kinder bis 13 Jahre. Ein Kontingent für die Fans der vier Klubs soll nach Feststehen des Teilnehmerfelds folgen; die Fanblöcke werden zusammen mit den Ticketpreisen bekanntgegeben."
+    "Nach dem letzten Markttag am 23. Dezember öffnet das Tollwood-Winterfestival auf der Theresienwiese noch einmal für die große Silvesterparty „Hallo 2027!“. Einlass und Beginn sind am Donnerstag, 31. Dezember, um 19 Uhr, Live-Musik gibt es ab 19.30 Uhr, ein festes Ende nicht. Das Gelände ist teilweise bestuhlt.",
+    "Gefeiert wird in mehreren Bereichen. Im Bazar spielen Ezé, Botticelli Baby, um 22 Uhr Jamaram meets Jahcoustix und nach Mitternacht um 0.20 Uhr Falschgeld, dazwischen legt DJ Pascha auf. Im Grand Chapiteau übernimmt der Club Harry Klein mit DJ Karotte, der Band Fliegende Haie und zwei Lipsync-Battles. Im Hexenkessel stehen DJ Dirk Wagner und The Jokers Band auf dem Programm, dazu kommen die Food-Plaza und Stelzentheater im Außengelände. Um Mitternacht gibt es einen gemeinsamen Walzer; Feuerwerk ist auf dem Gelände verboten.",
+    "Karten kosten 38,50 Euro, ermäßigt 33 Euro, das Sozialticket 18 Euro, jeweils inklusive Gebühren; ein freiwilliger Klimabeitrag kann dazukommen. Das Ticket gilt zugleich als MVV-Fahrkarte. Verkauft wird im Tollwood-Webshop und bei München Ticket, auch Eventim führt die Party; Restkarten gibt es am Abend selbst online, an der Festivalkasse und an der Vorverkaufsstelle im Gasteig HP8. Ob die Party ausverkauft ist, meldet Tollwood über Homepage und soziale Medien.",
+    "Zutritt ist ab 18 Jahren; Jüngere ab sechs Jahren nur mit Eltern oder einer erziehungsbeauftragten Person, Kinder unter sechs gar nicht. Es gibt Taschenkontrollen, Glas, Dosen und Behälter über 0,5 Liter sind verboten, Hunde ebenfalls. Tollwood empfiehlt die Anreise mit U4/U5 bis Theresienwiese oder U3/U6 bis Goetheplatz."
    ],
    "karten": {
-    "vorverkauf": "läuft; Kontingente für Fans der vier Klubs folgen",
-    "termin": "Sa, 20.2. (Halbfinals) und So, 21.2.2027 (Finale)",
-    "ort": "SAP Garden",
-    "preise": "Tageskarten; Wochenendpaket 20 % günstiger; Ermäßigung 15–25 %",
-    "stelle": "Ticketshop FC Bayern Basketball",
-    "link": "https://fcbayern.com/basketball/de/tickets/faq-final-four-2027"
+    "vorverkauf": "läuft; Restkarten am 31.12. online und an der Festivalkasse",
+    "termin": "Do, 31.12.2026, ab 19 Uhr, open end",
+    "ort": "Tollwood-Winterfestival, Theresienwiese",
+    "preise": "38,50 €, ermäßigt 33 €, Sozialticket 18 € (inkl. MVV)",
+    "stelle": "Tollwood-Webshop, München Ticket, Eventim",
+    "link": "https://www.tollwood.de/veranstaltungen/2026/tollwood-silvesterparty-2026/"
    },
    "quellen": [
-    [
-     "SAP Garden",
-     "https://www.sapgarden.com/en/news/netto-final-four-2027-im-sap-garden-teilnehmerfeld-steht-fest"
-    ],
-    [
-     "FC Bayern Basketball",
-     "https://fcbayern.com/basketball/de/tickets/faq-final-four-2027"
-    ],
-    [
-     "Rhein-Neckar-Zeitung",
-     "https://www.rnz.de/sport/basketball_artikel,-Basketball-Berlin-und-Chemnitz-komplettieren-Pokal-Halbfinale-_arid,2510479.html"
-    ]
+    ["Tollwood", "https://www.tollwood.de/veranstaltungen/2026/tollwood-silvesterparty-2026/"],
+    ["muc-blog", "https://muc-blog.com/tollwood-silvesterparty-2026/"]
    ],
-   "berichterstattung": [
-    "sapgarden.com",
-    "fcbayern.com",
-    "rnz.de",
-    "lz.de",
-    "rhein-zeitung.de",
-    "volksstimme.de"
-   ]
+   "berichterstattung": ["tollwood.de", "muc-blog.com", "muenchen.de", "in-muenchen.de", "eventim.de", "aktuell.ganz-muenchen.de", "1000thingsmagazine.com", "munich.travel"]
   },
   {
    "id": "muc-04",
    "rubrik": "muenchen",
-   "tags": [
-    "München",
-    "Feste",
-    "Karten",
-    "Fasching"
-   ],
-   "kicker": "München · Feste · Fasching",
-   "titel": "Fasching 2027: Am 5. Januar übernehmen die Narren – die Bälle im Deutschen Theater und im Bayerischen Hof sind buchbar",
-   "deck": "Die kurze Saison bis zum Aschermittwoch am 10. Februar beginnt mit der Inthronisation am Marienplatz; die Ballnächte starten am 15. Januar.",
+   "tags": ["München", "FC Bayern", "Karten", "SAP Garden"],
+   "kicker": "München · Sport · FC Bayern",
+   "titel": "Ribéry und Robben kommen zurück: Legends Cup am 14. März im SAP Garden – Karten ab 29 Euro",
+   "deck": "Zur dritten Auflage des Hallenturniers treten die Bayern-Legenden gegen Dortmund, Stuttgart, Bremen, den HSV und Schalke an.",
    "text": [
-    "Die Faschingssaison 2027 ist kurz: Rosenmontag fällt auf den 8. Februar, Aschermittwoch auf den 10. Februar. Offiziell beginnt die Narrenzeit am Dienstag, 5. Januar, um 11 Uhr mit der Inthronisation des Prinzenpaars Tobias I. und Julia II. auf dem Marienplatz; der Eintritt ist frei. Kostenlos sind auch der Faschingszug der Damischen Ritter am 31. Januar um 13.13 Uhr durch die Altstadt, „München narrisch“ vom 7. bis 9. Februar am Marienplatz und am Stachus sowie der Tanz der Marktweiber am Faschingsdienstag um 11 Uhr auf dem Viktualienmarkt.",
-    "Für die Ballnächte braucht es Karten. Im Ballsaal des Deutschen Theaters laufen der Oide Wiesn Bürgerball (15. Januar), der Große Narrhalla-Ball (16. Januar), der Ball der Sterne (28. Januar), der Ball der Nationen (29. Januar), die Gala-Nacht des deutschen Fußballs (30. Januar) und „ball total“ (5. Februar). Beim Narrhalla-Ball wird das Prinzenpaar mit dem Prinzenwalzer vorgestellt und der Karl-Valentin-Orden verliehen. Beim Ball der Sterne spielen die Münchner Symphoniker ein eigenes Konzertprogramm, zum Tanz das Orchester Hugo Strasser; Dresscode ist festliche Abendgarderobe. Bei „ball total“ ist im Parkett ein Drei-Gang-Menü im Preis enthalten.",
-    "Im Hotel Bayerischer Hof stehen der Pumuckl-Familienball (17. Januar), der Magnolienball (29. Januar), der Medizinerball (5. Februar) und am Faschingssamstag, 6. Februar, die Narrhalla-Party „Monaco Nights“ unter dem Motto „Fasching x Disco“ an (ab 16 Jahren, Kostüm erwünscht, Saalkarten auch an der Abendkasse ab 19 Uhr).",
-    "Karten für die Bälle im Deutschen Theater gibt es über München Ticket, für „Monaco Nights“ auch bei Eventim. Preise nennen die Veranstaltungsseiten nicht; beim Ball der Sterne wird empfohlen, das Menü vorab im Onlineshop zu bestellen."
+    "Der FC Bayern richtet am Sonntag, 14. März 2027, zum dritten Mal den Legends Cup aus. Im SAP Garden im Olympiapark spielen die FC Bayern Legends gegen Traditionsmannschaften von Borussia Dortmund, VfB Stuttgart, Werder Bremen, Hamburger SV und FC Schalke 04. Für die Bayern sind unter anderem Franck Ribéry, Arjen Robben und Javi Martínez angekündigt. Einlass ist um 13.30 Uhr, Anstoß um 15 Uhr.",
+    "Gespielt wird auf einem kleinen Kunstrasenfeld mit LED-Banden, angelehnt an die Hallenturniere früherer Jahrzehnte. Eine Partie dauert zehn Minuten, ab dem Halbfinale gibt es zwei Halbzeiten zu je sechs Minuten. Bei der Ausgabe im Januar 2026 kamen nach Angaben von t-online rund 11.000 Zuschauer in die ausverkaufte Halle; den Titel holte damals Borussia Dortmund.",
+    "Karten verkauft der FC Bayern seit der Ankündigung am 7. Dezember über seinen Ticketshop (tickets-bb.fcbayern.com). Laut t-online kosten reguläre Sitzplätze je nach Kategorie 29, 49, 65 oder 79 Euro, Rollstuhlplätze 20 Euro. VIP-Plätze auf Level 2 gibt es für 329 Euro, VIP-Courtside für 399 Euro. Auf der Ticket-Statusseite des Vereins ist für das Turnier der direkte Kauf freigeschaltet – anders als bei den Bundesligaspielen, deren Karten über Anfragen verlost werden."
    ],
    "karten": {
-    "vorverkauf": "läuft",
-    "termin": "Bälle vom 15.1. bis 6.2.2027; Inthronisation Di, 5.1.2027, 11 Uhr (frei)",
-    "ort": "Deutsches Theater (Ballsaal), Hotel Bayerischer Hof",
-    "stelle": "München Ticket; Monaco Nights auch Eventim und Abendkasse",
-    "link": "https://www.muenchen.de/veranstaltungen/fasching-in-muenchen"
+    "vorverkauf": "läuft (direkter Kauf, kein Losverfahren)",
+    "termin": "So, 14.3.2027, Einlass 13.30 Uhr, Beginn 15 Uhr",
+    "ort": "SAP Garden",
+    "preise": "29/49/65/79 €; Rollstuhlplatz 20 €; VIP 329–399 €",
+    "stelle": "Ticketshop FC Bayern (tickets-bb.fcbayern.com)",
+    "link": "https://fcbayern.com/de/news/2026/12/fc-bayern-legends-cup-am-14.-maerz-2027"
    },
    "quellen": [
-    [
-     "muenchen.de",
-     "https://www.muenchen.de/veranstaltungen/fasching-in-muenchen"
-    ],
-    [
-     "IN München: Großer Narrhalla-Ball",
-     "https://www.in-muenchen.de/?p=1117347"
-    ],
-    [
-     "IN München: Ball der Sterne",
-     "https://www.in-muenchen.de/events/ball-der-sterne-deutsches-theater-ballsaal.html"
-    ]
+    ["FC Bayern", "https://fcbayern.com/de/news/2026/12/fc-bayern-legends-cup-am-14.-maerz-2027"],
+    ["t-online München", "https://muenchen.t-online.de/region/muenchen/id_101565370/fc-bayern-ribery-und-robben-kehren-nach-muenchen-zurueck-legends-cup-2027.html"],
+    ["FC Bayern: Ticketstatus", "https://fcbayern.com/de/tickets/status-ticketing"]
    ],
-   "berichterstattung": [
-    "muenchen.de",
-    "in-muenchen.de",
-    "abendzeitung-muenchen.de",
-    "munich.travel",
-    "rausgegangen.de"
-   ]
+   "berichterstattung": ["fcbayern.com", "t-online.de", "sapgarden.com", "hsv.de", "yahoo.com"]
   },
   {
    "id": "muc-05",
    "rubrik": "muenchen",
-   "tags": [
-    "München",
-    "Klassik",
-    "Karten",
-    "Neujahr"
-   ],
-   "kicker": "München · Klassik · Neujahr",
-   "titel": "Walzer zum Jahresstart: Neujahrskonzerte im Cuvilliés-Theater, Prinzregententheater und Herkulessaal ab 39,60 Euro",
-   "deck": "Vom Neujahrstag bis zum 17. Januar spielen Münchner Ensembles Strauß, Suppè und Vivaldi; für einige Termine gibt es noch Karten.",
+   "tags": ["München", "Show", "Karten", "Olympiahalle"],
+   "kicker": "München · Show · Olympiahalle",
+   "titel": "Holiday on Ice zeigt „Mirage“ vom 6. bis 10. Januar in der Olympiahalle – mit Lina und Michael Schulte",
+   "deck": "Die neue Eisshow setzt erstmals auf Stuntskating; neun Vorstellungen in München, Karten ab 42 Euro.",
    "text": [
-    "Wer das neue Jahr mit Walzern beginnen will, hat in München mehrere Möglichkeiten. Am Neujahrstag spielen die Residenz-Solisten zusammen mit Mitgliedern der Münchner Philharmoniker und des BR-Symphonieorchesters zweimal im Cuvilliés-Theater, um 16.30 und um 20 Uhr. Auf dem Programm stehen ausgewählte Meisterwerke der Klassik; Karten verkaufen München Ticket und Eventim, Preise nennt die Veranstaltungsseite nicht.",
-    "Die Münchner Symphoniker laden am Samstag, 2. Januar, und Sonntag, 3. Januar, jeweils um 11 Uhr ins Prinzregententheater. Unter der Leitung von Daniel Spaw erklingen Walzer und Polkas der Strauß-Dynastie, darunter die Neue Pizzicato-Polka und „Unter Donner und Blitz“, dazu Werke von Franz von Suppè, Carl Michael Ziehrer und Edward Elgars „Bavarian Dances“. Karten gibt es bei München Ticket ab 56,70 Euro.",
-    "Ebenfalls am 2. Januar, um 19.30 Uhr, gastiert das Dresdner Residenz Orchester mit „Festlicher Auftakt 2027“ im Herkulessaal der Residenz; Karten bei Eventim ab 57,90 Euro.",
-    "Günstiger ist die Münchner Neujahrs-Matinée am Sonntag, 17. Januar, um 11 Uhr im Herkulessaal: Die Kammerphilharmonie dacapo unter Franz Schottky kombiniert Vivaldis „Vier Jahreszeiten“ mit Alexander Kuralionok am Akkordeon und Strauss-Werken bis zum Kaiserwalzer. Karten kosten ab 39,60 Euro, für alle unter 25 in allen Kategorien 16,50 Euro; verkauft wird über Reservix."
+    "Holiday on Ice kommt mit seiner neuen Show „Mirage“ vom 6. bis 10. Januar 2027 in die Münchner Olympiahalle. Die Produktion hatte im November in Grefrath Weltpremiere und tourt bis Ende April durch 21 deutsche Städte. Die Handlung spielt in einem exklusiven Inselresort mit Festivalkulisse und erzählt von einem Star, der merkt, dass Freundschaft mehr zählt als das Rampenlicht. 35 Läuferinnen und Läufer aus zwölf Ländern stehen auf dem Eis, erstmals in einer Holiday-on-Ice-Show spielt Stuntskating eine zentrale Rolle, dazu kommt Luftakrobatik.",
+    "Kreativdirektor ist Robin Cousins, die Dramaturgie stammt von Kate Golledge, die Choreografie von Mark Naylor und Yebin Mok. Eine Vorstellung dauert rund zwei Stunden und 15 Minuten einschließlich Pause.",
+    "In München gibt es neun Vorstellungen: am Mittwoch, 6. Januar (Feiertag), um 16 und 19.30 Uhr, am Freitag, 8. Januar, um 16 und 19.30 Uhr, am Samstag, 9. Januar, um 12.30, 16 und 19.30 Uhr sowie am Sonntag, 10. Januar, um 15 Uhr. Zur Münchner Premiere am 6. Januar um 16 Uhr tritt die Schauspielerin und Sängerin Lina als Gaststar auf, am 10. Januar um 15 Uhr der Sänger Michael Schulte in einem Zusatztermin; die Gaststars sind nur bei diesen ausgewählten Shows dabei.",
+    "Karten gibt es laut IN München ab 42 Euro bei Eventim und über die Ticketseite von Holiday on Ice."
    ],
    "karten": {
     "vorverkauf": "läuft",
-    "termin": "Fr, 1.1. (16.30/20 Uhr); Sa/So, 2./3.1. (11 Uhr); Sa, 2.1. (19.30 Uhr); So, 17.1.2027 (11 Uhr)",
-    "ort": "Cuvilliés-Theater, Prinzregententheater, Herkulessaal",
-    "preise": "ab 39,60 € (Matinée, U25 16,50 €); Symphoniker ab 56,70 €; Dresdner ab 57,90 €",
-    "stelle": "München Ticket, Eventim, Reservix",
-    "link": "https://www.in-muenchen.de/events/neujahrskonzert-der-munchner-symphoniker.html"
+    "termin": "Mi, 6.1. bis So, 10.1.2027 (9 Shows); Lina am 6.1., 16 Uhr; Michael Schulte am 10.1., 15 Uhr",
+    "ort": "Olympiahalle",
+    "preise": "ab 42 €",
+    "stelle": "Eventim, holidayonice.com",
+    "link": "https://www.in-muenchen.de/events/holiday-on-ice.html"
    },
    "quellen": [
-    [
-     "IN München: Symphoniker",
-     "https://www.in-muenchen.de/events/neujahrskonzert-der-munchner-symphoniker.html"
-    ],
-    [
-     "IN München: Cuvilliés-Theater",
-     "https://www.in-muenchen.de/events/festkonzerte-im-cuvillies-theater-neujahrskonzert-i.html"
-    ],
-    [
-     "München Ticket/MVP: Neujahrs-Matinée",
-     "https://www.mvp.de/muenchen/veranstaltungen/muenchner-neujahrs-matinee-residenz-herkulessaal-muenchen/"
-    ]
+    ["Holiday on Ice (Presseportal)", "https://www.presseportal.de/pm/40485/6394230"],
+    ["Holiday on Ice: Gaststars", "https://holidayonice.com/de/holiday-on-ice-gaststars/"],
+    ["IN München", "https://www.in-muenchen.de/events/holiday-on-ice.html"]
    ],
-   "berichterstattung": [
-    "in-muenchen.de",
-    "mvp.de",
-    "regioactive.de",
-    "muenchenevent.de"
-   ]
+   "berichterstattung": ["presseportal.de", "holidayonice.com", "in-muenchen.de", "busplaner.de", "kulturfreak.de", "circusdream.ch", "muc-blog.com", "regioactive.de", "rausgegangen.de"]
   }
  ],
  "muenchen_schlagzeilen": [
   {
-   "titel": "Stadtrat beschließt Haushalt 2027: knapp 9,7 Milliarden Euro Ausgaben",
-   "satz": "Der Kämmerer erwartet bis Ende 2030 knapp 14,5 Milliarden Euro Schulden; OB Krause fordert einen strikten Sparkurs.",
+   "titel": "Silvester: Feuerwerksverbot in der Fußgängerzone, Böllerverbot innerhalb des Mittleren Rings",
+   "satz": "Am Marienplatz, Stachus und Viktualienmarkt ist Feuerwerk vom 31.12., 21 Uhr, bis 1.1., 2 Uhr, tabu; Raketen bleiben im Ring erlaubt.",
    "quelle": "t-online München",
-   "url": "https://muenchen.t-online.de/region/muenchen/id_101581094/muenchens-stadtrat-beschliesst-spar-haushalt-finanzlage-war-nie-so-ernst-.html"
+   "url": "https://muenchen.t-online.de/region/muenchen/id_101566464/boellerverbot-in-muenchen-diese-zonen-gelten-an-silvester.html"
   },
   {
-   "titel": "Parken wird teurer: In Altstadt und am Hauptbahnhof 3,60 statt 2,50 Euro",
-   "satz": "In den übrigen Parklizenzgebieten steigt die Tagesgebühr von 11 auf 18 Euro; der Starttermin folgt nach Umstellung der Automaten.",
+   "titel": "Umbau am Altstadtring: Tram 18 verliert morgens nur noch 30 bis 40 Sekunden statt sechs Minuten",
+   "satz": "Neue Abbiegespur und sechs optimierte Ampeln an Blumen- und Fraunhoferstraße; die Pünktlichkeit der Linie stieg im November auf 75 Prozent.",
+   "quelle": "Rathaus Umschau",
+   "url": "https://ru.muenchen.de/2026/244/Neue-Abbiegespuren-und-Ampel-Optimierung-Tram-18-und-Busse-puenktlicher-am-Altstadtring-127552"
+  },
+  {
+   "titel": "M-Bäder an Heiligabend und Silvester nur bis 14 Uhr, Neujahr von 12 bis 20 Uhr",
+   "satz": "Das gilt auch für Saunen und die Eisfläche im Prinzregentenstadion; an den Feiertagen ist in allen Saunen gemischter Betrieb.",
+   "quelle": "Rathaus Umschau",
+   "url": "https://ru.muenchen.de/pdf/2026/ru-2026-12-18.pdf"
+  },
+  {
+   "titel": "SWM führen neues Fernwärme-Preissystem ein",
+   "satz": "Kundinnen und Kunden können ab 1. Januar 2027 freiwillig wechseln; die bisherigen Verträge laufen zum 31. Dezember 2027 aus.",
    "quelle": "Rathaus Umschau",
    "url": "https://ru.muenchen.de/pdf/2026/ru-2026-12-17.pdf"
   },
   {
-   "titel": "Neues Parklizenzgebiet am Scharfreiterplatz startet am Montag",
-   "satz": "In Obergiesing-Fasangarten gilt ab 21. Dezember Bewohner- und Mischparken, Besucher dürfen mit Parkscheibe bis vier Stunden stehen.",
-   "quelle": "Rathaus Umschau",
-   "url": "https://ru.muenchen.de/pdf/2026/ru-2026-12-17.pdf"
-  },
-  {
-   "titel": "Ralph Siegel auf dem Nordfriedhof beigesetzt",
-   "satz": "Zur öffentlichen Trauerfeier kamen unter anderem Katja Ebstein, Thomas Gottschalk und Johnny Logan.",
-   "quelle": "dpa / Ad-hoc-News",
-   "url": "https://www.ad-hoc-news.de/unterhaltung/boulevard/ralph-siegel-wird-auf-muenchner-nordfriedhof-oeffentlich-beigesetzt/70683169"
-  },
-  {
-   "titel": "TSV 1860 erhöht Kapital der Profi-GmbH auf eine Million Euro",
-   "satz": "Die Erhöhung ist eine DFB-Voraussetzung für die Drittliga-Lizenz und wird laut Verein aus eigenen Mitteln bezahlt.",
-   "quelle": "sechzger.de",
-   "url": "https://sechzger.de/tsv-1860-muenchen-stellt-weichen-fuer-profifussball/"
+   "titel": "FC Bayern geht mit 2:0 gegen Werder Bremen in die Winterpause",
+   "satz": "Luis Díaz und Dayot Upamecano trafen; die Bayern rückten damit bis auf einen Punkt an Tabellenführer Dortmund heran.",
+   "quelle": "BR24 Sport",
+   "url": "https://www.sportschau.de/regional/br/br-aufatmen-vor-der-winterpause-fc-bayern-besiegt-bremen-souveraen-102.html"
   }
  ],
  "vorverkauf": [
-  {
-   "start": "2026-12-18T12:00",
-   "veranstaltung": "Emil Bulls – Thirty Years Anniversary Tour",
-   "termin": "17. und 18.12.2027",
-   "ort": "Backstage Werk",
-   "stelle": "Eventim",
-   "url": "https://www.concertvisions.net/emil-bulls-jubilaeumstour-2027/",
-   "hinweis": "exklusiver Vorverkauf"
-  },
-  {
-   "start": "2026-12-18T12:00",
-   "veranstaltung": "Grailknights – 25 Jahre",
-   "termin": "28.10.2027",
-   "ort": "Backstage",
-   "stelle": "Eventim",
-   "url": "https://www.medienkonverter.de/artikel/grailknights-feiern-25-jahre-mit-deutschland-tour-im-oktober-2027",
-   "hinweis": "exklusiver Vorverkauf"
-  },
   {
    "start": "2026-12-21",
    "veranstaltung": "Grailknights – 25 Jahre",
@@ -297,9 +179,58 @@
    "stelle": "Eventim",
    "url": "https://www.medienkonverter.de/artikel/grailknights-feiern-25-jahre-mit-deutschland-tour-im-oktober-2027",
    "hinweis": "allgemeiner Vorverkauf, laut Quelle mittags"
+  },
+  {
+   "start": "2027-01-04T19:00",
+   "veranstaltung": "Bayerische Staatsoper: <30-Karten für Februar-Vorstellungen",
+   "termin": "Februar 2027",
+   "ort": "Nationaltheater u. a.",
+   "stelle": "<30-App der Staatsoper",
+   "url": "https://www.staatsoper.de/en/lessthan30",
+   "hinweis": "abgeleitet aus der Regel „erster Montag des Vormonats, ab 19 Uhr“; 20 €, im <30-Circle 10 €"
+  },
+  {
+   "start": "2027-01-13T09:30",
+   "veranstaltung": "Münchner Opernfestspiele 2027 – Wartenummern",
+   "termin": "22.6.–31.7.2027",
+   "ort": "Nationaltheater, Prinzregententheater u. a.",
+   "stelle": "Bayerische Staatsoper (online, Telefon, Kasse)",
+   "url": "https://www.staatsoper.de/en/munich-opera-festival-2027",
+   "hinweis": "Wartenummern für den Vorverkaufstag, eine pro Kunde"
+  },
+  {
+   "start": "2027-01-16",
+   "veranstaltung": "Münchner Opernfestspiele 2027 – Vorverkaufstag",
+   "termin": "22.6.–31.7.2027",
+   "ort": "Nationaltheater",
+   "stelle": "Tageskasse Marstallplatz 5",
+   "url": "https://www.staatsoper.de/en/munich-opera-festival-2027",
+   "hinweis": "nur an der Kasse, Kategorien V–VIII der Nationaltheater-Vorstellungen"
   }
  ],
  "aktionen": [
+  {
+   "kategorie": "Sport",
+   "titel": "„Coming Home for Christmas“: Basketball für 19 Euro",
+   "anbieter": "FC Bayern Basketball",
+   "angebot": "Ab 4 Tickets in Kategorie 6 kostet jedes Ticket 19 €, Heimspiel gegen Ludwigsburg",
+   "wann": "Mo, 28.12.2026",
+   "buchen_bis": "2026-12-28",
+   "hinweis": "Gilt nur für das Spiel gegen Ludwigsburg; die Christmas-Packages S, M und L sind ausverkauft, VIP-Christmas-Package (2 VIP-Tickets, 499 €) für 28.12. und 2.1.",
+   "frueh": false,
+   "url": "https://fcbayern.com/basketball/de/news/2026-27/12/fc-bayern-basketball---christmas-packages"
+  },
+  {
+   "kategorie": "Sport",
+   "titel": "Student Hockey Nights im SAP Garden",
+   "anbieter": "EHC Red Bull München",
+   "angebot": "Vergünstigte Tickets für Studierende, Azubis und Schüler über 18 bei zwei Heimspielen",
+   "wann": "Fr, 22.1.2027 (Bremerhaven) und Fr, 29.1.2027 (Iserlohn), jeweils 19.30 Uhr",
+   "buchen_bis": "2027-01-29",
+   "hinweis": "Preis für 2027 nennt die Heimspielseite nicht; das Spiel gegen Straubing am 3.1. hat nur noch VIP-Tickets",
+   "frueh": false,
+   "url": "https://www.redbullmuenchen.de/de/tickets/heimspiele"
+  },
   {
    "kategorie": "Restaurants & Bars",
    "titel": "Silvester-Dinner im Schwarzreiter",
@@ -307,9 +238,20 @@
    "angebot": "7-Gänge-Menü mit Premium-Champagnerbegleitung und allen alkoholfreien Getränken, 650 € pro Person",
    "wann": "Do, 31.12.2026, ab 19 Uhr",
    "buchen_bis": "2026-12-31",
-   "hinweis": "Festliche Abendgarderobe; Reservierung über OpenTable; alternativ Silvester in der Schwarzreiter Tagesbar (4 Gänge, DJ, 235 €)",
+   "hinweis": "Festliche Abendgarderobe; Reservierung über OpenTable; günstiger: Silvester in der Schwarzreiter Tagesbar (4 Gänge, Champagner und Kaviar zum Aperitif, DJ ab 21 Uhr, 235 €)",
    "frueh": false,
    "url": "https://www.kempinski.com/de/hotel-vier-jahreszeiten/restaurants-bars/culinary-highlights/festive-season/silvester-dinner-champagne"
+  },
+  {
+   "kategorie": "Restaurants & Bars",
+   "titel": "Silvesterparty „Die Goldenen 20er“",
+   "anbieter": "Hotel Vier Jahreszeiten Kempinski München",
+   "angebot": "Seafood-Buffet, Live-Cooking, Trüffelpasta aus dem Parmesanlaib, Jazz- und Charleston-Band, 325 € pro Person inkl. Aperitif und Mitternachtschampagner",
+   "wann": "Do, 31.12.2026, ab 21 Uhr",
+   "buchen_bis": "2026-12-31",
+   "hinweis": "Buchung telefonisch unter 089 2125 2199 oder per Kontaktformular",
+   "frueh": false,
+   "url": "https://www.kempinski.com/de/hotel-vier-jahreszeiten/restaurants-bars/culinary-highlights/festive-season/silvester-party"
   },
   {
    "kategorie": "Restaurants & Bars",
@@ -318,40 +260,42 @@
    "angebot": "Scones, Sandwiches und weihnachtliche Patisserie, 180 € für 2 Personen inkl. 1 Glas Champagner pro Person",
    "wann": "Mi–So, 15–17 Uhr, bis 5.1.2027",
    "buchen_bis": "2027-01-05",
-   "hinweis": "Reservierung über OpenTable, telefonisch oder per E-Mail; keine Storno- und Zahlungsbedingungen auf der Seite",
+   "hinweis": "Reservierung über OpenTable oder telefonisch unter 089 2125 1745",
    "frueh": false,
    "url": "https://www.kempinski.com/de/hotel-vier-jahreszeiten/restaurants-bars/culinary-highlights/festive-season/weihnachts-afternoon-tea"
-  },
-  {
-   "kategorie": "Restaurants & Bars",
-   "titel": "Silvester im Spatenhaus an der Oper",
-   "anbieter": "Spatenhaus an der Oper (Kuffler)",
-   "angebot": "1. Stock: 6-Gänge-Menü für 149 € inkl. Champagner um Mitternacht; Erdgeschoss: Menü nach Baukasten, z. B. Kalbsfilet Wellington 49 €",
-   "wann": "Do, 31.12.2026, 17–21 Uhr oder 21.30–0.30 Uhr",
-   "buchen_bis": "2026-12-31",
-   "hinweis": "Reservierung per Telefon, E-Mail oder OpenTable; zu Anzahlung und Stornierung verweist die Seite auf die AGB",
-   "frueh": false,
-   "url": "https://www.kuffler.de/de/spatenhaus/silvester-2026.php"
   },
   {
    "kategorie": "Kino",
    "titel": "Silvester-Previews im City Kino",
    "anbieter": "City Kinos München",
-   "angebot": "Silvesterabend mit Highlights der letzten Wochen und zwei Filmen, die erst 2027 ins Kino kommen",
+   "angebot": "Silvesterabend mit Previews im City Kino an der Sonnenstraße",
    "wann": "Do, 31.12.2026",
    "buchen_bis": "2026-12-31",
-   "hinweis": "Filmtitel, Uhrzeit und Preis nennt die Seite noch nicht",
+   "hinweis": "Filmtitel, Uhrzeit und Preis nennt die Specials-Seite noch nicht",
    "frueh": false,
    "url": "https://www.city-kinos.de/en/specials/city-kino-new-years-eve-previews"
   },
   {
-   "kategorie": "Kino",
-   "titel": "Late Night Ticket",
-   "anbieter": "Mathäser",
-   "angebot": "Alle Filme ab 21.30 Uhr für 6,99 €, Aufpreis bei Zusatzformaten",
-   "wann": "So–Do ab 21.30 Uhr",
-   "regelmaessig": true,
-   "url": "https://www.mathaeser.de/mm/events/detail/late-night-deal/5496"
+   "kategorie": "Freizeit & Erlebnis",
+   "titel": "Winter Swell: 30 % auf alle Surf-Sessions",
+   "anbieter": "o2 Surftown MUC",
+   "angebot": "30 % Rabatt auf alle Sessions mit dem Code SWELL30; zusätzlich 40 % auf eine zweite Session am selben Tag (bis 28.2.2027)",
+   "wann": "ab 20.12.2026, Ende nicht genannt",
+   "buchen_bis": "2027-02-28",
+   "hinweis": "Rabatte nicht kombinierbar; zweite Session nur vor Ort am Check-in; Winter-Kit (Neoprenschuhe, Haube, Handschuhe) 10 € pro Session; Frist bezieht sich auf den Zweit-Session-Rabatt",
+   "frueh": false,
+   "url": "https://surftown.de/en/surf/deals"
+  },
+  {
+   "kategorie": "Freizeit & Erlebnis",
+   "titel": "Münchner Eiszauber am Stachus",
+   "anbieter": "Münchner Eiszauber (muenchen.de)",
+   "angebot": "Eislaufen im Zeitblock: 10.30–13 Uhr 8 € (Kinder bis 11: 6 €), abends 19.30–22 Uhr 14 € (Kinder 10 €)",
+   "wann": "täglich 10.30–22 Uhr, bis 10.1.2027",
+   "buchen_bis": "2027-01-10",
+   "hinweis": "Schlittschuh- und Helmverleih gegen Gebühr; Feiertagszeiten nennt die Seite nicht gesondert",
+   "frueh": false,
+   "url": "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/muenchner-eiszauber"
   },
   {
    "kategorie": "Sport",
@@ -363,67 +307,13 @@
    "url": "https://fcbayern.com/basketball/de/tickets/ticket-angebote"
   },
   {
-   "kategorie": "Freizeit & Erlebnis",
-   "titel": "Winter Swell: 20 % auf alle Surf-Sessions",
-   "anbieter": "o2 Surftown MUC",
-   "angebot": "20 % Rabatt auf alle Sessions mit dem Code SWELL20; zusätzlich 40 % auf eine zweite Session am selben Tag",
-   "wann": "bis 28.2.2027",
-   "buchen_bis": "2027-02-28",
-   "hinweis": "Zweite Session nur vor Ort am Check-in buchbar und nicht mit anderen Rabatten kombinierbar; Winter-Kit (Neoprenschuhe, Haube, Handschuhe) 10 € pro Session",
-   "frueh": false,
-   "url": "https://surftown.de/en/surf/deals"
-  },
-  {
-   "kategorie": "Freizeit & Erlebnis",
-   "titel": "MVG Christkindltram",
-   "anbieter": "MVG",
-   "angebot": "Gut 30-minütige Adventsfahrt durch die Altstadt; Erwachsene 5 €, Kinder (6–14) 3 €, unter 6 frei",
-   "wann": "Fr ab 15.30 Uhr, Sa/So ab 11 Uhr, letzte Fahrt 19.15 Uhr, bis 20.12.2026",
-   "buchen_bis": "2026-12-20",
-   "hinweis": "Abfahrt an der Wendeschleife Sendlinger Tor; Online-Tickets, Restkarten am Kiosk vor Ort",
-   "frueh": false,
-   "url": "https://www.swm.de/unternehmen/presse/pressemitteilungen/2026/11-2026/mvg-christkindltram-2026-weihnachten"
-  },
-  {
-   "kategorie": "Freizeit & Erlebnis",
-   "titel": "Münchner Eiszauber am Stachus",
-   "anbieter": "Münchner Eiszauber (muenchen.de)",
-   "angebot": "Eislaufen am Karlsplatz im Zeitblock: vormittags 8 € (Kinder bis 11: 6 €), abends 19.30–22 Uhr 14 € (Kinder 10 €)",
-   "wann": "täglich 10.30–22 Uhr, bis 10.1.2027",
-   "buchen_bis": "2027-01-10",
-   "hinweis": "Günstigster Block ist 10.30–13 Uhr; Schlittschuh- und Helmverleih gegen Gebühr; Motto-Abende wie „Tracht on Ice“",
-   "frueh": false,
-   "url": "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/muenchner-eiszauber"
-  },
-  {
-   "kategorie": "Theater & Konzerte",
-   "titel": "Spielzeit-Abo 2027",
-   "anbieter": "GOP Varieté-Theater München",
-   "angebot": "Vier Shows 2027 (Playback, Urban Soul, wild boys, Spotlight) auf besten verfügbaren Plätzen, 215 € statt 256 €",
-   "wann": "Shows vom 22.1.2027 bis 23.1.2028",
-   "hinweis": "Je Show ein übertragbarer Code; nicht für Premieren, Neujahrsgala und Gastspiele; keine Bestellfrist genannt",
-   "frueh": true,
-   "url": "https://www.variete.de/muenchen/events/spielzeit-abo"
-  },
-  {
-   "kategorie": "Theater & Konzerte",
-   "titel": "Preview-Rabatt: „Falco meets Amadeus“ und „Cinderella“",
-   "anbieter": "Deutsches Theater München",
-   "angebot": "25 % auf den Ticketpreis der ersten Vorstellung (Preview) jeder Produktion",
-   "wann": "Di, 29.12.2026 (Falco meets Amadeus); Mi, 6.1.2027 (Cinderella)",
-   "buchen_bis": "2027-01-06",
-   "hinweis": "Gilt nur für die Preview; alternativ ShowCard für 25 € mit bis zu 25 % auf alle Shows für ein Jahr",
-   "frueh": true,
-   "url": "https://www.deutsches-theater.de/angebote/"
-  },
-  {
    "kategorie": "Theater & Konzerte",
    "titel": "10-Euro-Tickets unter 30",
    "anbieter": "Residenztheater",
    "angebot": "Unter 30, Schüler und Studierende: 10 € in Platzgruppen 4–7, ab 14 Tage vorher",
    "wann": "laufend",
    "regelmaessig": true,
-   "url": "https://residenztheater.de/en/tickets/young-at-resi"
+   "url": "https://www.residenztheater.de/en/tickets/young-at-resi"
   },
   {
    "kategorie": "Museen",
@@ -438,10 +328,19 @@
    "kategorie": "Museen",
    "titel": "Halber Preis am Dienstag",
    "anbieter": "Kunsthalle München",
-   "angebot": "50 % auf alle Tickets, aktuell „Barcelona moderna. Von Gaudí bis Picasso“",
-   "wann": "jeden Dienstag (außer Feiertage)",
+   "angebot": "Dienstags in der Regel halber Eintritt, Feiertage ausgenommen",
+   "wann": "jeden Dienstag",
    "regelmaessig": true,
-   "url": "https://www.kunsthalle-muc.de/informationen/"
+   "url": "https://muenchen.de/sehenswuerdigkeiten/museen/guenstige-und-kostenlose-museen-muenchen"
+  },
+  {
+   "kategorie": "Museen",
+   "titel": "Open Haus im Haus der Kunst",
+   "anbieter": "Haus der Kunst",
+   "angebot": "Letzter Freitag im Monat, 16–22 Uhr, Eintritt frei",
+   "wann": "letzter Freitag im Monat",
+   "regelmaessig": true,
+   "url": "https://muenchen.de/sehenswuerdigkeiten/museen/guenstige-und-kostenlose-museen-muenchen"
   },
   {
    "kategorie": "Museen",
@@ -465,23 +364,53 @@
  "gewinnspiele": [
   {
    "art": "gewinnspiel",
+   "titel": "München-Ticket-Gutschein",
+   "anbieter": "Hallo München",
+   "gewinn": "1 Gutschein über 150 € für München Ticket",
+   "bis": "2026-12-21",
+   "teilnahme": "Online-Formular mit Stichwort „Gutschein“, Schluss Mo, 21.12., 12 Uhr",
+   "pruefung": "Münchner Wochenzeitung, eigene Seite, keine Kosten oder Kaufpflicht genannt, AGB und Datenschutz verlinkt; am 21.12. geprüft",
+   "url": "https://www.hallo-muenchen.de/gewinnspiele/muenchen-ticket-weihnachts-gewinnspiel-wir-schenken-euch-live-momente-im-wert-von-150-94620632.html"
+  },
+  {
+   "art": "gewinnspiel",
    "titel": "Tollwood-Silvesterparty auf der Theresienwiese",
    "anbieter": "IN München",
-   "gewinn": "5 × 2 Karten für die Party am 31.12.2026, 19–6 Uhr",
+   "gewinn": "5 × 2 Karten für die Party am 31.12.2026",
    "bis": "2026-12-21",
    "teilnahme": "Online-Formular",
-   "pruefung": "etabliertes Stadtmagazin, eigene Seite, Formular ohne Kosten oder Kaufpflicht, Teilnahmebedingungen verlinkt; am 18.12. geprüft",
+   "pruefung": "etabliertes Stadtmagazin, eigene Seite, Formular ohne Kosten oder Kaufpflicht, Teilnahmebedingungen verlinkt; am 21.12. geprüft",
    "url": "https://www.in-muenchen.de/verlosungen/die-grosse-tollwood-silvester-party-am-31-12-26-auf-der-theresienwiese.html"
+  },
+  {
+   "art": "gewinnspiel",
+   "titel": "Riverdance 30 in der Olympiahalle",
+   "anbieter": "Hallo München",
+   "gewinn": "2 × 2 Karten für So, 28.2.2027, 19 Uhr",
+   "bis": "2026-12-22",
+   "teilnahme": "Online-Formular mit Stichwort „Riverdance“, Schluss Di, 22.12., 12 Uhr",
+   "pruefung": "Münchner Wochenzeitung, eigene Seite, keine Kosten oder Kaufpflicht genannt, AGB und Datenschutz verlinkt; am 21.12. geprüft",
+   "url": "https://www.hallo-muenchen.de/gewinnspiele/jubilaeumstournee-2027-riverdance-30-die-neue-generation-wir-verlosen-tickets-94637251.html"
   },
   {
    "art": "gewinnspiel",
    "titel": "Muffat Winterfest im Muffatwerk",
    "anbieter": "IN München",
-   "gewinn": "3 × 2 Karten für den 5.1.2027, 20.30 Uhr (Gästeliste)",
+   "gewinn": "3 × 2 Karten für den 5.1.2027 (Gästeliste)",
    "bis": "2026-12-29",
    "teilnahme": "Online-Formular",
-   "pruefung": "etabliertes Stadtmagazin, eigene Seite, Formular ohne Kosten oder Kaufpflicht, Teilnahmebedingungen verlinkt; am 18.12. geprüft",
+   "pruefung": "etabliertes Stadtmagazin, eigene Seite, Formular ohne Kosten oder Kaufpflicht, Teilnahmebedingungen verlinkt; am 21.12. geprüft",
    "url": "https://www.in-muenchen.de/verlosungen/muffat-winterfest-am-5-1-27-im-muffatwerk.html"
+  },
+  {
+   "art": "gewinnspiel",
+   "titel": "Paul Holland im Heppel & Ettlich",
+   "anbieter": "IN München",
+   "gewinn": "3 × 2 Karten für So, 17.1.2027, 20 Uhr (Gästeliste)",
+   "bis": "2027-01-10",
+   "teilnahme": "Online-Formular",
+   "pruefung": "etabliertes Stadtmagazin, eigene Seite, Formular ohne Kosten oder Kaufpflicht, Teilnahmebedingungen verlinkt; am 21.12. geprüft",
+   "url": "https://www.in-muenchen.de/verlosungen/paul-holland-am-17-1-27-im-heppel-ettlich.html"
   },
   {
    "art": "gewinnspiel",
@@ -490,7 +419,7 @@
    "gewinn": "3 × 2 Karten für den 9.2.2027, 20 Uhr",
    "bis": "2027-01-14",
    "teilnahme": "Online-Formular",
-   "pruefung": "etabliertes Stadtmagazin, eigene Seite, Formular ohne Kosten oder Kaufpflicht, Teilnahmebedingungen verlinkt; am 18.12. geprüft",
+   "pruefung": "etabliertes Stadtmagazin, eigene Seite, Formular ohne Kosten oder Kaufpflicht, Teilnahmebedingungen verlinkt; am 21.12. geprüft",
    "url": "https://www.in-muenchen.de/verlosungen/helge-schneider-am-9-2-27-in-der-isarphilharmonie.html"
   },
   {
@@ -500,8 +429,18 @@
    "gewinn": "5 × 2 Karten für den 7.2.2027, 20 Uhr",
    "bis": "2027-01-14",
    "teilnahme": "Online-Formular",
-   "pruefung": "etabliertes Stadtmagazin, eigene Seite, Formular ohne Kosten oder Kaufpflicht, Teilnahmebedingungen verlinkt; am 18.12. geprüft",
+   "pruefung": "etabliertes Stadtmagazin, eigene Seite, Formular ohne Kosten oder Kaufpflicht, Teilnahmebedingungen verlinkt; am 21.12. geprüft",
    "url": "https://www.in-muenchen.de/verlosungen/editors-am-7-2-27-in-der-muffathalle.html"
+  },
+  {
+   "art": "gewinnspiel",
+   "titel": "Sleeping With Sirens in der TonHalle",
+   "anbieter": "IN München",
+   "gewinn": "5 × 2 Karten für Mo, 22.2.2027, 19.30 Uhr",
+   "bis": "2027-01-14",
+   "teilnahme": "Online-Formular",
+   "pruefung": "etabliertes Stadtmagazin, eigene Seite, Formular ohne Kosten oder Kaufpflicht, Teilnahmebedingungen verlinkt; am 21.12. geprüft",
+   "url": "https://www.in-muenchen.de/verlosungen/sleeping-with-sirens-am-22-2-27-in-der-tonhalle.html"
   },
   {
    "art": "gewinnspiel",
@@ -510,17 +449,47 @@
    "gewinn": "5 × 2 Karten für den 18.3.2027, 20 Uhr",
    "bis": "2027-01-14",
    "teilnahme": "Online-Formular",
-   "pruefung": "etabliertes Stadtmagazin, eigene Seite, Formular ohne Kosten oder Kaufpflicht, Teilnahmebedingungen verlinkt; am 18.12. geprüft",
+   "pruefung": "etabliertes Stadtmagazin, eigene Seite, Formular ohne Kosten oder Kaufpflicht, Teilnahmebedingungen verlinkt; am 21.12. geprüft",
    "url": "https://www.in-muenchen.de/verlosungen/the-warning-am-18-3-27-im-zenith.html"
+  },
+  {
+   "art": "gewinnspiel",
+   "titel": "„Die Csárdásfürstin“ in der Pasinger Fabrik",
+   "anbieter": "IN München",
+   "gewinn": "3 × 2 Karten für den 22.1.2027, 19 Uhr",
+   "bis": "2027-01-14",
+   "teilnahme": "Online-Formular",
+   "pruefung": "etabliertes Stadtmagazin, eigene Seite, Formular ohne Kosten oder Kaufpflicht, Teilnahmebedingungen verlinkt; am 21.12. geprüft",
+   "url": "https://www.in-muenchen.de/verlosungen/csardasfuerstin-pasinger-fabrik-22-januar.html"
+  },
+  {
+   "art": "gewinnspiel",
+   "titel": "Malaka Hostel in der Backstage Halle",
+   "anbieter": "IN München",
+   "gewinn": "2 × 2 Karten für Fr, 22.1.2027, 20 Uhr (Gästeliste)",
+   "bis": "2027-01-15",
+   "teilnahme": "Online-Formular",
+   "pruefung": "etabliertes Stadtmagazin, eigene Seite, Formular ohne Kosten oder Kaufpflicht, Teilnahmebedingungen verlinkt; am 21.12. geprüft",
+   "url": "https://www.in-muenchen.de/verlosungen/malaka-hostel-am-22-1-27-in-der-backstage-halle.html"
+  },
+  {
+   "art": "gewinnspiel",
+   "titel": "Dave Hause & The Mermaid im Technikum",
+   "anbieter": "IN München",
+   "gewinn": "3 × 2 Karten für Do, 28.1.2027, 20 Uhr (Gästeliste)",
+   "bis": "2027-01-21",
+   "teilnahme": "Online-Formular",
+   "pruefung": "etabliertes Stadtmagazin, eigene Seite, Formular ohne Kosten oder Kaufpflicht, Teilnahmebedingungen verlinkt; am 21.12. geprüft",
+   "url": "https://www.in-muenchen.de/verlosungen/dave-hause-the-mermaid-am-28-1-27-im-technikum.html"
   },
   {
    "art": "gewinnspiel",
    "titel": "Tricky in der Muffathalle",
    "anbieter": "IN München",
-   "gewinn": "3 × 2 Karten für den 30.1.2027 (Gästeliste)",
+   "gewinn": "3 × 2 Karten für den 30.1.2027, 20 Uhr (Gästeliste)",
    "bis": "2027-01-23",
    "teilnahme": "Online-Formular",
-   "pruefung": "etabliertes Stadtmagazin, eigene Seite, Formular ohne Kosten oder Kaufpflicht, Teilnahmebedingungen verlinkt; am 18.12. geprüft",
+   "pruefung": "etabliertes Stadtmagazin, eigene Seite, Formular ohne Kosten oder Kaufpflicht, Teilnahmebedingungen verlinkt; am 21.12. geprüft",
    "url": "https://www.in-muenchen.de/verlosungen/tricky-am-30-1-27-in-der-muffathalle.html"
   },
   {
@@ -528,9 +497,9 @@
    "regelmaessig": true,
    "titel": "Bayerische Staatsoper: Karten unter 30",
    "anbieter": "Bayerische Staatsoper",
-   "gewinn": "Ausgewählte Vorstellungen für 20 €, im <30-Circle 10 €",
-   "teilnahme": "Registrierung mit Altersnachweis; Verkauf am ersten Montag im Monat ab 19 Uhr, max. 2 Karten pro Vorstellung",
-   "pruefung": "Veranstalter selbst, eigene Seite; am 15.12. geprüft",
+   "gewinn": "Oper und Ballett für 20 €, im <30-Circle 10 €, inkl. MVV",
+   "teilnahme": "Registrierung mit Altersnachweis in der <30-App; Verkauf am ersten Montag des Vormonats ab 19 Uhr, max. 2 Karten pro Vorstellung",
+   "pruefung": "Veranstalter selbst, eigene Seite; am 21.12. geprüft",
    "url": "https://www.staatsoper.de/en/lessthan30"
   }
  ]
