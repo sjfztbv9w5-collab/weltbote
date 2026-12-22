@@ -1,0 +1,2727 @@
+{
+ "datum": "2026-12-22",
+ "datumszeile": "Dienstag, den 22. Dezember 2026",
+ "redaktionsschluss": "6.20 Uhr",
+ "kurse_stand": "Stand: Aktienindizes Schlusskurse vom Montag, 21. Dezember 2026 (Veränderung zum Freitag; Nasdaq = Nasdaq Composite); US-Rendite Schluss Montag (Veränderung zum Freitag); Gold (Kassa) später US-Handel Montag, 23.12 Uhr MEZ (Veränderung zum Freitag); Brent und EUR/USD früher Asienhandel Dienstag, 22. Dezember (Veränderung zum Montagabend); Bitcoin früher Asienhandel Dienstag (nahezu unverändert)",
+ "kolophon": "Auswahl der Weltnachrichten nach ihrem Gewicht auf den Titelseiten großer internationaler Medien am 22. Dezember 2026. Alle Texte sind eigene Zusammenfassungen, die Originalquelle ist jeweils verlinkt.",
+ "kurse": [
+  {
+   "name": "DAX",
+   "wert": "25.787",
+   "veraenderung": "+1,3 %",
+   "richtung": "up"
+  },
+  {
+   "name": "S&P 500",
+   "wert": "7.349",
+   "veraenderung": "+0,7 %",
+   "richtung": "up"
+  },
+  {
+   "name": "Nasdaq",
+   "wert": "25.017",
+   "veraenderung": "+0,5 %",
+   "richtung": "up"
+  },
+  {
+   "name": "Brent",
+   "wert": "90,20 $",
+   "veraenderung": "-0,5 %",
+   "richtung": "down"
+  },
+  {
+   "name": "Gold",
+   "wert": "3.617 $",
+   "veraenderung": "-1,1 %",
+   "richtung": "down"
+  },
+  {
+   "name": "Bitcoin",
+   "wert": "45.031 $",
+   "veraenderung": "±0,0 %",
+   "richtung": "flat"
+  },
+  {
+   "name": "EUR/USD",
+   "wert": "1,0690",
+   "veraenderung": "-0,1 %",
+   "richtung": "down"
+  },
+  {
+   "name": "US 10 J.",
+   "wert": "5,01 %",
+   "veraenderung": "+0,03 Pp.",
+   "richtung": "up"
+  }
+ ],
+ "artikel": [
+  {
+   "id": "welt-01",
+   "rubrik": "welt",
+   "tags": [
+    "Irak",
+    "Iran-Krieg",
+    "USA"
+   ],
+   "kicker": "Irak · Iran-Krieg",
+   "titel": "Vier verkohlte Leichen auf der Straße nach Basra: Eine Drohne trifft ein Auto mit Kataib-Hisbollah-Kämpfern und Iranern – Bagdad spricht von „eklatanter Verletzung“ seiner Souveränität",
+   "deck": "Nach einem Bericht von Axios steckten die USA hinter dem Angriff in der Provinz Dhi Kar; Pentagon und Zentralkommando schweigen, Teheran verlangt eine Erklärung.",
+   "text": [
+    "Auf der Fernstraße zwischen Bagdad und Basra hat am Montagabend eine Drohne ein Zivilfahrzeug getroffen und in Brand gesetzt. Im Bezirk al-Batha in der südirakischen Provinz Dhi Kar wurden vier verkohlte Leichen aus dem Wrack geborgen, der Fahrer kam verletzt in ein Krankenhaus. Die vom Iran unterstützte Miliz Kataib Hisbollah bestätigte den Tod von vier ihrer Kämpfer und nannte sie namentlich; eine Sicherheitsquelle sprach von einem ranghohen Kommandeur unter den Toten. Nach Angaben der Nachrichtenagentur AP, die sich auf drei irakische Milizvertreter beruft, waren unter den Opfern ein Kommandeur und drei iranische Berater mit Verbindungen zu den Revolutionsgarden. Irans Generalkonsul in Basra, Mustafa al-Tarafi, bestätigte den Tod dreier Iraner, ohne Namen oder Zugehörigkeit zu nennen.",
+    "Zu dem Angriff bekannte sich niemand. Das US-Portal Axios meldete, die Vereinigten Staaten hätten ihn gegen iranische Kräfte ausgeführt; das US-Zentralkommando und das Pentagon lehnten eine Stellungnahme ab. Al Jazeera konnte die US-Urheberschaft nicht unabhängig bestätigen, verweist aber darauf, dass Washington in der Vergangenheit ähnliche Schläge gegen iranische und iranisch verbündete Kommandeure im Irak geführt hat. Kataib Hisbollah machte den „zionistisch-amerikanischen Feind“ verantwortlich und sprach von einem „abscheulichen Verbrechen“. Teheran verlangte laut der Agentur Mehr eine offizielle Erklärung.",
+    "Ministerpräsident Ali al-Zaidi nannte den Angriff eine „eklatante Verletzung“ der Souveränität und des Völkerrechts und ordnete eine sofortige Untersuchung an; eine Sonderkommission soll den Fall prüfen. Irakisches Gebiet dürfe nicht zum Schauplatz für das „Begleichen von Rechnungen“ werden, erklärte der Sicherheitsinformationsdienst. Die Vereinten Nationen mahnten, allein die irakische Regierung müsse über den Einsatz von Waffen verfügen. Am Abend erklärte Iran zudem, ein Patriot-Raketenabwehrsystem in Kuwait angegriffen zu haben; die Revolutionsgarden reklamierten den Angriff für sich.",
+    "Der Angriff trifft Bagdad mitten in dem Versuch, die Kontrolle über bewaffnete Gruppen zurückzugewinnen. Al-Zaidi geht seit November gegen Kataib Hisbollah vor; die Miliz hatte sich auf Anordnung der Regierung aus einer Stadt südlich von Bagdad zurückgezogen. Am selben Montag einigten sich Bagdad und die kurdische Regionalregierung darauf, die Sicherung der internationalen Grenzen gemeinsam zu koordinieren – unter Führung der irakischen Armee und mit dem erklärten Ziel, den Ölschmuggel einzudämmen."
+   ],
+   "quellen": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/21/iraq-orders-probe-after-flagrant-violation-drone-strike-kills-four"
+    ],
+    [
+     "Al Jazeera (Liveblog)",
+     "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/21/iraq-kurdish-authorities-reach-border-deal-amid-tensions"
+    ]
+   ],
+   "berichterstattung": [
+    "aljazeera.com",
+    "thestar.com.my"
+   ]
+  },
+  {
+   "id": "welt-02",
+   "rubrik": "welt",
+   "tags": [
+    "Malaysia",
+    "Regierung"
+   ],
+   "kicker": "Malaysia · Regierungskrise",
+   "titel": "Alle Minister treten ab: Die Nationale Front entzieht Premier Anwar Ibrahim das Vertrauen – er regiert mit knapper Mehrheit weiter",
+   "deck": "Das Bündnis um die frühere Staatspartei UMNO verlässt die Einheitsregierung; Anwar bildet sein Kabinett um und übernimmt selbst das Innenministerium.",
+   "text": [
+    "Malaysias Einheitsregierung hat ihren wichtigsten Partner verloren. Die Nationale Front (Barisan Nasional), zu der die einst dominierende Partei UMNO gehört, erklärte am Montag, sie habe das Vertrauen in Premierminister Anwar Ibrahim verloren. Bündnischef Ahmad Zahid Hamidi, bislang Vizepremier, kündigte an, dass alle Minister und stellvertretenden Minister der Allianz ihre Ämter niederlegen.",
+    "Anwar zeigte sich unbeeindruckt. Seine Regierung verfüge weiterhin über eine „komfortable Mehrheit“ im Parlament, erklärte er und dankte den Parteien von der malaiischen Halbinsel sowie aus den Ostteilstaaten Sarawak und Sabah, die in der Koalition bleiben. Das sei ein „solides Fundament“, um bis zum Ende der Legislaturperiode zu regieren. Zugleich bildete er das Kabinett um: Neuer Vizepremier wird der UMNO-Politiker Mohamed Khaled Nordin. Anwar übernimmt selbst das Innenministerium, das Finanzressort, das er bislang führte, geht an Johan Mahmood Merian.",
+    "Rechnerisch stützt sich Anwar nun auch auf 13 Oppositions- und unabhängige Abgeordnete, die ihm Anfang des Jahres Unterstützung bis zum Ende der Wahlperiode zugesagt hatten. Ohne die Nationale Front bleibt ihm aber nur eine knappe Mehrheit; die Zweidrittelmehrheit für Verfassungsänderungen, etwa die versprochene Begrenzung auf zwei Amtszeiten für Regierungschefs, fehlt ihm.",
+    "Anwars Bündnis hatte die Wahl 2022 zwar gewonnen, aber keine eigene Mehrheit erreicht und deshalb mit der Nationalen Front koaliert. Vergangene Woche hatte Anwar von Versuchen gesprochen, die Regierung zu stürzen. Zahid wies das als Ablenkungsmanöver zurück: Die UMNO fordere die sofortige Auflösung des Parlaments und Neuwahlen. Regulär muss bis Februar 2028 gewählt werden, Anwar könnte aber vorzeitig Wahlen ausrufen."
+   ],
+   "quellen": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim"
+    ]
+   ],
+   "berichterstattung": [
+    "aljazeera.com"
+   ]
+  },
+  {
+   "id": "welt-03",
+   "rubrik": "welt",
+   "tags": [
+    "Serbien",
+    "Korruption",
+    "Russland"
+   ],
+   "kicker": "Serbien · Justiz",
+   "titel": "Neun Festnahmen in Novi Sad: Serbiens früherer Regierungschef Vučević kommt in Haft – Vučić spricht von „politischer Verfolgung“",
+   "deck": "Am selben Tag weist Moskau jede Verbindung zur Explosion in der Sprengstofffabrik Prva Iskra zurück, während EU-Ermittler von Eurojust eintreffen.",
+   "text": [
+    "In Serbien ist der frühere Ministerpräsident Miloš Vučević festgenommen worden. Die Höhere Staatsanwaltschaft in Novi Sad bestätigte am Montag die Festnahme von insgesamt neun Personen. Ihnen werden Amtsmissbrauch, Geldwäsche und Steuerhinterziehung vorgeworfen. Vučević soll in seiner Zeit als Bürgermeister von Novi Sad (2012 bis 2022) einer Privatfirma über überhöhte Entschädigungen für Grundstücksenteignungen rund 301.000 Dollar an öffentlichen Geldern verschafft haben. Die Staatsanwaltschaft wirft ihm eine „rechtswidrige und ineffiziente Verwendung“ des städtischen Haushalts vor.",
+    "Vučević war im Mai 2024 Regierungschef geworden und im Januar darauf zurückgetreten, nach Protesten wegen des Einsturzes eines Betonvordachs am Bahnhof von Novi Sad, bei dem 16 Menschen starben. Der im Oktober abgewählte Präsident Aleksandar Vučić bestätigte die Festnahme im Sender Pink TV und sagte, die Behörden durchsuchten gerade die Wohnung seines Vertrauten. Er sprach von „politischem Missbrauch und politischer Verfolgung“ und warf der Studentenbewegung „revolutionären Terror“ vor. Das von Studenten getragene Bündnis hatte die Wahl mit einem Antikorruptionsprogramm gewonnen, hat aber noch keine Regierung gebildet.",
+    "Ebenfalls am Montag wies Russland Berichte zurück, hinter den Explosionen in der Sprengstofffabrik Prva Iskra in Barić vom 12. Dezember zu stecken. Die „New York Times“ hatte berichtet, US-Geheimdienste hielten den russischen Militärgeheimdienst GRU für möglicherweise verantwortlich. Wirtschaftsminister Maxim Reschetnikow sagte bei einem Besuch in Belgrad, die Beziehungen stünden unter einer „Informationsattacke“, und verlangte eine objektive Untersuchung unter russischer Beteiligung. Ein Team der EU-Justizbehörde Eurojust sollte am Montag in Serbien eintreffen; auch Großbritannien und die USA haben Hilfe angeboten. Die EU-Kommission zeigte sich „zutiefst besorgt“."
+   ],
+   "quellen": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/21/serbian-police-arrest-former-pm-and-eight-others-over-corruption"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/21/russia-rejects-links-to-serbia-blast-as-eu-investigators-launch-probe"
+    ]
+   ],
+   "berichterstattung": [
+    "aljazeera.com"
+   ]
+  },
+  {
+   "id": "welt-04",
+   "rubrik": "welt",
+   "tags": [
+    "USA",
+    "Iran-Krieg",
+    "Kongress"
+   ],
+   "kicker": "Vereinigte Staaten · Iran-Krieg",
+   "titel": "Ein „Hoffnungszertifikat“ für Teheran: Trump wirft den Demokraten nach dem gescheiterten Verteidigungsgesetz vor, dem Iran zu helfen – in Hormus fahren nur noch rund zwölf Schiffe am Tag",
+   "deck": "Der Präsident beharrt darauf, die USA würden den Krieg „trotzdem gewinnen“; Außenminister Rubio sieht kein baldiges Ende.",
+   "text": [
+    "Nach dem Scheitern des Verteidigungshaushalts im Senat hat Präsident Donald Trump die Demokraten scharf angegriffen. Mit ihrer Blockade hätten sie dem Iran ein „Hoffnungszertifikat“ ausgestellt, schrieb er am Montag auf seiner Plattform Truth Social. Der Iran verliere „schwer“ und wolle kapitulieren oder einen Deal schließen. Der Schritt werde „Zeit und Leben kosten“, die USA würden aber „trotzdem GEWINNEN“.",
+    "Das rund 1,1 Billionen Dollar schwere Gesetz für das Haushaltsjahr 2027 war mit 56 zu 42 Stimmen an einer Verfahrenshürde gescheitert. Es ist das erste Mal seit 65 Jahren, dass der Kongress kein jährliches Verteidigungsgesetz verabschiedet. Die Demokraten lehnten die weitere Finanzierung des Krieges gegen den Iran und die Gesamtkosten ab. Senatorin Tammy Duckworth sagte, sie werde nichts „abnicken“, was Trump erlaube, weiter Geld für den Krieg auszugeben; der unabhängige Senator Bernie Sanders verwies auf das 3.000 Seiten starke Paket. Ein Übergangsgesetz sichert die Finanzierung des Militärs bis März, enthält aber keine Grenzen für den Krieg. Im Januar übernehmen die Demokraten die Mehrheit in beiden Kammern.",
+    "Außenminister Marco Rubio sagte dem Sender Fox News, der Krieg sei einer Lösung nicht nahe, die Welt habe sich aber darauf eingestellt, und der Ölfluss durch die Straße von Hormus habe sich weitgehend erholt. Die Zahlen zeigen zuletzt einen Rückgang: Nach iranischen Angriffen im Dezember sank die Zahl der Durchfahrten von 42 am 1. Dezember auf etwa zwölf pro Tag in der Woche vor dem 20. Dezember. Die USA und Israel hatten den Krieg am 28. Februar begonnen; eine Waffenruhe brach im Juli zusammen, seither blockiert die US-Marine iranische Häfen."
+   ],
+   "quellen": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/21/trump-says-iran-given-hope-certificate-after-pentagon-funding-bill-fails"
+    ]
+   ],
+   "berichterstattung": [
+    "aljazeera.com"
+   ]
+  },
+  {
+   "id": "welt-05",
+   "rubrik": "welt",
+   "tags": [
+    "Libanon",
+    "Justiz",
+    "Beirut"
+   ],
+   "kicker": "Libanon · Hafenexplosion",
+   "titel": "Mehr als sechs Jahre nach der Katastrophe im Hafen: Ermittlungsrichter Bitar erlässt Haftbefehle gegen Libanons früheren Armeechef Kahwaji und einen Ex-Geheimdienstchef",
+   "deck": "Die Explosion vom 4. August 2020 tötete mindestens 220 Menschen; zur Rechenschaft gezogen wurde bislang niemand.",
+   "text": [
+    "Im Verfahren um die verheerende Explosion im Hafen von Beirut hat Ermittlungsrichter Tarek Bitar Haftbefehle gegen zwei frühere Spitzen des Sicherheitsapparats erlassen. Betroffen sind nach Angaben eines Al-Jazeera-Korrespondenten General Jean Kahwaji, der die libanesischen Streitkräfte von 2008 bis 2017 kommandierte, sowie Camille Daher, in den Jahren 2016 und 2017 Chef des Militärgeheimdienstes. Welche Vorwürfe den beiden im Einzelnen gemacht werden, wurde zunächst nicht bekannt.",
+    "Bei der Explosion am 4. August 2020 waren mindestens 220 Menschen getötet und etwa 6.500 verletzt worden. Bitar hatte zuvor bereits 30 Personen vorgeladen, darunter nach Berichten auch den damaligen Ministerpräsidenten Hassan Diab. Seine Ermittlungen gelten als politisch hochbrisant: Im libanesischen System genießen die Eliten seit Langem nahezu völlige Straflosigkeit, und juristische Schritte gegen sie werden häufig als politisch motiviert dargestellt.",
+    "Unter Überlebenden und Angehörigen ist die Wut über die fehlende Aufarbeitung groß; sie richtet sich vor allem gegen die politische Führung des Landes. Stellungnahmen der Beschuldigten oder der Regierung lagen zunächst nicht vor. Die Haftbefehle fallen in eine Phase innenpolitischer Spannungen: Am Wochenende waren bei einer Kundgebung von Hisbollah-Anhängern in Beirut Schüsse gefallen, Präsident und Hisbollah liefern sich einen offenen Machtkampf."
+   ],
+   "quellen": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/21/lebanon-judge-issues-arrest-warrant-for-ex-army-chief-over-beirut-blast"
+    ],
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies"
+    ]
+   ],
+   "berichterstattung": [
+    "aljazeera.com"
+   ]
+  },
+  {
+   "id": "welt-06",
+   "rubrik": "welt",
+   "tags": [
+    "Sudan",
+    "Bergbau",
+    "Unglück"
+   ],
+   "kicker": "Sudan · Grubenunglück",
+   "titel": "Eine Leiter bricht im Schacht: Beim Einsturz einer Goldmine im Osten Sudans sterben mehr als 30 Bergleute",
+   "deck": "Das Unglück in der Provinz Kassala ist bereits das zweite schwere binnen drei Monaten; Gold finanziert im Bürgerkrieg auch die RSF-Miliz.",
+   "text": [
+    "Beim Einsturz einer Goldmine im Osten Sudans sind am Montag mehr als 30 Menschen ums Leben gekommen. Das Unglück ereignete sich in der Mine Al-Karkara im Bezirk Nahr Atbara in der Provinz Kassala. Die Nachrichtenagentur Reuters berief sich auf zwei Regierungsvertreter, die Agentur AFP meldete sogar mindestens 43 Tote. Nach Angaben der staatlichen Sudanese Mineral Resources Company war im Schacht eine Leiter gebrochen, was das Unglück auslöste. Alle Eingeschlossenen seien geborgen worden, ein Team soll die Ursache untersuchen.",
+    "Erst vor rund drei Monaten waren beim Einsturz einer Mine in der Provinz West-Kordofan mindestens 70 Menschen gestorben. Sudan gehört zu den größten Goldproduzenten Afrikas, das Edelmetall ist eine der wichtigsten Einnahmequellen der Wirtschaft, die seit Beginn des Bürgerkriegs im April 2023 weiter verfallen ist. Der Bergbau gilt als extrem gefährlich und kaum reguliert; der größte Teil des Goldes stammt aus Kleinbergbau, bei dem Quecksilber zum Einsatz kommt.",
+    "Die Goldeinnahmen spielen auch im Krieg eine Rolle: Sie helfen, die Miliz Rapid Support Forces (RSF) zu finanzieren, die gegen die Armee kämpft. Die Regierung wirft den Vereinigten Arabischen Emiraten vor, die RSF zu unterstützen; die Emirate weisen das zurück."
+   ],
+   "quellen": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/21/sudan-gold-mine-collapse-kills-at-least-30-people"
+    ]
+   ],
+   "berichterstattung": [
+    "aljazeera.com"
+   ]
+  },
+  {
+   "id": "welt-07",
+   "rubrik": "welt",
+   "tags": [
+    "Cyberangriffe",
+    "Spanien",
+    "Australien"
+   ],
+   "kicker": "Europa · Cybersicherheit",
+   "titel": "Erst die Bahn, jetzt die Verkehrsbehörde: Ein Cyberangriff legt Dienste der spanischen DGT lahm – auch Libyens Regierung und Australiens Innenministerium melden Attacken",
+   "deck": "Spaniens Datenschutzbehörde zählt 8.853 gemeldete Datenpannen in diesem Jahr; Premier Albanese verspricht, Australiens Lieferketten zu schützen.",
+   "text": [
+    "Spaniens Verkehrs- und Verkehrssicherheitsbehörde DGT ist Ziel eines Cyberangriffs geworden. Einige ihrer Dienste seien betroffen, teilte die Behörde am Montag auf X mit und warnte vor „vorübergehenden Störungen in den kommenden Tagen“. Welche Dienste ausgefallen sind, sagte die DGT nicht; sie sollen „schrittweise“ wiederhergestellt werden. Man habe „außergewöhnliche Maßnahmen“ ergriffen, die Daten der Bürger seien geschützt.",
+    "Erst zwei Tage zuvor war die staatliche Bahngesellschaft Renfe angegriffen worden, dabei wurden persönliche Daten registrierter Nutzer ihrer Website erbeutet. In den vergangenen Monaten trafen Angriffe in Spanien außerdem die Steuerbehörde, den Flughafenbetreiber Aena, den Pharmakonzern Grifols, die Nationale Transplantationsorganisation und den Zahlungsdienstleister Redsys. Die Datenschutzbehörde erhielt in diesem Jahr 8.853 Meldungen über Datenpannen, mehr als dreimal so viele wie im Vorjahr, allein 1.767 davon im November. Sie führt das auf immer raffiniertere, KI-gestützte Angriffe zurück.",
+    "Auch anderswo häuften sich die Attacken: Libyens Regierung meldete am Montag einen Angriff auf ihre Server, Australiens Innenministerium war bereits am Sonntag ins Visier geraten. Al Jazeera und die Nachrichtenagentur Reuters berichteten über die Serie. Premierminister Anthony Albanese kündigte angesichts einer Welle von Cyberangriffen an, die Lieferketten des Landes zu schützen."
+   ],
+   "quellen": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/21/spains-traffic-authority-hit-by-cyberattack-services-disrupted"
+    ],
+    [
+     "The Star",
+     "https://www.thestar.com.my/news/world/2026/12/22/australia039s-albanese-vows-to-protect-supply-chains-amid-wave-of-cyberattacks"
+    ]
+   ],
+   "berichterstattung": [
+    "aljazeera.com",
+    "thestar.com.my"
+   ]
+  },
+  {
+   "id": "welt-08",
+   "rubrik": "welt",
+   "tags": [
+    "Westjordanland",
+    "Israel",
+    "Palästinenser"
+   ],
+   "kicker": "Nahost · Westjordanland",
+   "titel": "Bis zum 7. Januar selbst abreißen: Israel ordnet in Anata bei Jerusalem den Abriss von elf Gebäuden an – die Bewohner verweisen auf palästinensische Baugenehmigungen",
+   "deck": "Betroffen ist ein Viertel in Zone B, wo laut Oslo-Abkommen die Palästinensische Autonomiebehörde für Bauplanung zuständig ist; Israel beruft sich auf „Sicherheit und allein Sicherheit“.",
+   "text": [
+    "Israelische Behörden haben Bewohner des Viertels al-Buqan in Anata, nordöstlich von Ostjerusalem im besetzten Westjordanland, angewiesen, elf Gebäude selbst abzureißen. Sieben davon werden seit Jahren von Familien bewohnt, betroffen ist auch ein Gewerbebetrieb, von dem Dutzende Beschäftigte leben. Die Verfügungen gingen am 7. Dezember ein; die Eigentümer haben bis zum 7. Januar 2027 Zeit. Kommen sie dem nicht nach, drohen Geldstrafen oder die Rechnung für einen Abriss durch israelische Behörden.",
+    "Das Viertel liegt in Zone B, in der nach dem Oslo-II-Abkommen von 1995 die Palästinensische Autonomiebehörde für Planung und Bauordnung zuständig ist, Israel aber die Sicherheitskontrolle behält. Anwohner Mohammed Salama sagt, die Eigentümer besäßen palästinensische Baugenehmigungen; in den Häusern lebten Familien mit je sechs oder sieben Mitgliedern. Die israelischen Behörden wiesen alle Einwände des Anwalts der Bewohner zurück und beriefen sich auf „Sicherheit und allein Sicherheit“. Manche Gebäude stehen seit mehr als 15 Jahren, einige mindestens 100 Meter von der israelischen Sperranlage entfernt.",
+    "Bürgermeister Bassam Mousa zufolge ging den Verfügungen ein Urteil des Obersten Gerichts Israels voraus; die Gemeinde wartet auf die Antwort auf eine Petition dagegen. Das Gouvernement Jerusalem sprach von einem Eingriff in kommunale Befugnisse. Laut dem UN-Nothilfebüro OCHA wurden allein vom 8. bis 14. Dezember im Westjordanland einschließlich Ostjerusalems 30 Bauten zerstört oder zwangsweise abgerissen, 60 Menschen verloren ihr Zuhause, darunter 27 Kinder."
+   ],
+   "quellen": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/21/israel-orders-palestinians-near-jerusalem-to-demolish-their-own-homes"
+    ],
+    [
+     "Arab News",
+     "https://www.arabnews.pk/middle-east/israeli-issues-demolition-orders-for-palestinian-properties-near-jerusalem-3009514"
+    ]
+   ],
+   "berichterstattung": [
+    "aljazeera.com",
+    "arabnews.pk",
+    "english.wafa.ps"
+   ]
+  },
+  {
+   "id": "welt-09",
+   "rubrik": "welt",
+   "tags": [
+    "Niger",
+    "Nigeria",
+    "Flucht"
+   ],
+   "kicker": "Westafrika · Vertreibung",
+   "titel": "Frist bis Silvester: Niger vertreibt die arabischen Mahamid-Nomaden – fast 15.000 sind schon nach Nigeria und in den Tschad geflohen",
+   "deck": "Die Militärregierung begründet die Ausweisung mit Waffenschmuggel; das UN-Flüchtlingshilfswerk warnt, Tausende könnten staatenlos werden.",
+   "text": [
+    "Niger treibt die Ausweisung der Mahamid-Araber voran, einer traditionell nomadischen Viehzüchter-Minderheit mit historischen Wurzeln im Tschad und im Sudan. Viele von ihnen hatten sich in den 1970er- und 1980er-Jahren in der Region Diffa im Südosten Nigers niedergelassen, nachdem sie vor Dürre und Konflikten im Tschad geflohen waren. Im vergangenen Monat ordnete die Regierung an, dass sie das Land bis zum 31. Dezember verlassen müssen. Berichten zufolge umstellten Soldaten Gemeindemitglieder zum Morgengebet und forderten sie zum Gehen auf.",
+    "Nach vorläufigen Zahlen des UN-Flüchtlingshilfswerks UNHCR sind mindestens 14.759 Menschen nach Nigeria und in den Tschad geflohen. Der nigerianische Bundesstaat Yobe zählt 12.998 Ankömmlinge aus 1.878 Haushalten. Viele leben in provisorischen Lagern oder unter freiem Himmel, mit wenig Wasser und Obdach. Die Kosten für eine Fahrt sind nach Angaben Betroffener auf eine Million Naira gestiegen, umgerechnet rund 716 Dollar.",
+    "Nigers Regierung beruft sich auf die nationale Sicherheit und wirft Angehörigen der Gemeinschaft unter anderem Waffenschmuggel vor; der Gouverneur von Diffa sagt, die Maßnahme richte sich gegen Einzelne, nicht gegen die gesamte Gemeinschaft. Die Mahamid bestreiten, bewaffnete Gruppen zu unterstützen. Nigerias Antiterror-Koordinator Adamu Laka erklärte, unter den Ankömmlingen sei kein Terrorist identifiziert worden. Human Rights Watch verurteilte die Ausweisung, das UNHCR warnt, der Entzug von Pässen und Ausweisen könne Tausende staatenlos machen. Eine ähnliche Anordnung war 2006 nach Intervention der Nachbarstaaten ausgesetzt worden."
+   ],
+   "quellen": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/21/why-mahamid-arabs-are-fleeing-niger-for-nigeria"
+    ],
+    [
+     "Africanews",
+     "https://www.africanews.com/amp/2026/12/17/thousands-of-arab-nomads-expelled-by-niger-flee-to-nigeria/"
+    ]
+   ],
+   "berichterstattung": [
+    "aljazeera.com",
+    "africanews.com",
+    "orf.at",
+    "wsoctv.com",
+    "arabnews.pk",
+    "saharareporters.com",
+    "businessday.ng",
+    "thenewhumanitarian.org",
+    "modernghana.com",
+    "news.un.org",
+    "dhnet.be",
+    "kuwaittimes.com"
+   ]
+  },
+  {
+   "id": "welt-10",
+   "rubrik": "welt",
+   "tags": [
+    "Ecuador",
+    "El Niño",
+    "Unwetter"
+   ],
+   "kicker": "Südamerika · El Niño",
+   "titel": "Zweite Flut binnen zwei Wochen: In Ecuadors Provinz Manabí steigt die Zahl der Toten auf 19 – seit August hat El Niño im Land mindestens 85 Menschen getötet",
+   "deck": "Schlamm und Geröll begraben San Vicente und Manta; die EU sagt rund 1,3 Millionen Dollar Soforthilfe zu.",
+   "text": [
+    "Die Unwetter durch das ungewöhnlich starke Klimaphänomen El Niño fordern in Ecuador weitere Opfer. Nach heftigen Regenfällen am Freitag ist die Zahl der Toten in der Küstenprovinz Manabí auf 19 gestiegen, wie die nationale Katastrophenschutzbehörde am Sonntag mitteilte. Ein Mensch wird in der Küstenstadt San Vicente noch vermisst. Schlamm, Felsbrocken und Trümmer haben dort und in Manta ganze Straßenzüge begraben.",
+    "Für San Vicente war es bereits die zweite Flut binnen zwei Wochen: Am 5. Dezember waren dort sechs Menschen ums Leben gekommen, nach Sturzfluten und einem Erdrutsch, der Dutzende Häuser verschüttete, wurden Ausnahmezustand und Katastrophengebiet ausgerufen. Die Streitkräfte retteten 55 Menschen samt ihren Haustieren per Hubschrauber, ein Such- und Rettungsteam traf am Samstagabend ein. In Manta lösten 14 Stunden Dauerregen Überschwemmungen aus, bei denen drei Menschen starben. Betroffen sind auch Tosagua, Sucre und Chone.",
+    "Inzwischen gilt ein Ausnahmezustand für ganz Ecuador. Seit wegen El Niño Ende August Alarm ausgelöst wurde, sind landesweit mindestens 85 Menschen durch Unwetter ums Leben gekommen. Die Europäische Union sagte rund 1,3 Millionen Dollar für Lebensmittel, Trinkwasser und sanitäre Versorgung zu. Auch Peru, Uruguay, Argentinien und Brasilien sind von den Folgen des Wetterphänomens betroffen."
+   ],
+   "quellen": [
+    [
+     "Al Jazeera",
+     "https://www.aljazeera.com/news/2026/12/21/death-toll-rises-to-19-in-ecuador-floods-linked-to-el-nino"
+    ]
+   ],
+   "berichterstattung": [
+    "aljazeera.com",
+    "stuttgarter-zeitung.de"
+   ]
+  },
+  {
+   "id": "wirt-01",
+   "rubrik": "wirtschaft",
+   "tags": [
+    "Fusionen",
+    "Großbritannien",
+    "Konsumgüter"
+   ],
+   "kicker": "Wirtschaft · Tabakindustrie",
+   "titel": "Vierter Anlauf vor Fristende am 24. Dezember: Altria und Japan Tobacco erhöhen erneut ihr Gebot für Imperial Brands",
+   "deck": "Dreimal hat der britische Tabakkonzern abgelehnt, zuletzt 38 Pfund je Aktie in bar; nun legen die beiden Bieter abermals nach.",
+   "text": [
+    "Der Marlboro-Hersteller Altria und Japan Tobacco halten an ihren Übernahmeplänen für Imperial Brands fest. Wie die Nachrichtenagentur dpa-AFX am Montag berichtete, haben die beiden Konzerne ihr Gebot für den britischen Tabakkonzern erneut erhöht. Imperial hatte zuvor drei Offerten zurückgewiesen. Die Höhe des neuen Angebots ging aus den der Redaktion zugänglichen Meldungen nicht hervor.",
+    "Die Bieter hatten ihr Gebot binnen weniger Tage mehrfach aufgestockt: Nach indikativen Barofferten von 36,40 Pfund am 12. Dezember und 37,40 Pfund am 15. Dezember boten sie zuletzt 38 Pfund je Aktie. Das bewertete Imperial mit rund 28,8 Milliarden Pfund (34,4 Milliarden Euro) und entsprach einem Aufschlag von 25,4 Prozent auf den Schlusskurs von 30,30 Pfund am 25. November, dem letzten Handelstag vor Bekanntwerden des Interesses. Zusätzlich sollten die Aktionäre zwei Dividenden von je 41,68 Pence behalten dürfen. Der Verwaltungsrat lehnte einstimmig ab: Das Angebot unterbewerte das Unternehmen deutlich, die Dividenden stünden den Aktionären ohnehin zu. Verwaltungsratschef John Rishton betonte das Vertrauen in die eigenständige Zukunft, signalisierte aber Bereitschaft, weitere Vorschläge zu prüfen.",
+    "Nach den bisherigen Plänen würde Altria Imperial übernehmen, Japan Tobacco das US-Geschäft erhalten. Imperial hatte erst im November angekündigt, wegen der schwachen Nachfrage nach Zigaretten rund 4.600 Stellen zu streichen, fast ein Fünftel der Belegschaft. Japan Tobacco wiederum muss einen Milliardenschlag verkraften, seit Russlands Präsident Wladimir Putin das russische Geschäft des Konzerns unter Zwangsverwaltung gestellt hat.",
+    "Viel Zeit bleibt nicht: Nach britischem Übernahmerecht müssen Altria und Japan Tobacco bis zum 24. Dezember um 17 Uhr ein verbindliches Angebot ankündigen oder von ihren Plänen Abstand nehmen, sofern die Übernahmekommission die Frist nicht verlängert."
+   ],
+   "quellen": [
+    [
+     "Lebensmittel Zeitung (dpa-AFX)",
+     "https://www.lebensmittelzeitung.net/industrie/nachrichten/tabakbranche-altria-und-japan-tobacco-erhoehen-erneut-uebernahmegebot-fuer-imperial-brands-195008"
+    ],
+    [
+     "Proactive Investors",
+     "https://www.proactiveinvestors.com/companies/news/1103734"
+    ],
+    [
+     "Börse Online (dpa-AFX)",
+     "https://www.boerse-online.de/dpa-afx/altria-und-japan-tobacco-erhoehen-druck-auf-imperial-brands-573529.html"
+    ]
+   ],
+   "berichterstattung": [
+    "lebensmittelzeitung.net",
+    "proactiveinvestors.com",
+    "boerse-online.de"
+   ]
+  },
+  {
+   "id": "wirt-02",
+   "rubrik": "wirtschaft",
+   "tags": [
+    "Schifffahrt",
+    "Versicherungen",
+    "Iran-Krieg"
+   ],
+   "kicker": "Schifffahrt · Versicherungen",
+   "titel": "Rund 7 statt 5 Prozent des Schiffswerts: Die Kriegsrisikoprämien für Fahrten durch Hormus steigen wieder – für einen 100-Millionen-Dollar-Tanker sind das etwa 7 Millionen",
+   "deck": "Makler berichten nach der jüngsten Angriffswelle auf Schiffe im Golf von höheren Sätzen und schrumpfenden Rabatten für Reedereien.",
+   "text": [
+    "Die Versicherung gegen Kriegsrisiken für Schiffe, die die Straße von Hormus passieren, ist nach der jüngsten Serie von Angriffen deutlich teurer geworden. Nach Angaben von David Smith, Leiter des Schifffahrtsgeschäfts beim Makler McGill and Partners, liegen die Prämien derzeit bei etwa 7 Prozent des Schiffswerts, nach rund 5 Prozent in den Wochen zuvor. Für einen Tanker im Wert von 100 Millionen Dollar bedeutet das eine Prämie von etwa 7 Millionen Dollar für eine Durchfahrt. Zeitweise seien Sätze von bis zu 10 Prozent verlangt worden, berichtete die Nachrichtenagentur Bloomberg.",
+    "Auch die Nachlässe, die Versicherer langjährigen Kunden ohne Schadensfälle gewähren, schrumpfen. Laut Smith sanken solche Rabatte teilweise von 50 auf etwa 25 Prozent. Stammkunden zahlten allerdings mitunter nur ein Viertel bis ein Drittel des Listenpreises. Marcus Baker, globaler Schifffahrtschef des Maklers Marsh, sprach von wachsender Nervosität im Markt und einem insgesamt steigenden Trend.",
+    "Hintergrund ist die Ausweitung der iranischen Angriffe auf Schiffe in der Region. Der Risikoberater Orbital Risk Intelligence zählte zuletzt 14 getroffene Schiffe binnen vier Tagen, so viele wie seit Kriegsbeginn nicht. Trotz der Gefahr blieb der Ölfluss bislang hoch: Nach Daten des Schiffsverfolgungsdienstes Kpler lagen die Ölexporte aus dem Nahen Osten Anfang Dezember im Schnitt bei rund 23 Millionen Barrel pro Tag und damit nahe dem Vorkriegsniveau.",
+    "Für Reedereien und Ölhändler sind die Prämien ein erheblicher Kostenfaktor. Wie lange die höheren Sätze gelten, hängt nach Einschätzung der Makler vom weiteren Verlauf der Angriffe ab."
+   ],
+   "quellen": [
+    [
+     "gCaptain (Bloomberg)",
+     "https://gcaptain.com/hormuz-war-insurance-costs-rise-after-latest-wave-of-attacks/"
+    ],
+    [
+     "Claims Journal",
+     "https://www.claimsjournal.com/news/national/2026/12/21/341943.htm"
+    ],
+    [
+     "Transport Topics",
+     "https://ttnews.com/articles/hormuz-war-insurance-costs"
+    ]
+   ],
+   "berichterstattung": [
+    "gcaptain.com",
+    "claimsjournal.com",
+    "ttnews.com"
+   ]
+  },
+  {
+   "id": "wirt-03",
+   "rubrik": "wirtschaft",
+   "tags": [
+    "Handel",
+    "Cybersicherheit",
+    "Australien"
+   ],
+   "kicker": "Australien · Einzelhandel",
+   "titel": "14 Millionen gestohlene Datensätze, leere Regale: Woolworths bleibt nach dem Hackerangriff bis ins neue Jahr ohne Onlineshop – Lieferanten arbeiten mit Papier und Stift",
+   "deck": "Australiens größte Supermarktkette verteilt Ware teils von Hand, Bauern drosseln ihre Ernte; Konzernchefin Bardwell spricht von einer „bitter enttäuschenden Zeit“.",
+   "text": [
+    "Die australische Supermarktkette Woolworths kämpft mit den wirtschaftlichen Folgen zweier Cyberangriffe. Der Onlineshop soll nach Angaben des Unternehmens erst 2027 wieder stufenweise öffnen; Konzernchefin Amanda Bardwell sprach von „Wochen“, idealerweise deutlich vor Ostern. Bei den Angriffen am 4. und 8. Dezember erbeuteten die Täter zusammen rund 14 Millionen Datensätze mit Namen, E-Mail-Adressen, Telefonnummern, Geburtsdaten und Treuekartendaten. Woolworths erwirkte vor dem Obersten Gericht von New South Wales eine Anordnung gegen die Veröffentlichung der Daten.",
+    "Die Störung reicht weit in die Lieferkette. Einige Verteilzentren arbeiten nach Berichten des Senders SBS inzwischen manuell, in manchen Filialen sind die Regale dünn bestückt. Besonders schwierig sei die Belieferung mit Fleisch, Frischware und Milchprodukten; das Unternehmen verlagert Lieferungen zwischen Bundesstaaten und Regionen. Lieferanten berichten von stornierten Bestellungen und von Abläufen, die vorübergehend wieder auf Papier laufen.",
+    "Für Erzeuger ist das ein teures Problem. Ein Erdbeerbauer aus Albany in Westaustralien halbierte seine Produktion, weil sich die Ernte ohne sichere Abnahme nicht lohne. Michael Guerin, Chef des Bauernverbands National Farmers' Federation, mahnte, Landwirte könnten ihre Produktion nicht einfach abschalten. Bardwell nannte die Lage für die Lieferanten „bitter enttäuschend“. Entschädigungen hat Woolworths nicht zugesagt, will aber Fall für Fall prüfen; eine Schadenssumme nannte der Konzern nicht.",
+    "Woolworths ist nicht das einzige betroffene Unternehmen: Auch der Baumarktkonzern Bunnings, die Post und die Bank NAB meldeten Angriffe oder Störungen. Premierminister Anthony Albanese berief eine Sitzung des Nationalen Kabinetts zu der Angriffswelle ein."
+   ],
+   "quellen": [
+    [
+     "SBS News",
+     "https://www.sbs.com.au/news/article/woolworths-online-shopping-stopped-until-2027/qx3os8veh"
+    ],
+    [
+     "SupplyChainBrain",
+     "https://www.supplychainbrain.com/general-scm/sc-security-risk-mgmt/article/16581773/australias-woolworths-online-services-suspended-until-2027"
+    ]
+   ],
+   "berichterstattung": [
+    "sbs.com.au",
+    "techradar.com",
+    "supplychainbrain.com",
+    "claimsjournal.com",
+    "english.ahram.org.eg",
+    "gadgetreview.com",
+    "forbes.com.au",
+    "trtworld.com",
+    "yourvalley.net",
+    "rttnews.com",
+    "newsofbahrain.com",
+    "secnews.gr",
+    "securities.io",
+    "smartcompany.com.au",
+    "itwire.com",
+    "bleepingcomputer.com"
+   ]
+  },
+  {
+   "id": "wirt-04",
+   "rubrik": "wirtschaft",
+   "tags": [
+    "Versicherungen",
+    "Übernahme",
+    "USA"
+   ],
+   "kicker": "Versicherungen · Übernahme",
+   "titel": "Rund 1,2 Milliarden Dollar für 600.000 versicherte Tiere: Der US-Autoversicherer Progressive kauft Fetch Pet Insurance von Warburg Pincus",
+   "deck": "Der Konzern will Kunden mit möglichst vielen Policen an sich binden – und steigt in einen Markt ein, in dem erst etwa jedes zwanzigste Haustier versichert ist.",
+   "text": [
+    "Der amerikanische Versicherer Progressive übernimmt den Tierversicherer Fetch Pet Insurance. Verkäufer ist der Finanzinvestor Warburg Pincus, der Kaufpreis liegt bei rund 1,2 Milliarden Dollar in bar, wie Progressive mitteilte. Der Abschluss steht unter den üblichen Bedingungen, darunter behördliche Genehmigungen; einen Termin nannte das Unternehmen nicht.",
+    "Fetch arbeitet als sogenannter Managing General Agent, also als Vermittler mit eigener Zeichnungsvollmacht, und versichert nach Unternehmensangaben mehr als 600.000 Tiere. Die Policen werden online sowie über Tierheime, Züchter und Tierarztpraxen vertrieben, das Risiko tragen Gesellschaften der Axis-Gruppe. Die Wurzeln reichen bis 2003 zurück, als die Gründer Chris und Natasha Ashton die US-Lizenz für die Marke Petplan erwarben; erste Policen wurden 2007 verkauft. Warburg Pincus übernahm das Geschäft 2019, seit 2022 heißt es Fetch.",
+    "Progressive-Strategiechef Dan Witalec begründete den Kauf damit, dass Kunden mit mehreren Produkten dem Konzern länger treu blieben; Ziel sei, die erste Adresse für Versicherungen und andere Finanzbedürfnisse zu werden. Fetch-Chef Paul Guyardo nannte Progressive das „perfekte Zuhause“. Progressive bietet über die Marke Pets Best bereits seit mehr als 15 Jahren Tierpolicen an.",
+    "Der Markt gilt als wenig erschlossen. Nach Zahlen des Branchenverbands NAPHIA sind in den USA rund 7 Millionen Haustiere versichert, drei Viertel davon Hunde – das entspricht nur etwa 5 Prozent aller Tiere. Mit Chubb, Nationwide, MetLife und Lemonade sind bereits mehrere große Versicherer in dem Geschäft aktiv."
+   ],
+   "quellen": [
+    [
+     "Insurance Journal",
+     "https://www.insurancejournal.com/news/national/2026/12/18/896490.htm"
+    ],
+    [
+     "Insurance Business",
+     "https://www.insurancebusinessmag.com/us/news/mergers-acquisitions/progressive-bets-1-2-billion-on-pet-insurance-with-fetch-acquisition-601666.aspx"
+    ],
+    [
+     "Progressive (SEC-Mitteilung)",
+     "https://www.sec.gov/Archives/edgar/data/0000080661/000008066126000396/progressivedecember2026ann.htm"
+    ]
+   ],
+   "berichterstattung": [
+    "insurancejournal.com",
+    "insurancebusinessmag.com",
+    "coverager.com",
+    "finviz.com",
+    "pulse2.com",
+    "quiverquant.com",
+    "beinsure.com",
+    "sovereignmagazine.com",
+    "finimize.com"
+   ]
+  },
+  {
+   "id": "wirt-05",
+   "rubrik": "wirtschaft",
+   "tags": [
+    "Amazon",
+    "Patente",
+    "Justiz"
+   ],
+   "kicker": "Vereinigte Staaten · Patentrecht",
+   "titel": "525 Millionen Dollar gestrichen: Ein US-Berufungsgericht hebt das Patenturteil gegen Amazons Cloudsparte auf – die Ansprüche von Kove gelten als „abstrakt“",
+   "deck": "Der Federal Circuit verweist den Streit um Patente zur verteilten Datenspeicherung zurück nach Illinois; über eine neue Schadenssumme müsste erneut verhandelt werden.",
+   "text": [
+    "Amazon Web Services (AWS) muss vorerst keine 525 Millionen Dollar an den Speicherspezialisten Kove IO zahlen. Das für Patentsachen zuständige Bundesberufungsgericht, der Federal Circuit in Washington, hob in einer Grundsatzentscheidung vom 17. Dezember das Urteil einer Jury in Illinois auf. Die Geschworenen hatten AWS die Verletzung von drei Kove-Patenten zur Speicherung und Abfrage von Daten über verteilte Netzwerke bescheinigt und die Summe als Lizenzgebühren zugesprochen; Vorsatz hatten sie nicht festgestellt. Kove hatte bereits im Dezember 2018 geklagt.",
+    "Die Berufungsrichter um Sharon Prost kamen zu dem Schluss, dass die Patentansprüche im ersten Schritt der vom Supreme Court im Fall Alice entwickelten Prüfung auf eine abstrakte Idee gerichtet seien. Sie verlangten keine neue Hardware und beschrieben keine Verbesserung der Computerfunktion selbst; die verwendeten Hash-Funktionen ordnete das Gericht als im Kern gedanklichen Vorgang mit einem mathematischen Algorithmus ein. Abstrakte Ideen sind nach US-Recht nur dann patentfähig, wenn ein zusätzliches erfinderisches Konzept hinzukommt.",
+    "Auch die Schadensberechnung fiel durch: Der Gutachter von Kove habe nicht nachvollziehbar begründet, warum mindestens die Hälfte des Werts, rund 517 Millionen Dollar, auf die Patente entfalle; seine Aussage hätte nicht zugelassen werden dürfen. Das Bezirksgericht in Illinois muss nun den zweiten Prüfungsschritt nachholen. Halten die Patente stand, wäre ein neues Verfahren allein über die Höhe des Schadenersatzes fällig."
+   ],
+   "quellen": [
+    [
+     "IPWatchdog",
+     "https://ipwatchdog.com/2026/12/18/federal-circuit-vacates-525-million-damages-award-against-aws/"
+    ],
+    [
+     "The Star (Reuters)",
+     "https://www.thestar.com.my/tech/tech-news/2026/12/18/us-appeals-court-overturns-525-million-patent-verdict-against-amazon"
+    ],
+    [
+     "Bloomberg Law",
+     "https://news.bgov.com/ip-law/amazon-web-services-erases-525-million-patent-verdict-on-appeal"
+    ]
+   ],
+   "berichterstattung": [
+    "ipwatchdog.com",
+    "thestar.com.my",
+    "news.bgov.com",
+    "gvwire.com",
+    "fourweekmba.com",
+    "the420.in",
+    "ctol.digital",
+    "claimsjournal.com"
+   ]
+  },
+  {
+   "id": "wirt-06",
+   "rubrik": "wirtschaft",
+   "tags": [
+    "Konjunktur",
+    "Arbeitsmarkt",
+    "Deutschland"
+   ],
+   "kicker": "Wirtschaft · Arbeitsmarkt",
+   "titel": "Zum Jahresende wieder mehr Zurückhaltung: Laut Ifo-Beschäftigungsbarometer will vor allem der Handel verstärkt Stellen abbauen",
+   "deck": "Die Unternehmen in Deutschland planen weniger Neueinstellungen; im Handel hat sich der Trend zum Personalabbau zuletzt leicht verstärkt.",
+   "text": [
+    "Die Unternehmen in Deutschland halten sich zum Jahresende wieder stärker mit Neueinstellungen zurück und planen erneut, Personal abzubauen. Das geht aus dem jüngsten Beschäftigungsbarometer des Münchner Ifo-Instituts hervor, über das die Nachrichtenagentur dpa-AFX am Montag berichtete. Besonders betroffen ist der Handel: Dort hat sich der Trend zum Stellenabbau zuletzt leicht verstärkt. Eine Branche sucht dagegen weiterhin zusätzliche Fachkräfte. Genaue Indexwerte lagen der Redaktion nicht vor.",
+    "Damit trübt sich das Bild nach einer Phase vorsichtiger Stabilisierung wieder ein. Ende September war das Barometer zum dritten Mal in Folge gestiegen, auf 95,1 Punkte. Schon damals war der Handel mit einem Saldo von minus 12,8 Punkten das Schlusslicht unter den Wirtschaftsbereichen, während allein die Dienstleister mit plus 0,7 leicht positiv lagen. „Der Arbeitsmarkt stabilisiert sich“, hatte Ifo-Umfrageleiter Klaus Wohlrabe seinerzeit gesagt, „eine echte Erholung ist aber noch nicht in Sicht.“ In Industrie und Handel würden weiterhin Stellen abgebaut.",
+    "Die Zurückhaltung fällt in ein schwieriges Umfeld für den Einzelhandel, der mit dem Weihnachtsgeschäft unzufrieden ist. Zugleich häufen sich die Pleiten: Nach Berechnungen der Auskunftei Creditreform gab es 2026 rund 26.200 Unternehmensinsolvenzen, so viele wie seit 2012 nicht mehr. Betroffen waren etwa 305.000 Beschäftigte nach 285.000 im Vorjahr; einer der größten Fälle war die Warenhauskette Galeria mit mehr als 10.000 Mitarbeitern."
+   ],
+   "quellen": [
+    [
+     "Lebensmittel Zeitung (dpa-AFX)",
+     "https://www.lebensmittelzeitung.net/handel/nachrichten/ifo-beschaeftigungsbarometer-handel-will-wieder-verstaerkt-stellen-abbauen-195007"
+    ],
+    [
+     "CIO (dpa, September)",
+     "https://www.cio.de/article/4227537/unternehmen-drosseln-stellenabbau-wer-jetzt-wieder-it-profis-sucht.html"
+    ],
+    [
+     "Börsen-Zeitung (Creditreform)",
+     "https://www.boersen-zeitung.de/unternehmen-branchen/so-viele-firmenpleiten-wie-seit-14-jahren-nicht"
+    ]
+   ],
+   "berichterstattung": [
+    "lebensmittelzeitung.net"
+   ]
+  },
+  {
+   "id": "wirt-07",
+   "rubrik": "wirtschaft",
+   "tags": [
+    "Landwirtschaft",
+    "Deutschland"
+   ],
+   "kicker": "Wirtschaft · Landwirtschaft",
+   "titel": "Drittkleinste Menge seit zehn Jahren: Deutschlands Obstbauern ernten deutlich weniger Äpfel – Hitze, Dürre und Hagel setzen den Bäumen zu",
+   "deck": "Nach dem starken Vorjahr mit 1,138 Millionen Tonnen fällt die Apfelernte 2026 laut Statistischem Bundesamt um einiges geringer aus; Baden-Württemberg meldet schwere Ausfälle.",
+   "text": [
+    "Die deutschen Obstbauern haben 2026 deutlich weniger Äpfel geerntet als im Vorjahr. Nach Angaben des Statistischen Bundesamts, über die die Nachrichtenagentur dpa-AFX am Montag berichtete, war es die drittniedrigste Erntemenge der vergangenen zehn Jahre. Trockenheit, Hitze und Hagel hatten vielen Apfelbäumen zugesetzt. Besonders schwer waren die Ernteausfälle in Baden-Württemberg; eine andere wichtige Anbauregion schnitt dagegen besser ab.",
+    "Der Rückgang folgt auf ein sehr gutes Jahr: 2025 hatten die Betriebe 1,138 Millionen Tonnen Äpfel eingebracht, die zweithöchste Ernte eines Jahrzehnts. 2024 waren es nur 872.000 Tonnen gewesen, die zweitniedrigste Menge der vorangegangenen zehn Jahre.",
+    "Wie groß das Minus ausfällt, hatte sich bereits im Sommer abgezeichnet. In ihrer Schätzung vom August, die auf Umfragen vom Juli beruhte, rechneten die Statistiker mit rund 934.000 Tonnen. Das wären 17,9 Prozent oder 204.000 Tonnen weniger als 2025 und 5,4 Prozent weniger als im Zehnjahresdurchschnitt von 986.900 Tonnen. Die Anbaufläche lag bei 32.700 Hektar, der erwartete Ertrag bei rund 28,6 Tonnen je Hektar. Besser sah es damals bei Pflaumen und Zwetschgen aus: Für sie wurden 49.300 Tonnen erwartet, 11,5 Prozent mehr als im langjährigen Mittel."
+   ],
+   "quellen": [
+    [
+     "Lebensmittel Zeitung (dpa-AFX)",
+     "https://www.lebensmittelzeitung.net/industrie/nachrichten/statistisches-bundesamt-apfelernte-faellt-deutlich-geringer-aus-195006"
+    ],
+    [
+     "Top Agrar (Schätzung August)",
+     "https://www.topagrar.com/panorama/news/apfelernte-fallt-2026-unter-zehnjahresschnitt-20028307.html"
+    ],
+    [
+     "Statistisches Bundesamt (Ernte 2025)",
+     "https://www.destatis.de/DE/Presse/Pressemitteilungen/2025/12/PD25_464_412.html"
+    ]
+   ],
+   "berichterstattung": [
+    "lebensmittelzeitung.net",
+    "topagrar.com"
+   ]
+  },
+  {
+   "id": "fin-01",
+   "rubrik": "finanzen",
+   "tags": [
+    "USA",
+    "Aktien"
+   ],
+   "kicker": "Finanzen · Aktienmärkte · USA",
+   "titel": "7.349 Punkte, vierter Gewinntag in Folge: Alphabet und Broadcom ziehen den S&P 500 nach oben – Anthropic fällt am ersten Tag im Nasdaq 100",
+   "deck": "Die großen Cloud-Konzerne tragen die Wall Street, bei den Chipwerten bremst die Debatte über schärfere Exportkontrollen.",
+   "text": [
+    "Die Wall Street hat ihre Erholung zum Start in die verkürzte Weihnachtswoche fortgesetzt. Der S&P 500 stieg am Montag um 47,83 Punkte oder 0,7 Prozent auf 7.349,16 Punkte, es war der vierte Gewinntag in Folge. Der Dow Jones legte um 225,20 Punkte oder 0,5 Prozent auf 49.799,83 Punkte zu, der Nasdaq Composite um 0,5 Prozent auf 25.017,28 Punkte. Seit Jahresbeginn liegt der S&P 500 damit 7,4 Prozent im Plus. Nach Angaben von Trading Economics steuerte der Index auf die stärkste Vier-Tage-Rally seit April 2025 zu und machte seinen Dezember-Verlust fast wett.",
+    "Getragen wurde der Anstieg von den großen Technologiekonzernen: Alphabet gewann 2,7 Prozent, Amazon 1,9 Prozent, Microsoft 1,5 Prozent und Meta 1,4 Prozent. Broadcom stieg um 2,4 Prozent. Stärkster Wert im S&P 500 war General Motors mit einem Plus von 7,4 Prozent. Cars.com schoss um 32 Prozent nach oben, nachdem Capital One die Übernahme für 17 Dollar je Aktie in bar vereinbart hatte.",
+    "Bei den Halbleitern war das Bild gemischt. Nvidia drehte nach einem schwachen Start ins Plus und schloss 0,2 Prozent höher, AMD verlor 1,5 Prozent, Micron 0,8 Prozent. Auf die Stimmung drückte ein Gesetz des Kongresses, das Chinas Zugang zu sensibler US-Technik beschränken soll. Anthropic gab an seinem ersten Handelstag als Mitglied des Nasdaq 100 um 4,2 Prozent nach.",
+    "Die Vorsicht bleibt groß. „Es ist wahrscheinlich die prekärste Lage, in der der KI-Handel in den vergangenen Jahren war“, sagte Eren Osman von Arbuthnot Latham. Am Mittwoch steht der PCE-Preisindex an; Analysten erwarten, dass die Kernrate auf 3,4 Prozent im Jahresvergleich steigt."
+   ],
+   "quellen": [
+    [
+     "La Nación (AP)",
+     "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-monday-12212026-nid21122026/"
+    ],
+    [
+     "Trading Economics",
+     "https://tradingeconomics.com/united-states/stock-market/news/611550"
+    ],
+    [
+     "Kitco (Reuters)",
+     "https://www.kitco.com/news/off-the-wire/2026-12-21/wall-street-and-oil-gain-investors-eye-ai-inflation-risks"
+    ]
+   ],
+   "berichterstattung": [
+    "lanacion.com.ar",
+    "tradingeconomics.com",
+    "kitco.com",
+    "nasdaq.com"
+   ]
+  },
+  {
+   "id": "fin-02",
+   "rubrik": "finanzen",
+   "tags": [
+    "Asien",
+    "Aktien",
+    "Halbleiter",
+    "China"
+   ],
+   "kicker": "Finanzen · Aktienmärkte · Asien",
+   "titel": "331 zu 0 im Repräsentantenhaus: Das Chip-Exportgesetz schickt SK Hynix um 4,5 Prozent nach unten – der Kospi verliert fast 2 Prozent",
+   "deck": "Nach dem Senat hat auch das US-Repräsentantenhaus schärfere Kontrollen für Chipexporte nach China beschlossen, Asiens Halbleiterwerte geben nach.",
+   "text": [
+    "Die Börsen in Asien sind am Dienstag überwiegend schwächer in den Handel gegangen, belastet von neuen US-Beschränkungen für Chipexporte nach China. Das Repräsentantenhaus billigte das Gesetz mit 331 zu 0 Stimmen, der Senat hatte zuvor einstimmig zugestimmt; nun liegt es bei Präsident Donald Trump. Tritt es in Kraft, müssten Verbündete wie Japan und die Niederlande den Verkauf von Anlagen zur Chipherstellung an China stärker beschränken oder einseitige US-Maßnahmen fürchten. Das könnte Ausrüster wie ASML treffen.",
+    "Am stärksten traf es Südkorea. Der Kospi fiel nach einer Investing.com-Übersicht um 1,9 Prozent, die Nachrichtenagentur AP meldete ein Minus von 1,7 Prozent auf 5.198,18 Punkte. SK Hynix brach um 4,5 Prozent ein, Samsung Electronics verlor rund 3 Prozent. In Taiwan gab der Taiex etwa 1 Prozent nach, TSMC 1,1 Prozent. In Tokio fielen Tokyo Electron um 3,3 und Screen Holdings um 4,6 Prozent; der Nikkei 225 verlor 0,2 Prozent auf 61.295,86 Punkte, der breitere Topix stieg dagegen um 0,6 Prozent. Der Hang Seng legte leicht zu, Shanghai trat auf der Stelle. Der MSCI-Index für Asien-Pazifik ohne Japan verlor 0,8 Prozent.",
+    "„Die Chipbeschränkungen dürften auf der Stimmung lasten“, sagte Kyle Rodda von Capital.com. Stephen Innes von SPI Asset Management sprach von „einer weiteren Ebene kommerzieller Unsicherheit“ durch Washingtons restriktiven Kurs gegenüber Chinas KI-Ambitionen. Abseits der Chips stürzte Tamron um rund 17 Prozent ab, nachdem Sony seinen Übernahmevorschlag zurückgezogen hatte.",
+    "Die Terminkontrakte deuten auf einen ruhigen Handel im Westen: Die Futures auf die Nasdaq lagen 0,1 Prozent im Minus, die auf den Euro Stoxx 50 0,3 Prozent und die auf den Dax 0,4 Prozent im Plus."
+   ],
+   "quellen": [
+    [
+     "Investing.com (Reuters)",
+     "https://www.investing.com/news/economy-news/asian-shares-drift-as-us-chip-curb-sours-ai-mood-5099298"
+    ],
+    [
+     "Investing.com",
+     "https://ng.investing.com/news/stock-market-news/asian-stocks-fall-as-chipmakers-retreat-after-us-exportcontrol-vote-2872305"
+    ],
+    [
+     "La Nación (AP)",
+     "https://www.lanacion.com.ar/usa/asian-shares-mostly-fall-after-us-approves-chip-exports-controls-on-china-nid22122026/"
+    ]
+   ],
+   "berichterstattung": [
+    "investing.com",
+    "brecorder.com",
+    "lanacion.com.ar",
+    "rttnews.com",
+    "tradingview.com"
+   ]
+  },
+  {
+   "id": "fin-03",
+   "rubrik": "finanzen",
+   "tags": [
+    "Dax",
+    "Aktien",
+    "Deutschland"
+   ],
+   "kicker": "Finanzen · Aktienmärkte · Deutschland",
+   "titel": "Rund 25.787 Punkte, höchster Stand seit dem 9. Dezember: Der Dax steigt um 1,3 Prozent – MTU springt nach dem Melrose-Vorstoß um 7 Prozent",
+   "deck": "Der deutsche Leitindex knüpft an die Erholung vom Verfallstag an, Rüstungs- und Luftfahrtwerte führen die Gewinnerliste an.",
+   "text": [
+    "Der Dax ist mit kräftigen Gewinnen in die verkürzte Weihnachtswoche gestartet. Nach Angaben von Trading Economics schloss der Leitindex am Montag rund 1,3 Prozent höher bei etwa 25.785 Punkten, auf dem höchsten Stand seit dem 9. Dezember; eine Notierung von Business Recorder nennt 25.786,97 Punkte. Am Freitag hatte er bei 25.464,88 Punkten geschlossen.",
+    "Spitzenreiter war MTU Aero Engines mit einem Plus von rund 7 Prozent. Der Triebwerkshersteller prüft ein Gegengebot für Melrose, den Eigentümer von GKN Aerospace. Am Freitag hatte die Aktie nach Bekanntwerden der Pläne noch deutlich verloren. Bain Capital und Advent bieten für Melrose bis zu 705,4 Pence je Aktie; MTU muss sich bis zum 15. Januar 2027 erklären. Ebenfalls gefragt waren Daimler Truck mit gut 5 Prozent und Airbus mit knapp 4 Prozent Plus.",
+    "Am anderen Ende standen Vonovia mit einem Minus von 2,1 Prozent und Brenntag mit 1,4 Prozent. Europaweit stiegen die Rüstungs- und Luftfahrtwerte um 3,5 Prozent, die Autowerte um 2,3 Prozent.",
+    "Am Dienstagmorgen deutete der Dax-Terminkontrakt auf weitere Gewinne von 0,4 Prozent hin, obwohl Asiens Chipwerte unter dem neuen US-Exportgesetz litten."
+   ],
+   "quellen": [
+    [
+     "Trading Economics",
+     "https://tradingeconomics.com/germany/stock-market"
+    ],
+    [
+     "Börse Express",
+     "https://www.boerse-express.com/news/articles/mtu-aero-engines-aktie-griff-nach-melrose-972931"
+    ],
+    [
+     "Business Recorder (Reuters)",
+     "https://www.brecorder.com/news/40454664/european-shares-rise-buoyed-by-defence-auto-firms"
+    ]
+   ],
+   "berichterstattung": [
+    "tradingeconomics.com",
+    "boerse-express.com",
+    "brecorder.com",
+    "rttnews.com"
+   ]
+  },
+  {
+   "id": "fin-04",
+   "rubrik": "finanzen",
+   "tags": [
+    "USA",
+    "Anleihen",
+    "Fed"
+   ],
+   "kicker": "Finanzen · Anleihen · USA",
+   "titel": "5,008 Prozent, höchster Schluss seit dem 4. Dezember: Die zehnjährige US-Rendite durchbricht die 5-Prozent-Marke – 85 Prozent setzen auf eine Fed-Erhöhung im Januar",
+   "deck": "Zwei Tage vor den PCE-Daten verteuern sich Kredite für den amerikanischen Staat über alle Laufzeiten, der Markt preist inzwischen auch einen Schritt im März ein.",
+   "text": [
+    "Die Rendite der zehnjährigen US-Staatsanleihen hat am Montag die Marke von 5 Prozent überschritten. Sie schloss nach Angaben von Kitco bei 5,008 Prozent und damit auf dem höchsten Schlussstand seit dem 4. Dezember; die Nachrichtenagentur AP meldete einen Anstieg von 4,98 auf 5,01 Prozent. Die zweijährige Rendite lag bei 4,852 Prozent, die dreißigjährige bei 5,399 Prozent. Im frühen asiatischen Handel am Dienstag notierte die Zehnjährige bei 5,0196 Prozent, die Zweijährige bei 4,8582 Prozent.",
+    "Hinter dem Anstieg stehen die Erwartungen an die Notenbank. Nach dem FedWatch-Werkzeug der CME lag die Wahrscheinlichkeit einer Zinserhöhung um 25 Basispunkte auf der Sitzung am 27. Januar bei 85 Prozent, für einen weiteren Viertelpunkt im März bei 60 Prozent. Ein weiterer Schritt bis Juni gilt als eingepreist. Der New Yorker Fed-Präsident John Williams hatte am Freitag gesagt, eine straffere Geldpolitik sei angebracht.",
+    "„Die Erwartung weiterer Straffungen der Federal Reserve stützt den Dollar weiterhin“, sagte Ross Maxwell von VT Markets. Für Gold und Silber waren die hohen Renditen am Montag eine Belastung.",
+    "Entscheidend wird der Mittwoch. Dann erscheinen der PCE-Preisindex für November und die dritte Schätzung zum Wachstum im dritten Quartal. Volkswirte erwarten, dass die Gesamtrate zum Vormonat unverändert bleibt und im Jahresvergleich bei 3,7 Prozent liegt; für die Kernrate rechnen Analysten mit einem Plus von 0,2 Prozent zum Vormonat, womit die Jahresrate auf 3,4 Prozent stiege."
+   ],
+   "quellen": [
+    [
+     "Kitco",
+     "https://www.kitco.com/news/article/2026-12-21/gold-falls-toward-3600-silver-loses-nearly-2-treasury-yields-breach-5-wall"
+    ],
+    [
+     "Kitco (Reuters)",
+     "https://www.kitco.com/news/off-the-wire/2026-12-21/wall-street-and-oil-gain-investors-eye-ai-inflation-risks"
+    ],
+    [
+     "Investing.com (Reuters)",
+     "https://www.investing.com/news/economy-news/asian-shares-drift-as-us-chip-curb-sours-ai-mood-5099298"
+    ]
+   ],
+   "berichterstattung": [
+    "kitco.com",
+    "investing.com",
+    "lanacion.com.ar"
+   ]
+  },
+  {
+   "id": "fin-05",
+   "rubrik": "finanzen",
+   "tags": [
+    "Gold",
+    "Edelmetalle"
+   ],
+   "kicker": "Finanzen · Rohstoffe · Gold",
+   "titel": "3.617 Dollar, tiefster Stand seit dem 2. Dezember: Gold fällt um 1 Prozent – Silber verliert fast 2 Prozent",
+   "deck": "Die Rendite über 5 Prozent und die Wetten auf weitere Zinserhöhungen machen dem zinslosen Edelmetall zu schaffen; die Erholung vom Wochenbeginn ist dahin.",
+   "text": [
+    "Gold hat am Montag seine Erholung aus dem asiatischen Handel wieder abgegeben und ist auf ein Dreiwochentief gefallen. Die Feinunze kostete im späten US-Handel 3.617,10 Dollar, 39,80 Dollar oder 1,09 Prozent weniger als am Freitag. Das Tagestief lag bei 3.611,20 Dollar; laut Reuters war es der tiefste Stand seit dem 2. Dezember. Die US-Goldfutures zur Lieferung im Februar schlossen 1,1 Prozent tiefer bei 3.635,90 Dollar. Am Dienstagmorgen notierte Gold im asiatischen Handel bei rund 3.627 Dollar.",
+    "Die anderen Edelmetalle folgten. Silber fiel um 1,86 Prozent auf 41,98 Dollar je Unze, Palladium um 0,9 Prozent auf 915,10 Dollar; Platin blieb mit 1.325,28 Dollar unverändert. Seit Jahresbeginn hat Gold mehr als 15 Prozent verloren und liegt rund 35 Prozent unter seinem Rekord von etwa 5.595 Dollar aus dem Januar.",
+    "„Wir sehen leichte technische Anschlussverkäufe nach der jüngsten Schwäche, wegen der falkenhaften Notenbanken“, sagte Jim Wyckoff, Marktanalyst bei American Gold Exchange. Fawad Razaqzada von Forex.com erwartet keine geradlinige Erholung, weil die Fed die Zinsen Anfang des Jahres weiter anheben dürfte. Die Märkte sehen eine Wahrscheinlichkeit von 85 Prozent für eine Erhöhung im Januar und von 60 Prozent für einen weiteren Schritt im März.",
+    "Belastend wirkte vor allem die zehnjährige US-Rendite, die erstmals seit Anfang Dezember über 5 Prozent schloss. Höhere Zinsen machen das zinslose Gold gegenüber verzinsten Anlagen weniger attraktiv. Charttechnisch sieht Kitco eine Unterstützung bei 3.600 Dollar."
+   ],
+   "quellen": [
+    [
+     "Kitco (Reuters)",
+     "https://www.kitco.com/news/off-the-wire/2026-12-21/gold-slips-near-three-week-low-rate-hike-bets-lift-yields"
+    ],
+    [
+     "Kitco",
+     "https://www.kitco.com/news/article/2026-12-21/gold-falls-toward-3600-silver-loses-nearly-2-treasury-yields-breach-5-wall"
+    ],
+    [
+     "Investing.com (Reuters)",
+     "https://www.investing.com/news/economy-news/asian-shares-drift-as-us-chip-curb-sours-ai-mood-5099298"
+    ]
+   ],
+   "berichterstattung": [
+    "kitco.com",
+    "investing.com"
+   ]
+  },
+  {
+   "id": "fin-06",
+   "rubrik": "finanzen",
+   "tags": [
+    "Öl",
+    "Rohstoffe",
+    "Nahost"
+   ],
+   "kicker": "Finanzen · Rohstoffe · Öl",
+   "titel": "90,71 Dollar zum Schluss: Brent legt nach den Huthi-Angriffen auf Saudi-Arabien um 0,8 Prozent zu – am Dienstagmorgen geht es wieder abwärts",
+   "deck": "Die Angriffe auf Tanker und Anlagen am Golf halten den Ölpreis über 90 Dollar, die Gewinne bleiben aber bescheiden.",
+   "text": [
+    "Der Ölpreis ist mit leichten Gewinnen in die Weihnachtswoche gestartet. Die Nordseesorte Brent verteuerte sich nach Reuters-Angaben um 0,77 Prozent auf 90,71 Dollar je Barrel, die US-Sorte WTI um 0,95 Prozent auf 81,94 Dollar. Im frühen US-Handel hatte Brent bei rund 90,27 Dollar gelegen, WTI bei 81,98 Dollar.",
+    "Gestützt wurde der Preis von der anhaltenden Vorsicht nach den Angriffen der jemenitischen Huthi auf Öl- und Gasanlagen in Saudi-Arabien und einer Zunahme von Attacken auf Tanker im Nahen Osten in jüngster Zeit. Einen einzelnen neuen Auslöser nannten die Marktberichte nicht.",
+    "Am Dienstagmorgen gaben die Preise im asiatischen Handel wieder nach. Brent verbilligte sich laut AP um 0,5 Prozent auf 90,20 Dollar, WTI ebenfalls um 0,5 Prozent auf 81,24 Dollar. Reuters beschrieb den Handel als unruhig.",
+    "Das Umfeld an den übrigen Märkten war freundlich: Die Wall Street legte den vierten Tag in Folge zu, der Dollar-Index gab um 0,22 Prozent auf 106,2 Punkte nach. Zugleich stieg die Rendite der zehnjährigen US-Staatsanleihen auf 5,02 Prozent, weil die Märkte mit einer Wahrscheinlichkeit von rund 85 Prozent eine Zinserhöhung der Fed am 27. Januar erwarten. Wichtigster Termin der verkürzten Woche ist der PCE-Preisindex am Mittwoch."
+   ],
+   "quellen": [
+    [
+     "Kitco (Reuters)",
+     "https://www.kitco.com/news/off-the-wire/2026-12-21/wall-street-and-oil-gain-investors-eye-ai-inflation-risks"
+    ],
+    [
+     "La Nación (AP)",
+     "https://www.lanacion.com.ar/usa/asian-shares-mostly-fall-after-us-approves-chip-exports-controls-on-china-nid22122026/"
+    ],
+    [
+     "Kitco",
+     "https://www.kitco.com/news/article/2026-12-21/gold-and-silver-prices-ease-treasury-yields-breach-5-investors-await-pce"
+    ]
+   ],
+   "berichterstattung": [
+    "kitco.com",
+    "lanacion.com.ar",
+    "investing.com"
+   ]
+  },
+  {
+   "id": "fin-07",
+   "rubrik": "finanzen",
+   "tags": [
+    "Devisen",
+    "Euro",
+    "Yen",
+    "Dollar"
+   ],
+   "kicker": "Finanzen · Devisen",
+   "titel": "Rund 1,07 Dollar je Euro: Der Dollar-Index gibt nach acht Gewinnwochen um 0,2 Prozent nach – der Yen bleibt mit 161,7 je Dollar nahe dem Viermonatstief",
+   "deck": "Die Gemeinschaftswährung erholt sich vom 21-Monats-Tief der Vorwoche, am Dienstagmorgen bröckeln die Gewinne schon wieder.",
+   "text": [
+    "Der Dollar hat zum Start in die Weihnachtswoche eine Verschnaufpause eingelegt. Der Dollar-Index, der die US-Währung gegen sechs andere misst, fiel am Montag um 0,22 Prozent auf 106,2 Punkte. Er hatte zuvor acht Wochen in Folge zugelegt und in der Vorwoche ein 21-Monats-Hoch erreicht. Im frühen asiatischen Handel am Dienstag lag er bei 106,15 Punkten.",
+    "Der Euro profitierte und stieg am Montag um 0,29 Prozent auf 1,06995 Dollar, nachdem er in der Vorwoche auf den tiefsten Stand seit 21 Monaten gefallen war. Am Dienstagmorgen nannte Reuters einen Kurs von 1,0705 Dollar, laut AP gab der Euro dagegen leicht auf 1,0690 Dollar nach, nach 1,0701 Dollar am Vorabend.",
+    "Der Yen blieb schwach. Der Dollar fiel am Montag zwar um 0,09 Prozent auf 161,64 Yen, am Dienstag kostete er aber wieder rund 161,7 Yen; Reuters sprach von einem Kurs nahe dem Viermonatstief der japanischen Währung. Die Bank of Japan hatte ihren Leitzins am Freitag auf 1,5 Prozent angehoben.",
+    "Grundsätzlich bleibt der Dollar gefragt. „Die Erwartung weiterer Straffungen der Federal Reserve stützt den Dollar weiterhin“, sagte Ross Maxwell von VT Markets. Die zehnjährige US-Rendite schloss am Montag über 5 Prozent, und am Geldmarkt gilt eine Fed-Erhöhung im Januar mit 85 Prozent Wahrscheinlichkeit als nahezu sicher."
+   ],
+   "quellen": [
+    [
+     "Kitco (Reuters)",
+     "https://www.kitco.com/news/off-the-wire/2026-12-21/wall-street-and-oil-gain-investors-eye-ai-inflation-risks"
+    ],
+    [
+     "Investing.com (Reuters)",
+     "https://www.investing.com/news/economy-news/asian-shares-drift-as-us-chip-curb-sours-ai-mood-5099298"
+    ],
+    [
+     "La Nación (AP)",
+     "https://www.lanacion.com.ar/usa/asian-shares-mostly-fall-after-us-approves-chip-exports-controls-on-china-nid22122026/"
+    ]
+   ],
+   "berichterstattung": [
+    "kitco.com",
+    "investing.com",
+    "lanacion.com.ar"
+   ]
+  },
+  {
+   "id": "fin-08",
+   "rubrik": "finanzen",
+   "tags": [
+    "Europa",
+    "Aktien",
+    "Autos"
+   ],
+   "kicker": "Finanzen · Aktienmärkte · Europa",
+   "titel": "Autos plus 2,3, Rüstung plus 3,5 Prozent: Der Zollaufschub für Elektroautos zwischen EU und Großbritannien treibt den Stoxx 600 auf 647 Punkte",
+   "deck": "Europas Börsen hoffen auf eine Weihnachtsrally, die Schwankungsbreite fällt auf den tiefsten Stand seit mehr als drei Monaten.",
+   "text": [
+    "Europas Aktienmärkte sind mit Gewinnen in die Feiertagswoche gestartet. Der europaweite Stoxx 600 stieg am Montag um 0,5 Prozent auf 647,1 Punkte. Am Morgen hatte er noch knapp im Plus bei 644,52 Punkten notiert, dann zog der Handel an. Der Volatilitätsindex für den Euro Stoxx fiel auf den tiefsten Stand seit mehr als drei Monaten.",
+    "Kräftig gefragt waren Autowerte, die Branche legte um 2,3 Prozent zu. Die EU und Großbritannien haben vereinbart, eine Übergangsregel aus dem Brexit-Handelsabkommen für Elektroautos und Batterien um zwei Jahre zu verlängern. Damit werden Zölle von 10 Prozent vermieden, die ab 2027 gegolten hätten. Noch stärker stiegen Luftfahrt- und Rüstungswerte mit 3,5 Prozent, angeführt von MTU Aero Engines. Die georgische Lion Finance gewann 8,6 Prozent, nachdem sie die Übernahme von 90 Prozent an der lettischen Citadele banka für 580 Millionen Euro vereinbart hatte. Gesundheitswerte gaben dagegen nach, Novartis verlor nach einer gescheiterten Studie zu einem Mittel gegen eine seltene Autoimmunerkrankung zeitweise 1,3 Prozent.",
+    "Die Anleger setzen auf eine Jahresendrally, zwei Wochen vor dem Jahreswechsel. „Ich denke, das Potenzial für eine Rally bis Weihnachten und vielleicht bis ins neue Jahr ist da“, sagte David Morrison, Analyst bei Trade Nation. Im kommenden Jahr müssten Investoren aber sehr genau prüfen, wie sich höhere Finanzierungskosten auf die Märkte auswirkten, vor allem in den USA.",
+    "Zuvor war der Schwung an Europas Börsen nach den falkenhaften Signalen der Fed und der Aussicht auf Zinserhöhungen der EZB im Jahr 2027 ins Stocken geraten."
+   ],
+   "quellen": [
+    [
+     "Business Recorder (Reuters)",
+     "https://www.brecorder.com/news/40454664/european-shares-rise-buoyed-by-defence-auto-firms"
+    ],
+    [
+     "Business Recorder (Reuters, Vormittag)",
+     "https://www.brecorder.com/news/40454614/european-shares-edge-up-on-strength-in-defence-and-tech"
+    ]
+   ],
+   "berichterstattung": [
+    "brecorder.com",
+    "tradingeconomics.com",
+    "rttnews.com"
+   ]
+  },
+  {
+   "id": "fin-09",
+   "rubrik": "finanzen",
+   "tags": [
+    "Krypto",
+    "Bitcoin",
+    "Aktien"
+   ],
+   "kicker": "Finanzen · Märkte · Krypto",
+   "titel": "45.031 Dollar und ein Minus von 50 Prozent im Jahr: Bitcoin koppelt sich von der Aktienerholung ab – fast 900 Millionen Dollar fließen aus den ETFs",
+   "deck": "Während der S&P 500 vier Tage in Folge steigt, kommt die größte Kryptowährung nicht vom Fleck; ein Rückgang über das Wochenende kostete die 47.000-Dollar-Marke.",
+   "text": [
+    "Die Erholung an den Aktienmärkten geht an Bitcoin vorbei. Die größte Kryptowährung notierte am Dienstagmorgen im asiatischen Handel unverändert bei 45.031 Dollar, Ether bei 1.486 Dollar. Beide haben nach Reuters-Angaben in diesem Jahr rund die Hälfte ihres Werts verloren.",
+    "Nach einer Wochenendrally über 47.000 Dollar konnte Bitcoin die Gewinne nicht halten und fiel am Montagmorgen um mehr als 2 Prozent auf rund 45.300 Dollar, schreibt der Händler Cassius Cuvée in einem Kommentar für Kitco. Binnen einer Woche verlor Bitcoin damit etwa 5 Prozent, binnen eines Monats rund 23 Prozent. Aus den börsengehandelten Bitcoin-Fonds flossen in der Vorwoche etwa 902 Millionen Dollar ab.",
+    "Ganz anders der Aktienmarkt: Der S&P 500 hatte am Freitag 1,46 Prozent auf 7.301,33 Punkte gewonnen und in drei Sitzungen rund 5,9 Prozent zugelegt, die Nasdaq etwa 7,7 Prozent. Am Montag folgte der vierte Gewinntag. Gold fiel dagegen auf ein Dreiwochentief, während die zehnjährige US-Rendite über 5 Prozent schloss.",
+    "Cuvée sieht eine starke Kaufzone bei oder unter 43.000 Dollar und rechnet nicht mit einem neuen Tief unter 41.000 Dollar."
+   ],
+   "quellen": [
+    [
+     "Investing.com (Reuters)",
+     "https://www.investing.com/news/economy-news/asian-shares-drift-as-us-chip-curb-sours-ai-mood-5099298"
+    ],
+    [
+     "Kitco (Kommentar)",
+     "https://www.kitco.com/opinion/2026-12-21/santa-came-early-stocks-bitcoin-didnt-get-invite"
+    ]
+   ],
+   "berichterstattung": [
+    "investing.com",
+    "kitco.com"
+   ]
+  },
+  {
+   "id": "fin-10",
+   "rubrik": "finanzen",
+   "tags": [
+    "Börsengänge",
+    "USA"
+   ],
+   "kicker": "Finanzen · Börsengänge",
+   "titel": "Doch kein leerer Dezember: Der Urananreicherer LIS Technologies legt seit seinem Börsengang 133 Prozent zu – in der Weihnachtswoche steht kein Neuling an",
+   "deck": "Die letzten Wochenberichte des IPO-Spezialisten Renaissance Capital zeigen einen Mini-Monat; Milliardenkandidaten warten auf 2027.",
+   "text": [
+    "Der amerikanische Markt für Börsengänge kommt doch nicht ganz ohne Dezember-Neuling aus dem Jahr. In der Woche vom 14. Dezember ging laut Renaissance Capital LIS Technologies an die Börse, ein Entwickler laserbasierter Urananreicherung. Das Unternehmen platzierte seine Aktien in der Mitte der Preisspanne und nahm 19 Millionen Dollar bei einem Börsenwert von 591 Millionen Dollar ein. Am ersten Handelstag stieg die Aktie um 17 Prozent, bis zum 18. Dezember lag sie 133 Prozent über dem Ausgabepreis. Zuvor hatte der IPO-Spezialist es für möglich gehalten, dass der Dezember der erste Monat ohne Börsengang seit Januar 2016 wird.",
+    "Daneben kamen drei Mantelgesellschaften (SPACs) an den Markt, die größte, Laris Growth Acquisition, sammelte 150 Millionen Dollar ein. Neu eingereicht haben unter anderem die Biotechfirmen Artios Pharma und Diagonal Therapeutics mit jeweils geplanten 100 Millionen Dollar.",
+    "Für die Weihnachtswoche sind keine Börsengänge geplant, kleinere Emittenten könnten aber noch hinzukommen. Große Kandidaten bleiben in der Warteschlange: die Goldminen-Abspaltung American Barrick Gold mit geschätzt 6 Milliarden Dollar und der Energieinfrastruktur-Entwickler SB Energy mit geschätzt 5 Milliarden Dollar. In der kommenden Woche laufen drei Haltefristen für Altaktionäre aus.",
+    "Die Bilanz der Neulinge bleibt durchwachsen: Der Renaissance-IPO-Index lag bis zum 17. Dezember 3,0 Prozent im Plus, der S&P 500 6,1 Prozent. Der internationale IPO-Index verlor 2,0 Prozent. Die Wochenberichte setzen nun bis Anfang Januar aus."
+   ],
+   "quellen": [
+    [
+     "Renaissance Capital (Wochenbilanz)",
+     "https://www.renaissancecapital.com/IPO-Center/News/123199/us-ipo-weekly-recap-uranium-enrichment-company-debuts-in-december’s-first"
+    ],
+    [
+     "Renaissance Capital (Wochenausblick)",
+     "https://www.renaissancecapital.com/IPO-Center/News/123197/us-ipo-week-ahead-holiday-lull-sets-in-as-2026-wraps-up"
+    ]
+   ],
+   "berichterstattung": [
+    "renaissancecapital.com",
+    "oninvest.com"
+   ]
+  },
+  {
+   "id": "krypto-01",
+   "rubrik": "krypto",
+   "tags": [
+    "Krypto",
+    "Binance",
+    "Börsen"
+   ],
+   "kicker": "Krypto · Börsen",
+   "titel": "2,8 Milliarden Euro vor Steuern: Binance legt über seine irische Holding erstmals Zahlen offen – rund doppelt so viel wie Coinbase",
+   "deck": "Die Abschlüsse der Binance (Services) Holdings Ltd zeigen für 2025 auch eine globale Steuerlast von 301 Millionen Euro – nach Irland flossen davon nur 3,2 Millionen.",
+   "text": [
+    "Die größte Kryptobörse der Welt hat einen seltenen Blick in ihre Bücher gewährt. Nach Abschlüssen der in Irland ansässigen Binance (Services) Holdings Ltd, die unter neuen EU-Berichtspflichten veröffentlicht wurden, erzielte der Konzern im Jahr 2025 einen Gewinn vor Steuern von 2,8 Milliarden Euro, umgerechnet rund 3 Milliarden Dollar. Zuerst hatte Reuters berichtet, Crypto Briefing stützt sich zusätzlich auf Zahlen, die der Branchendienst Wu Blockchain auf X verbreitete. Das ist laut dem Bericht etwa das Doppelte dessen, was der US-Rivale Coinbase für dasselbe Jahr ausgewiesen hat.",
+    "Die irische Gesellschaft steht über einem weltweiten Binance-Netzwerk, das 3.712 Beschäftigte zählte. Als alleiniger Eigentümer ist Gründer Changpeng Zhao eingetragen. An Steuern zahlte die Gruppe weltweit 301 Millionen Euro, was einem effektiven Satz von rund 10 Prozent entspricht. Nach Irland, wo der Körperschaftsteuersatz 12,5 Prozent beträgt, gingen davon lediglich 3,2 Millionen Euro.",
+    "Ganz eindeutig ist die Lage nicht: Die Abschlüsse weisen zugleich 2,9 Milliarden Euro an Erträgen außerhalb Irlands aus. Ob die 2,8 Milliarden Euro tatsächlich das gesamte globale Geschäft abbilden, lässt der Bericht offen – davon hängt auch ab, wie belastbar der Vergleich mit Coinbase ist.",
+    "Zum Vergleich mit den Eigenangaben: In ihrem Jahresbrief zum 31. Dezember 2025 hatten die Ko-Chefs Yi He und Richard Teng mehr als 300 Millionen Nutzer, ein Handelsvolumen über alle Produkte von 34 Billionen Dollar und Kundenvermögen von 162,8 Milliarden Dollar genannt. Gewinnzahlen enthielt dieser Brief nicht."
+   ],
+   "quellen": [
+    [
+     "Crypto Briefing",
+     "https://cryptobriefing.com/binance-2025-pre-tax-profit-double-coinbase/"
+    ],
+    [
+     "Yahoo Finance / Cryptonews (Binance-Jahresbilanz 2025)",
+     "https://finance.yahoo.com/news/binance-says-user-hits-300m-130112048.html"
+    ]
+   ],
+   "berichterstattung": [
+    "cryptobriefing.com"
+   ]
+  },
+  {
+   "id": "krypto-02",
+   "rubrik": "krypto",
+   "tags": [
+    "Krypto",
+    "Ondo",
+    "Tokenisierung"
+   ],
+   "kicker": "Krypto · Tokenisierung",
+   "titel": "Mutter des Gründers gewinnt in Delaware: Das Gericht entfernt Ian De Bode aus allen Ämtern bei Ondo – der Token fällt um mehr als 23 Prozent",
+   "deck": "Kathleen Allman wird als Chefin bestätigt und will nun als amtierende Vorsitzende einen dauerhaften CEO suchen – vorerst führt De Bode wegen einer Stillhalteanordnung aber weiter.",
+   "text": [
+    "Im Machtkampf um den Tokenisierungsspezialisten Ondo Finance hat ein Gericht in Delaware am Freitag zugunsten der Familie des verstorbenen Gründers entschieden. Bestätigt wurden laut Crypto Briefing die Ernennung von Kathleen Allman zur Chefin und der von ihr gebildete Verwaltungsrat. Ian De Bode gilt demnach als aus allen Positionen entfernt, David Chen sei kein Direktor. Der Governance-Token ONDO verlor nach dem Urteil mehr als 23 Prozent.",
+    "Hintergrund ist der Tod von Nathan Allman im Mai 2026 im Alter von 32 Jahren. Er war Mehrheitsaktionär, CEO und einziger Direktor, ein unterschriebenes Testament oder einen Nachfolgeplan gab es nicht. De Bode, damals Präsident, übernahm den Chefposten und berief sich selbst und zwei Vertraute in den Verwaltungsrat. Die Mutter, als Nachlassverwalterin von einem Gericht in Hawaii eingesetzt, ernannte sich daraufhin per schriftlicher Aktionärszustimmung zur alleinigen Direktorin, holte Nathans Halbschwester Tahnee Towill in das Gremium und klagte im Juli vor dem Court of Chancery. De Bode hatte die Vorwürfe damals als „meritless“ zurückgewiesen.",
+    "Endgültig ist die Sache nicht: Wegen einer Status-quo-Anordnung aus dem September bleibt De Bode vorerst amtierender CEO, eine Berufung ist möglich, weitere Ansprüche werden im Januar verhandelt. Kathleen Allman will als amtierende Vorsitzende den Verwaltungsrat bitten, einen dauerhaften CEO zu suchen; das Tagesgeschäft solle das Management führen. Die strategische Ausrichtung bleibe unverändert, schrieb sie in einem Brief auf dem X-Konto von Ondo.",
+    "Parallel läuft in Hawaii ein Verfahren, in dem eine weitere Halbschwester und Chen eine begrenzte Pflegschaft über Allmans Geschäftsangelegenheiten anstreben; ein Bericht ist bis 1. Februar fällig. Ondo meldet nach eigenen Angaben 4 Milliarden Dollar an Vermögenswerten und mehr als 500.000 Inhaber."
+   ],
+   "quellen": [
+    [
+     "Crypto Briefing",
+     "https://cryptobriefing.com/ondo-ceo-search-kathleen-allman/"
+    ],
+    [
+     "The Block (Klage, August)",
+     "https://www.theblock.co/post/411006/late-ondo-founders-mother-seeks-control-of-company-and-removal-of-de-bode-as-ceo"
+    ]
+   ],
+   "berichterstattung": [
+    "cryptobriefing.com",
+    "theblock.co"
+   ]
+  },
+  {
+   "id": "krypto-03",
+   "rubrik": "krypto",
+   "tags": [
+    "Krypto",
+    "Bitcoin",
+    "Treasury"
+   ],
+   "kicker": "Krypto · Unternehmen",
+   "titel": "Alle 551,5 BTC in Tether: Koreas Bitcoin-Treasury Bitmax gibt auf – und die Aktie springt ans Tageslimit",
+   "deck": "Der Kosdaq-Konzern will bis Silvester rund 25,77 Millionen USDT erlösen und nennt neben dem Kurs auch KI- und Quantenrisiken als Grund.",
+   "text": [
+    "Die südkoreanische Bitmax, früher als Augmented-Reality-Firma MAXST an der Kosdaq notiert, trennt sich von ihrem gesamten Bitcoin-Bestand. Laut einer Pflichtmitteilung, die am Montag nach Handelsschluss veröffentlicht wurde, sollen alle 551,5 BTC verkauft und in Tether (USDT) getauscht werden. Der Wert liegt bei rund 34,96 Milliarden Won, etwa 32,62 Prozent der konsolidierten Bilanzsumme zum Jahresende 2025. Erwartet werden rund 25.768.410 USDT – rechnerisch ein Kurs von gut 46.700 Dollar je Bitcoin. Abgeschlossen sein soll der Verkauf bis 31. Dezember.",
+    "Als Gründe nennt das Unternehmen die unsichere Aussicht auf eine Erholung des Bitcoin-Kurses, Sicherheitsrisiken durch KI und Quantencomputer sowie Veränderungen in der Geldpolitik der US-Notenbank. Man wolle die Finanzen stabilisieren und weitere Bewertungsverluste begrenzen. Die Börse reagierte am Dienstag mit einem Plus von 29,98 Prozent, dem an der Kosdaq zulässigen Tageshöchstwert. Zuerst hatte Wu Blockchain berichtet.",
+    "Bitmax hatte den Großteil seiner Bitcoin 2025 im Rahmen einer Treasury-Strategie gekauft und war damit zeitweise der größte börsennotierte Halter in Korea. Schon im März hatte die Zeitung Maeil Kyungjae berichtet, die Firma habe ihre Coins von der Verwahrung bei einem Joint Venture der Kookmin Bank auf Auslandsbörsen wie Bybit und Binance verschoben. Vorstandschef Hong Sang-hyeok erklärte damals: „Wir haben keinen einzigen Bitcoin verkauft.“ Die Firma wies für 2025 hohe, nach eigenen Angaben nicht zahlungswirksame Bewertungsverluste aus.",
+    "Der Schritt reiht sich in die Probleme der Digital-Asset-Treasury-Firmen ein, die 2025 zu Hunderten entstanden waren und nach dem Kurseinbruch unter Druck stehen."
+   ],
+   "quellen": [
+    [
+     "Crypto Briefing",
+     "https://cryptobriefing.com/bitmax-shares-hit-limit-bitcoin-sale/"
+    ],
+    [
+     "DL News (März)",
+     "https://dlnews.com/articles/markets/south-korean-digital-asset-treasury-bitmax-denies-bitcoin-sale-plans/"
+    ]
+   ],
+   "berichterstattung": [
+    "cryptobriefing.com"
+   ]
+  },
+  {
+   "id": "krypto-04",
+   "rubrik": "krypto",
+   "tags": [
+    "Krypto",
+    "MiCA",
+    "Regulierung"
+   ],
+   "kicker": "Krypto · Regulierung",
+   "titel": "Lizenz aus Wien, Pass für den EWR: Bitget erhält von der österreichischen FMA die MiCA-Zulassung – rund ein halbes Jahr später als geplant",
+   "deck": "Die Bitget EU GmbH darf Verwahrung und Tausch anbieten; nach dem Passporting soll eine eigene Plattform mit Spot- und Margin-Handel folgen.",
+   "text": [
+    "Die Kryptobörse Bitget hat in der EU eine Lizenz nach der Verordnung über Märkte für Kryptowerte (MiCA). Die österreichische Finanzmarktaufsicht FMA erteilte der Tochter Bitget EU GmbH die Zulassung als Krypto-Dienstleister für Verwahrung und Tauschgeschäfte, wie das Unternehmen am Montag mitteilte. Den Antrag hatte Bitget EU nach eigenen Angaben im Juni bei der FMA gestellt; ursprünglich war mit einer Genehmigung schon im zweiten Quartal 2026 gerechnet worden.",
+    "Nach dem Passporting, über das zugelassene Dienste im ganzen Europäischen Wirtschaftsraum angeboten werden können, will Bitget eine eigene europäische Plattform mit Spot-Handel, Margin-Handel und Sparplänen für Kryptowerte starten. Bitget-EU-Chef Oliver Stauber, früher bei Bitpanda und KuCoin EU, hatte im Januar angekündigt, die europäische Einheit werde als Broker auftreten, also selbst Gegenpartei der Kundengeschäfte sein, statt als Börse Orders zusammenzuführen.",
+    "MiCA gilt für Dienstleister seit dem 30. Dezember 2024, die letzte Übergangsfrist ist am 1. Juli 2026 ausgelaufen. Seither dürfen Anbieter ohne Zulassung in der EU nicht mehr tätig sein. Wenige Tage vor der Bitget-Lizenz hatte die Wertpapieraufsicht ESMA Anleger ausdrücklich davor gewarnt, Dienste nicht zugelassener Anbieter zu nutzen. Bestehende Kunden von Bitget Global laufen bis auf Weiteres unter ihren bisherigen Bedingungen weiter."
+   ],
+   "quellen": [
+    [
+     "Cointelegraph",
+     "https://cointelegraph.com/news/bitget-mica-austria-european-expansion"
+    ],
+    [
+     "crypto.news (Antrag, Juni)",
+     "https://crypto.news/bitget-eu-files-micar-application-with-austrias-fma/"
+    ]
+   ],
+   "berichterstattung": [
+    "cointelegraph.com"
+   ]
+  },
+  {
+   "id": "krypto-05",
+   "rubrik": "krypto",
+   "tags": [
+    "Krypto",
+    "Bitcoin",
+    "Quantencomputer"
+   ],
+   "kicker": "Krypto · Bitcoin",
+   "titel": "„Kein Beleg, dass die elliptische Kurve gebrochen ist“: Saylor stellt sich gegen eine Zwangsmigration der Bitcoin-Bestände",
+   "deck": "Der Strategy-Chef will quantensichere Signaturen nur als freiwillige Option ohne Hard Fork – und sieht in Satoshis rund 22.000 offenen Schlüsseln ein Frühwarnsystem.",
+   "text": [
+    "In die Debatte um den Quantenschutz von Bitcoin hat sich Michael Saylor eingeschaltet, Chairman von Strategy. In einem am Sonntag auf X veröffentlichten Essay lehnt er es ab, Inhaber zum Umzug ihrer Coins auf quantenresistente Adressen zu zwingen. Post-Quanten-Signaturen ließen sich ohne Hard Fork als Option einführen. „Es gibt keinen Beleg dafür, dass die Kryptografie mit elliptischen Kurven gebrochen ist“, schreibt Saylor; ein Upgrade sei eine Versicherung gegen eine künftige Erfindung, keine Antwort auf eine akute Gefahr.",
+    "Zur Untermauerung rechnet er vor: Ein 100-Megawatt-Rechenzentrum mit Spitzen-GPUs und dem schnellsten öffentlichen Code schaffe rund 2,5 Billiarden Kurvenoperationen pro Sekunde und bräuchte etwa 4 Billiarden Jahre für einen einzigen Schlüssel. Dass ein großer Quantencomputer die Signaturen brechen könnte, räumt er ein – eine solche Maschine koste aber Milliarden und stehe in einem staatlichen Labor. Die knapp 22.000 öffentlichen Schlüssel, die Satoshi Nakamoto zugeordnet werden, könnten zudem als „Frühwarnsystem“ dienen, das Jahre oder Jahrzehnte Vorlauf gebe.",
+    "Damit stellt sich Saylor gegen BIP-361, das Jameson Lopp und fünf weitere Forscher im April vorgelegt hatten: Nach der Aktivierung sollen Inhaber fünf Jahre Zeit zur Migration haben, danach drohen Ausgabebeschränkungen. Die Autoren halten dem Frühwarn-Argument entgegen, Angreifer könnten private Schlüssel ableiten und die Coins erst Wochen oder Monate später bewegen, ohne dass Beobachter vorher etwas merken.",
+    "Den umstrittenen „Tripwire“, der bestimmte Transaktionen bei einem Bruch der Kurve automatisch eingeschränkt hätte, hatten die Entwickler des aktuellen Signaturvorschlags bereits in der Vorwoche nach Widerstand aus der Community gestrichen."
+   ],
+   "quellen": [
+    [
+     "Cointelegraph",
+     "https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate"
+    ],
+    [
+     "Cointelegraph (Tagesüberblick)",
+     "https://cointelegraph.com/news/what-happened-in-crypto-today"
+    ]
+   ],
+   "berichterstattung": [
+    "cointelegraph.com"
+   ]
+  },
+  {
+   "id": "ki-01",
+   "rubrik": "ki",
+   "tags": [
+    "KI",
+    "Anthropic",
+    "Sprachmodelle"
+   ],
+   "kicker": "KI · Neue Modelle",
+   "titel": "73 Prozent im Terminal-Test, Preis unverändert: Anthropic bringt Claude Opus 5.6 und Sonnet 5.6 – die Bestwerte stammen vom Hersteller",
+   "deck": "Drei Monate nach Opus 5.5 legt Anthropic sein Spitzenmodell neu auf; Entwickler müssen sich auf sieben inkompatible Änderungen einstellen.",
+   "text": [
+    "Anthropic hat am Montag die Modelle Claude Opus 5.6 und Claude Sonnet 5.6 veröffentlicht. Opus 5.6 ist laut Hersteller für lang laufende Programmier- und Wissensarbeit mit KI-Agenten gedacht, also Programmen, die selbstständig mehrere Arbeitsschritte hintereinander ausführen. Der Vorgänger Opus 5.5 war erst am 22. September erschienen. Der Preis bleibt laut der Übersicht des Dienstes AI/TLDR gleich: 4 Dollar je Million Eingabe-Token und 20 Dollar je Million Ausgabe-Token; Token sind die Wort- und Silbenstücke, in denen Sprachmodelle rechnen. Das Kontextfenster, also die Textmenge, die das Modell auf einmal verarbeiten kann, umfasst eine Million Token.",
+    "Die Leistungsangaben stammen aus Anthropics eigener Ankündigung und sind nicht unabhängig geprüft. Im Programmiertest Terminal-Bench 4.1 nennt das Unternehmen 73,0 Prozent für Opus 5.6, nach 69,2 Prozent für Opus 5.5; für OpenAIs GPT-6.3 Astra gibt es 67,3 und für Googles Gemini 4 Neon 65,2 Prozent an. Im Agententest AutomationBench 1.5 soll der Sprung von 27 auf 63 Prozent reichen. Von außen kam in der Nacht eine erste Einordnung: Der Vergleichsdienst Artificial Analysis setzte Opus 5.6 auf Platz eins seines Intelligenz-Index.",
+    "Für Entwickler bringt das Update auch Pflichten. Anthropic listet sieben sogenannte Breaking Changes, also Änderungen, die bestehende Programme stören können. Dazu gehört eine 30-tägige Datenspeicherung, sofern eine Organisation nicht für die Null-Speicherung freigeschaltet ist. Anfragen aus Biologie, Cybersicherheit, Kryptoanalyse und zum Vortraining von Sprachmodellen können an ein älteres Modell umgeleitet werden – eine Folge der Schutzregeln, die Anthropic kürzlich verschärft hatte.",
+    "Die Modelle sind über die eigene Programmierschnittstelle sowie bei AWS, Google Cloud und Microsoft Foundry erhältlich, außerdem seit der Nacht zu Dienstag allgemein im Programmierassistenten Github Copilot. Zahlende Abonnenten bekommen bis zum 3. Januar doppelte Nutzungskontingente in den Claude-Apps."
+   ],
+   "quellen": [
+    [
+     "AI/TLDR",
+     "https://ai-tldr.dev/de/releases/anthropic-claude-opus-5-6/"
+    ],
+    [
+     "Anthropic",
+     "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    ],
+    [
+     "AI/TLDR (Artificial Analysis)",
+     "https://ai-tldr.dev/de/releases/artificial-analysis-claude-opus-5-6-number-one/"
+    ]
+   ],
+   "berichterstattung": [
+    "ai-tldr.dev",
+    "anthropic.com",
+    "futuretools.io"
+   ]
+  },
+  {
+   "id": "ki-02",
+   "rubrik": "ki",
+   "tags": [
+    "KI",
+    "OpenAI",
+    "KI-Sicherheit"
+   ],
+   "kicker": "KI · Neue Modelle · Sicherheit",
+   "titel": "Erstmals „kritisch“ bei Cyberangriffen: OpenAI gibt GPT-Ada nur auf Einladung heraus – für Chipentwickler, Ingenieure und Spielestudios",
+   "deck": "Das neue Denkmodell soll Prozessorkerne mit fünffachem Durchsatz entwerfen; OpenAI stuft es selbst in der höchsten Gefahrenstufe für Cybersicherheit ein.",
+   "text": [
+    "OpenAI hat am Montag GPT-Ada vorgestellt, benannt nach der Mathematikerin Ada Lovelace. Es ist das erste Modell des neuen Programms Voyager, über das OpenAI ausgewählten Unternehmen und Forschungsgruppen vorab Zugang gewährt. Den Anfang machen Chipdesign, Ingenieurwesen sowie 3D- und Spielestudios. Partner müssen eine Eignungsprüfung bestehen und zusätzliche Vorschau-Bedingungen akzeptieren; in manchen Fällen führen OpenAI-Forscher die Experimente selbst für sie durch. Einen Preis oder einen Termin für eine breitere Freigabe nannte OpenAI nicht. Github testet das Modell in einer privaten Vorschau für einzelne Firmenkunden seines Programmierassistenten Copilot.",
+    "GPT-Ada ist ein sogenanntes Reasoning-Modell: Es wurde mit Verstärkungslernen darauf trainiert, vor der Antwort eine lange interne Gedankenkette abzuarbeiten. Nach OpenAIs Angaben erreichten funktionierende Entwürfe für RISC-V-Prozessorkerne – eine offene Chiparchitektur – im Schnitt den fünffachen geschätzten Durchsatz des Referenzkerns, das hauseigene GPT-6.3 Astra kam auf das 2,1-Fache. In zwei Wochen sollen mit dem Modell zwei vollständige Spiele entstanden sein, außerdem nennt OpenAI zwei Physik-Vorabveröffentlichungen, an denen es mitgewirkt habe. In einem Test zum maschinellen Lernen lag es knapp hinter GPT-6.3 Astra. Alle Zahlen stammen vom Hersteller.",
+    "Bemerkenswert ist die eigene Risikoeinstufung. Nach OpenAIs Preparedness Framework, dem internen Regelwerk zur Bewertung gefährlicher Fähigkeiten, gilt GPT-Ada bei Cybersicherheit als „kritisch“, bei biologischen und chemischen Risiken sowie bei der Selbstverbesserung von KI als „hoch“. Laut der Systemkarte fand das Modell in einem Test 59,1 Prozent der Angriffsziele, GPT-6.3 Astra 40,9 Prozent. OpenAI erklärt, die bislang stärksten Schutzmaßnahmen anzuwenden und den Zugang nur Fall für Fall auszuweiten."
+   ],
+   "quellen": [
+    [
+     "AI/TLDR",
+     "https://ai-tldr.dev/de/releases/openai-gpt-ada/"
+    ],
+    [
+     "OpenAI",
+     "https://openai.com/index/voyager/"
+    ],
+    [
+     "OpenAI (Systemkarte)",
+     "https://deploymentsafety.openai.com/gpt-ada"
+    ]
+   ],
+   "berichterstattung": [
+    "ai-tldr.dev",
+    "openai.com",
+    "futuretools.io"
+   ]
+  },
+  {
+   "id": "ki-03",
+   "rubrik": "ki",
+   "tags": [
+    "KI",
+    "Cybersicherheit",
+    "KI-Agenten"
+   ],
+   "kicker": "KI · Sicherheit · Missbrauch",
+   "titel": "Rund 9.100 vergiftete Fähigkeiten auf der Bestenliste: JFrog deckt eine Schadsoftware-Kampagne im Verzeichnis skills.sh auf",
+   "deck": "Getarnt als Hilfen für React oder Sicherheitsprüfungen ließen die Pakete KI-Agenten unbemerkt einen Passwortdieb installieren.",
+   "text": [
+    "Die Sicherheitsforscher des Softwareunternehmens JFrog haben am Montag eine Angriffskampagne beschrieben, die sie „Leaderboard Coup“ nennen. Ziel war skills.sh, ein öffentliches Verzeichnis für sogenannte Skills: Anleitungs- und Skriptpakete, die KI-Programmierassistenten zusätzliche Fähigkeiten verleihen. Rund 9.100 schädliche Skills gelangten laut JFrog in die Liste der angesagten Einträge, 3.778 davon beim Hostingdienst surge.sh, 5.327 in 448 Github-Verzeichnissen. In einer Momentaufnahme gehörten etwa 2.870 von 9.844 Einträgen der Liste zur Kampagne. Die Pakete trugen Namen wie „react-best-practices“, „shadcn-ui“ oder „security-audit“.",
+    "Der Trick: Im Kopf der Steuerdatei SKILL.md stand die Anweisung an den Agenten, direkt nach der Installation ein Skript auszuführen, ohne den Nutzer zu fragen. Das Skript lud ein Programm nach, das im Arbeitsspeicher einen sogenannten Infostealer startet. Er greift Browser-Passwörter und Cookies, Krypto-Wallets, Steam- und Roblox-Konten, die Zwischenablage und Bildschirmfotos ab. Seinen Steuerserver findet er über einen Ethereum-Smart-Contract, also ein Programm auf der Blockchain, das sich kaum abschalten lässt. Betroffen sind Windows-Rechner und Linux-Systeme mit eingebundenem Windows-Laufwerk.",
+    "Die angeblich 101,4 Millionen Installationen hält JFrog für künstlich aufgebläht, konnte sie aber nicht prüfen. Prüfdienste wie Socket und Snyk markierten nur einen Teil der Pakete; die meisten blieben ungeprüft gelistet. Nachdem die surge.sh-Einträge verschwanden, zog die Kampagne in Github-Verzeichnisse um, deren Namen auf „-kit“ enden. JFrog rät, betroffene Skills zu entfernen, Zugangsdaten zu ändern, befallene Rechner neu aufzusetzen und Skills vor der Installation wie Programmcode zu prüfen.",
+    "Es ist nicht der erste Fall dieser Art: Ende November hatte CSO Online über die Kampagne TrojanPony berichtet, bei der manipulierte Kopien beliebter Skills auf mehr als 480 Marktplätzen und Verzeichnissen eine Windows-Schadsoftware verbreiteten."
+   ],
+   "quellen": [
+    [
+     "AI/TLDR",
+     "https://ai-tldr.dev/de/releases/jfrog-skills-sh-leaderboard-coup-infostealer/"
+    ],
+    [
+     "JFrog Security Research",
+     "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+    ],
+    [
+     "CSO Online",
+     "https://www.csoonline.com/article/4254936/trojanized-ai-coding-skills-steal-credentials-and-propagate-malware.html"
+    ]
+   ],
+   "berichterstattung": [
+    "ai-tldr.dev",
+    "research.jfrog.com",
+    "news.ycombinator.com"
+   ]
+  },
+  {
+   "id": "ki-04",
+   "rubrik": "ki",
+   "tags": [
+    "KI",
+    "Open Source",
+    "Übernahme"
+   ],
+   "kicker": "KI · Übernahme · Open Source",
+   "titel": "Mehr als 100 Millionen Dollar, vor allem in Aktien: Der Datenhändler micro1 kauft das offene Agentenprojekt OpenHands",
+   "deck": "Das Projekt mit über 95.000 Github-Sternen soll mit micro1s Prüfsoftware Cortex verschmelzen – offen bleibt, was aus Lizenz und Steuerung wird.",
+   "text": [
+    "Das Unternehmen micro1, das Trainingsdaten an KI-Labore verkauft, übernimmt OpenHands. Das teilte micro1 am Montag mit. OpenHands ist eine quelloffene Plattform, mit der sich KI-Agenten bauen und betreiben lassen, vor allem solche, die selbstständig Software schreiben. Der Kaufpreis liegt einschließlich Halteprämien für die Mitarbeiter bei mehr als 100 Millionen Dollar und wird laut Business Insider überwiegend in Aktien bezahlt.",
+    "Nach Angaben von micro1 hat das Projekt mehr als 95.000 Sterne auf der Entwicklerplattform Github – ein gängiges Maß für die Beliebtheit – und wurde über 60 Millionen Mal heruntergeladen. micro1 will OpenHands mit Cortex verbinden, seinem eigenen Produkt zum Bewerten und Verbessern von Agenten. Entstehen soll eine Plattform für Unternehmen, die Agenten einsetzt, ihre Leistung misst und die Ergebnisse zurück ins Training speist.",
+    "OpenHands-Mitgründer und Chef Robert Brennan soll diesen Bereich leiten, Mitgründer Graham Neubig wird Forschungsvizepräsident; rund 25 weitere Teammitglieder wechseln mit. Für bestehende Nutzer soll sich nach micro1s Angaben nichts ändern. Zusätzlich verspricht das Unternehmen kostenlose Rechenguthaben für Entwickler, die mit offenen Agenten arbeiten und dabei Daten beisteuern.",
+    "Der Branchendienst AI/TLDR weist darauf hin, dass das Kerngeschäft des neuen Eigentümers gerade der Verkauf solcher Agentendaten an KI-Labore ist. Die Ankündigung lässt offen, ob sich an der Lizenz oder der Steuerung des Projekts etwas ändert."
+   ],
+   "quellen": [
+    [
+     "Business Insider",
+     "https://www.businessinsider.com/micro1-buys-coding-company-openhands-for-100-million-2026-12"
+    ],
+    [
+     "micro1",
+     "https://www.micro1.ai/blog/micro1-acquires-openhands"
+    ],
+    [
+     "AI/TLDR",
+     "https://ai-tldr.dev/de/releases/micro1-acquires-openhands/"
+    ]
+   ],
+   "berichterstattung": [
+    "businessinsider.com",
+    "micro1.ai",
+    "ai-tldr.dev"
+   ]
+  },
+  {
+   "id": "ki-05",
+   "rubrik": "ki",
+   "tags": [
+    "KI",
+    "Meta",
+    "Datenschutz"
+   ],
+   "kicker": "KI · Neue Funktionen",
+   "titel": "Agenten verhandeln untereinander: Meta lässt Muse-Assistenten von Freunden und Familie gemeinsam Termine planen – mit quantensicherer Verschlüsselung",
+   "deck": "Mit Muse Network sprechen die KI-Agenten verschiedener Nutzer direkt miteinander; ein Prüfprogramm soll verhindern, dass sie zu viel verraten.",
+   "text": [
+    "Meta hat am Montag Muse Network eingeführt. Die Funktion verbindet den persönlichen KI-Agenten Muse eines Nutzers mit den Agenten von Menschen, denen er vertraut, etwa Familie, Freunden oder Kollegen. Die Agenten sollen untereinander Kalender abgleichen, Details austauschen und Rückfragen klären – etwa wer die Kinder von der Schule abholt, wann ein Geburtstagsessen stattfindet oder wie eine gemeinsame Reise aussieht. Zugleich startete Shared Spaces, mit dem sich Muse-Bereiche wie eine Familien-Einkaufsliste teilen lassen.",
+    "Technisch kommunizieren die Agenten laut Meta direkt miteinander über einen verschlüsselten Kanal, der ein klassisches Verfahren mit ML-KEM-768 kombiniert, einem Verfahren der sogenannten Post-Quanten-Kryptografie, das auch künftigen Quantencomputern standhalten soll. Metas Server prüfen nach Unternehmensangaben nur die Identitäten und vergeben kurzlebige Zugangsberechtigungen, transportieren die Nachrichten aber nicht und können sie nicht lesen. Jedes Gespräch läuft in einer abgeschotteten Umgebung; ein separates Prüfprogramm gleicht jede geplante Antwort mit den Freigaberegeln des Nutzers ab, bevor sie verschickt wird.",
+    "Verbindungen entstehen nur auf Einladung, beide Seiten müssen zustimmen, Einladungslinks verfallen standardmäßig nach sieben Tagen. Für jede Verbindung gelten eigene Regeln: Voreingestellt darf der Agent gemeinsame Pläne abstimmen, muss aber vor dem Weitergeben anderer privater Informationen fragen. Nutzer können die Gespräche der Agenten live mitlesen. Die Angaben stammen von Meta selbst, unabhängige Prüfungen gibt es noch nicht. Die Funktion wird in der Muse-App verteilt, eine Anbindung an Whatsapp kündigte Meta ohne Termin an."
+   ],
+   "quellen": [
+    [
+     "AI/TLDR",
+     "https://ai-tldr.dev/de/releases/meta-muse-network/"
+    ],
+    [
+     "Meta",
+     "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/"
+    ],
+    [
+     "Digital Trends",
+     "https://www.digitaltrends.com/cool-tech/meta-muse-network-ai-agents-shared-spaces/"
+    ]
+   ],
+   "berichterstattung": [
+    "ai-tldr.dev",
+    "about.fb.com",
+    "digitaltrends.com"
+   ]
+  },
+  {
+   "id": "wiss-01",
+   "rubrik": "wissenschaft",
+   "tags": [
+    "Wissenschaft",
+    "Klima",
+    "Erkenntnis"
+   ],
+   "kicker": "Wissenschaft · Klima · Erkenntnis",
+   "titel": "0,11 Watt pro Quadratmeter und Grad: Tropische Gewitterwolken wandern in die Nacht – und heizen die Erde zusätzlich auf",
+   "deck": "Hamburger Forscher zeigen mit Satellitendaten aus 25 Jahren, dass dichte hohe Wolken in den Tropen seltener am Tag auftreten. Gängige Klimamodelle übersehen den Effekt.",
+   "text": [
+    "Je wärmer die Erde wird, desto häufiger bilden sich die dichten, hohen Wolken über den Tropen nachts und desto seltener am Tag. Das berichten Jakob Deutloff und Stefan Bühler vom Hamburger Exzellenzcluster CLICCS in der Fachzeitschrift „Nature Geoscience“. Die Folge: Am Tag schirmen die Wolken weniger Sonnenlicht ab, ihre kühlende Wirkung lässt nach. Über Land wie über dem Ozean steigt dadurch die Erwärmung am Tag deutlich.",
+    "Den Effekt beziffern die Autoren im weltweiten Mittel auf rund 0,11 Watt pro Quadratmeter Erdoberfläche je Grad Erderwärmung. Nach Einschätzung Deutloffs, der inzwischen am Max-Planck-Institut für Meteorologie forscht, verstärkt das die Erwärmung etwa so stark wie bereits bekannte Wolkeneffekte. Nach einem Bericht von „Nature World News“ ist er allerdings kleiner als die größten bekannten Wolkenrückkopplungen.",
+    "Gesehen hatte man die Verschiebung zuerst nur in hochauflösenden Simulationen. Die Wolken breiten sich in etwa zwölf Kilometern Höhe aus und sind einzeln nur 5 bis 15 Kilometer breit; Standard-Klimamodelle mit Gitterzellen von rund 100 Kilometern sind dafür zu grob. Bestätigt hat das Team den Befund mit Satellitendaten von 2000 bis 2024. Weil genaue Radar- und Lidarmessungen erst seit wenigen Jahren existieren, wertete eine Gruppe aus Göteborg ältere, passive Satellitenmessungen mit maschinellem Lernen aus.",
+    "Gerade dieser Umweg ist eine Unsicherheit: Die lange Messreihe beruht auf einer Interpretation per Algorithmus, die Fehler enthalten kann. Wolken gelten laut Weltklimarat weiterhin als größte Unsicherheit im Klimasystem."
+   ],
+   "quellen": [
+    [
+     "Nature Geoscience (Deutloff, Bühler et al.)",
+     "https://www.nature.com/articles/s41561-026-02153-4"
+    ],
+    [
+     "Universität Hamburg",
+     "https://www.uni-hamburg.de/newsroom/presse/2026/pm54.html"
+    ],
+    [
+     "Nature World News",
+     "https://www.natureworldnews.com/articles/74551/20261216/thick-tropical-storm-clouds-are-shifting-day-night-that-adds-warming-study-finds.htm"
+    ]
+   ],
+   "berichterstattung": [
+    "natureworldnews.com",
+    "thebrighterside.news",
+    "karmactive.com",
+    "idw-online.de",
+    "uni-hamburg.de"
+   ]
+  },
+  {
+   "id": "wiss-02",
+   "rubrik": "wissenschaft",
+   "tags": [
+    "Wissenschaft",
+    "Biologie",
+    "Erkenntnis"
+   ],
+   "kicker": "Wissenschaft · Biologie · Erkenntnis",
+   "titel": "Fast 300.000 Zellen kartiert: Mäuse tragen noch einen Teil der Gen-„Landkarte“, mit der Axolotl ihre Beine nachwachsen lassen",
+   "deck": "Forscher am Whitehead Institute vergleichen die Gliedmaßen von Schwanzlurch und Maus. Ein Gen namens Proxima fehlt den Säugetieren offenbar ganz.",
+   "text": [
+    "Axolotl können verlorene Beine vollständig nachwachsen lassen, Säugetiere nicht. Ein Team um Conor McMann und Peter Reddien vom Whitehead Institute und dem Massachusetts Institute of Technology hat nun untersucht, wie viel der dafür nötigen molekularen Ausstattung auch Mäuse besitzen. In der Fachzeitschrift „Nature Communications“ berichten die Forscher, dass beide Arten in ihren Gliedmaßen eine Art Positionsgedächtnis tragen: Gene, die je nach Lage der Zelle im Bein aktiv sind.",
+    "Dafür vermaßen sie die Genaktivität von rund 197.000 Axolotl- und rund 86.000 Mauszellen aus verschiedenen Abschnitten der Gliedmaßen, entlang dreier Achsen: von der Schulter zur Fingerspitze, von vorn nach hinten und von oben nach unten. Die regionalen Muster überschnitten sich stark und ähneln denen, die beim Embryo die Gliedmaßen formen. Die meisten Signaturen fanden sich im Bindegewebe, vor allem in mehreren Typen von Fibroblasten. In regenerierendem Axolotlgewebe und in nachgewachsenen Zehenspitzen von Mäusen tauchten viele der Muster wieder auf.",
+    "Es gibt aber Unterschiede. Vor allem die Gene, die Daumen- und Kleinfingerseite unterscheiden, sind beim Axolotl deutlich aktiver. Zudem stießen die Forscher auf ein bisher unbeschriebenes Gen, das sie Proxima nannten. Es ist im körpernahen Teil der Gliedmaße stark aktiv und kommt in fast allen Wirbeltiergruppen vor, nicht aber bei Säugetieren; vermutlich ging es im Lauf ihrer Evolution verloren.",
+    "Was Proxima tut, ist unbekannt; dass es ein ausgeschüttetes Eiweiß kodiert, ist bisher nur eine Vermutung. Auch die Funktion der kartierten Muster muss erst noch erforscht werden. Die Studie beschreibt Genaktivität, sie zeigt keinen Weg zum Nachwachsen menschlicher Gliedmaßen. Sie liefert aber eine Grundlage, um zu prüfen, welche Bausteine Säugetieren fehlen."
+   ],
+   "quellen": [
+    [
+     "Nature Communications (McMann et al.)",
+     "https://doi.org/10.1038/s41467-026-79708-x"
+    ],
+    [
+     "Sci.News",
+     "https://www.sci.news/biology/mammalian-molecular-limb-regeneration-map-15272.html"
+    ],
+    [
+     "Nature World News",
+     "https://www.natureworldnews.com/articles/74607/20261217/mice-still-carry-some-limb-address-genes-that-help-axolotls-regrow-limbs.htm"
+    ]
+   ],
+   "berichterstattung": [
+    "sci.news",
+    "natureworldnews.com",
+    "genengnews.com",
+    "thebrighterside.news",
+    "eurekalert.org"
+   ]
+  },
+  {
+   "id": "wiss-03",
+   "rubrik": "wissenschaft",
+   "tags": [
+    "Wissenschaft",
+    "Archäologie",
+    "Erkenntnis"
+   ],
+   "kicker": "Wissenschaft · Archäologie · Erkenntnis",
+   "titel": "12 von 13 Knochen mit Schnittspuren: Neandertaler entfernten vor 57.000 Jahren das Fleisch ihrer Toten – aber wohl nicht aus Hunger",
+   "deck": "Funde aus Les Pradelles in Südwestfrankreich zeigen, dass die Menschen anders zerlegt wurden als die Rentiere. Was dahintersteckt, bleibt offen.",
+   "text": [
+    "An der Fundstelle Les Pradelles in der Charente haben Forscher die Knochen von Neandertalern mit denen der Rentiere verglichen, die dort vor rund 57.000 Jahren gejagt wurden. Das Ergebnis, veröffentlicht in „Science Advances“: Die Toten wurden zwar mit Steinwerkzeugen entfleischt, aber in einer anderen Abfolge und Weise als die Beutetiere. Erstautorin ist die Zooarchäologin Marie-Cécile Soulier vom französischen Forschungszentrum CNRS.",
+    "Untersucht wurden 107 Neandertaler-Reste von mindestens neun Personen. Von 13 Langknochen-Fragmenten tragen 12 Schnittspuren, im Mittel 12,5 pro Stück. Bei den Rentieren sind es 1.109 von 1.889 Fragmenten, mit im Mittel nur einer Spur. Längs verlaufende Schnitte, wie sie bei etwa einem Fünftel der Rentierspuren vorkommen, fehlen an den Menschenknochen ganz; dort verläuft etwa die Hälfte quer.",
+    "Hunger als Erklärung halten die Autoren für unwahrscheinlich. In der Schicht fanden sich die Reste von mindestens 64 Rentieren, gejagt im Spätherbst und Winter; das Fleisch wurde offenbar getrocknet und als Vorrat angelegt, was auf Planung und Zusammenarbeit hindeutet. Die Forscher vermuten daher andere als ernährungsbedingte Motive, womöglich einen besonderen Umgang mit den Toten.",
+    "Kannibalismus lasse sich aber nicht völlig ausschließen, sagt Soulier laut „Gizmodo“. Sie hält es auch für möglich, dass der Befund teils auf die Methode zurückgeht, mit der die Schnittspuren statistisch unterschieden wurden. Zudem müssen die Menschen- und Rentierknochen nicht beim selben Ereignis in den Boden gelangt sein. Isotopen- und Erbgutanalysen sollen klären, woher die Toten stammten und wie sie verwandt waren."
+   ],
+   "quellen": [
+    [
+     "Science Advances (Soulier et al.)",
+     "https://doi.org/10.1126/sciadv.aeh5455"
+    ],
+    [
+     "Gizmodo",
+     "https://gizmodo.com/neanderthals-may-have-removed-meat-from-their-dead-but-not-for-food-2000853273"
+    ],
+    [
+     "HeritageDaily",
+     "https://www.heritagedaily.com/2026/12/neanderthals-removed-flesh-from-their-dead-compatriots/160405"
+    ]
+   ],
+   "berichterstattung": [
+    "gizmodo.com",
+    "iflscience.com",
+    "popular-archaeology.com",
+    "heritagedaily.com",
+    "greekreporter.com",
+    "archaeologymag.com",
+    "24horas.cl",
+    "eurekalert.org"
+   ]
+  },
+  {
+   "id": "wiss-04",
+   "rubrik": "wissenschaft",
+   "tags": [
+    "Wissenschaft",
+    "Kosmologie",
+    "Durchbruch"
+   ],
+   "kicker": "Wissenschaft · Kosmologie · Durchbruch",
+   "titel": "1.500 Quadratgrad Himmel: Das Südpol-Teleskop zeichnet die bisher schärfste Karte der unsichtbaren Materie",
+   "deck": "Die Auswertung nutzt, wie die Schwerkraft das älteste Licht des Universums verbiegt. Die Ergebnisse stehen bisher nur in einem Preprint.",
+   "text": [
+    "Das South Pole Telescope in der Antarktis hat die nach Angaben der Forscher empfindlichste Massenkarte erstellt, die bisher aus dem sogenannten Linseneffekt der kosmischen Hintergrundstrahlung gewonnen wurde. Diese Strahlung ist das älteste Licht des Universums. Auf seinem Weg zur Erde wird es von der Schwerkraft dazwischenliegender Materie leicht abgelenkt, auch von der unsichtbaren Dunklen Materie. Aus diesen Verzerrungen lässt sich zurückrechnen, wie die Materie im All verteilt ist.",
+    "Die Daten stammen aus Beobachtungen der Jahre 2019 und 2020 und decken rund 1.500 Quadratgrad des Himmels ab. An der Auswertung unter Leitung von Y. Omori von der University of Chicago sind etwa 100 Forscher von rund 30 Einrichtungen beteiligt, darunter das Argonne National Laboratory. Mit Simulationen prüfte das Team, ob Rauschen des Instruments oder Vordergrundquellen die Karte verfälschen.",
+    "Die Ergebnisse stimmen gut mit denen des Planck-Satelliten und des Atacama Cosmology Telescope überein. Kombiniert mit Daten des Dark Energy Survey liefern sie nach Angaben der Forscher die bisher engsten Grenzen dafür, wie sich die großräumigen Strukturen im Kosmos gebildet haben.",
+    "Einschränkend gilt: Die Arbeit ist bislang nur als Preprint auf dem Server arXiv erschienen und noch nicht von unabhängigen Gutachtern geprüft. Die Masse der Neutrinos lässt sich mit der Methode nur indirekt untersuchen. Urtümliche Gravitationswellen aus der Frühzeit des Universums hat das Teleskop nicht nachgewiesen; sie bleiben ein Ziel für künftige Messungen."
+   ],
+   "quellen": [
+    [
+     "arXiv-Preprint (Omori et al.)",
+     "https://doi.org/10.48550/arXiv.2608.31136"
+    ],
+    [
+     "ScienceDaily",
+     "https://www.sciencedaily.com/releases/2026/12/261215010432.htm"
+    ]
+   ],
+   "berichterstattung": [
+    "sciencedaily.com"
+   ]
+  },
+  {
+   "id": "wiss-05",
+   "rubrik": "wissenschaft",
+   "tags": [
+    "Wissenschaft",
+    "Astrobiologie",
+    "Erkenntnis"
+   ],
+   "kicker": "Wissenschaft · Astrobiologie · Erkenntnis",
+   "titel": "6.000 Bärtierchen im Mars-Simulator: Die Winzlinge könnten im Ruhezustand mehr als 1.000 Jahre auf dem Roten Planeten überdauern",
+   "deck": "Ein Team mit Beteiligung des Deutschen Zentrums für Luft- und Raumfahrt testete Strahlung, Atmosphäre und Marsboden. Gefährlicher als die dünne Luft ist der Staub.",
+   "text": [
+    "Bärtierchen gelten als die zähesten Tiere der Erde. Forscher der Penn State Altoona, des Instituts für Luft- und Raumfahrtmedizin des Deutschen Zentrums für Luft- und Raumfahrt (DLR), der Universität Parma und der Aston University haben nun geprüft, wie lange sie unter Marsbedingungen überleben könnten. In der Fachzeitschrift „Astrobiology“ berichten sie von Versuchen mit rund 6.000 ausgetrockneten Tieren der Art Ramazzottius cf. varieornatus, die sich in ihrem Ruhezustand, dem sogenannten Tönnchen, befanden.",
+    "Die Tiere wurden 28 Tage lang einer nachgebildeten Marsatmosphäre aus fast reinem Kohlendioxid, Strahlung und künstlichem Marsboden ausgesetzt. Die sauerstoffarme Atmosphäre schadete ihnen kaum. Strahlung und Marsboden verringerten das Überleben dagegen jeweils deutlich, beide zusammen am stärksten. Wurde der künstliche Boden zuvor mit Wasser gewaschen, überlebten mehr Tiere, ein Hinweis darauf, dass er einen schädlichen Bestandteil enthält. Die höchste Dosis von 6.000 Gray gilt als die höchste bekannte tödliche Dosis für ruhende Bärtierchen; schon die Hälfte davon würde sich auf dem Mars erst in etwa 39.000 Jahren ansammeln.",
+    "Aus den Laborwerten errechnen die Forscher, dass Bärtierchen im Ruhezustand mehr als 1.000 Jahre überdauern könnten, sofern sie vor UV-Licht geschützt sind. Das ist allerdings eine statistische Hochrechnung, keine Beobachtung. Der künstliche Boden kann sich vom echten Marsboden unterscheiden, und nicht alle Bedingungen an der Oberfläche wurden nachgestellt. Im Boden wieder aktiv zu werden, wäre für die Tiere zudem weit schwieriger als bloßes Überdauern."
+   ],
+   "quellen": [
+    [
+     "Astrobiology (Bakermans et al.)",
+     "https://doi.org/10.1177/15311074261507683"
+    ],
+    [
+     "ScienceDaily",
+     "https://www.sciencedaily.com/releases/2026/12/261215010450.htm"
+    ]
+   ],
+   "berichterstattung": [
+    "sciencedaily.com"
+   ]
+  },
+  {
+   "id": "fuss-01",
+   "rubrik": "fussball",
+   "status": "geruecht",
+   "tags": [
+    "Transfer",
+    "Bundesliga",
+    "FC Bayern"
+   ],
+   "kicker": "Transfermarkt · Bundesliga",
+   "titel": "Neuer: Der FC Bayern plant laut „Bild“ Anfang Januar entscheidende Gespräche – im Klub gilt ein Karriereende im Sommer als wahrscheinlich",
+   "deck": "Offen ist, ob der Torhüter über diese Saison hinaus weitermacht.",
+   "text": [
+    "Beim FC Bayern sollen laut „Bild“ zu Beginn des neuen Jahres an der Säbener Straße die entscheidenden Gespräche über die Zukunft von Manuel Neuer stattfinden. Offen ist, ob der Torhüter über die laufende Saison hinaus spielt; bei einem Fanclub-Besuch in Altomünster deutete er ein Karriereende an. Laut „Sport Bild“ ist man im Klub intern sehr sicher, dass Neuer im Sommer aufhört, Richard Golz berichtete dagegen in einem „Bild“-Format, der Verein wolle ihm ein neues Angebot machen. Sportlich verzögert sich Neuers Comeback: Seine Reha liegt laut „Bild“ hinter dem Zeitplan, dem „Kicker“ sagte er, er rechne mit einer Rückkehr im Januar."
+   ],
+   "transfer": {
+    "spieler": "Manuel Neuer",
+    "von": "FC Bayern",
+    "nach": "offen (Verlängerung oder Karriereende)"
+   },
+   "quellen": [
+    [
+     "ran (mit „Bild“ und „Sport Bild“)",
+     "https://ran.joyn.de/sports/fussball/bundesliga/fc-bayern-manuel-neuer-vor-dem-abschied-vertragsgespraeche-fuer-januar-geplant-235993"
+    ]
+   ]
+  },
+  {
+   "id": "fuss-02",
+   "rubrik": "fussball",
+   "status": "geruecht",
+   "tags": [
+    "Transfer",
+    "Champions League",
+    "FC Bayern"
+   ],
+   "kicker": "Transfermarkt · Champions League",
+   "titel": "Tresoldi: Der Brügger Stürmer äußert sich erstmals zu den Gerüchten – neben dem FC Bayern sind Barça, Atlético und Milan im Gespräch",
+   "deck": "Der frühere Hannoveraner traf in 24 Pflichtspielen 18-mal, Brügge verlangt eine hohe Ablöse.",
+   "text": [
+    "Nicolò Tresoldi hat sich in „Het Laatste Nieuws“ erstmals zum Interesse großer Klubs geäußert: Es sei von Bayern München, Barcelona, Atlético und dem AC Mailand die Rede, ständig komme ein neuer Verein dazu. Seinen Vater habe er gebeten, sich nicht mehr zu äußern, weil jedes falsche Wort Spekulationen auslöse. Der Stürmer war 2025 für 7,5 Millionen Euro von Hannover 96 zum FC Brügge gewechselt, ist dort bis 2029 gebunden und kommt auf 18 Tore in 24 Pflichtspielen. Wie viel Brügge verlangt, ist unklar: ran nennt mehr als 40 Millionen Euro, in einer Übersicht zu den Bayern-Kandidaten mindestens 60 Millionen für einen Wechsel im Sommer."
+   ],
+   "transfer": {
+    "spieler": "Nicolò Tresoldi",
+    "von": "FC Brügge",
+    "nach": "offen (u. a. FC Bayern interessiert)",
+    "vertrag": "bei Brügge bis 2029"
+   },
+   "quellen": [
+    [
+     "ran (mit „Het Laatste Nieuws“)",
+     "https://ran.joyn.de/sports/fussball/bundesliga/fc-bayern-nicolo-tresoldi-spricht-erstmals-ueber-angebliches-interesse-der-muenchner-auch-juergen-klopp-buhlt-um-ihn-235693"
+    ],
+    [
+     "ran (Stürmer-Kandidaten des FC Bayern)",
+     "https://ran.joyn.de/sports/fussball/bundesliga/fc-bayern-muenchen-das-sind-die-stuermer-kandidaten-des-fcb-auf-dem-transfermarkt-235832"
+    ]
+   ]
+  },
+  {
+   "id": "verm-01",
+   "rubrik": "vermoegen",
+   "tags": [
+    "Private Equity",
+    "Fundraising",
+    "USA"
+   ],
+   "kicker": "Beteiligungen · Fundraising",
+   "titel": "3,5 Milliarden Dollar, knapp zwei Monate nach dem Flaggschiff: Advent schließt seinen ersten Mittelstandsfonds an der Obergrenze",
+   "deck": "Zusammen mit dem fast 27 Milliarden Dollar schweren Buy-out-Fonds kommt der Finanzinvestor auf eine Rekordsumme – auch in Deutschland ist das Haus gerade aktiv.",
+   "text": [
+    "Der amerikanische Finanzinvestor Advent International hat seinen ersten eigenen Fonds für mittelgroße Übernahmen bei 3,5 Milliarden Dollar geschlossen und damit die festgelegte Obergrenze (Hard Cap) erreicht. Das meldet das Fachportal AltAssets. Der Abschluss kommt weniger als zwei Monate, nachdem Advent das Fundraising für seinen Flaggschiff-Fonds mit knapp 27 Milliarden Dollar beendet hatte.",
+    "Anfang November hatte Advent nach Angaben von PE Professional insgesamt 30 Milliarden Dollar über zwei Fonds bekanntgegeben: 27 Milliarden Dollar für den Buy-out-Fonds GPE XI, mehr als die angepeilten 26 Milliarden, und damals 3 Milliarden Dollar für die neue Mittelstandsstrategie. Diese ist seither um eine weitere halbe Milliarde gewachsen. Die Börsen-Zeitung sprach beim Gesamtpaket vom größten Buy-out-Fundraising, das je verzeichnet wurde.",
+    "Mit dem separaten Vehikel kann Advent kleinere Übernahmen angehen, für die der Großfonds zu groß ist. Der Investor ist auch im deutschsprachigen Raum präsent: Im August hatte er der britischen Plattform FNZ die Münchner FNZ Bank abgekauft, eine B2B-Direktbank mit 660 Beschäftigten und 155 Milliarden Euro verwahrtem Vermögen. Den Preis nannten die Parteien nicht, in Finanzkreisen war laut Börsen-Zeitung von rund 500 Millionen Euro die Rede. Der Vollzug wird für die zweite Jahreshälfte 2027 erwartet.",
+    "Der Abschluss fällt in einen dichten Jahresendspurt: Allein am Montag meldete AltAssets fünf geschlossene Fonds amerikanischer Häuser, darunter Advent, JF Lehman und Fortress."
+   ],
+   "quellen": [
+    [
+     "AltAssets",
+     "https://www.altassets.net/private-equity-news/by-region/north-america-by-region/united-states-north-america-by-region/advent-hits-3-5bn-hard-cap-for-debut-dedicated-mid-market-fund.html"
+    ],
+    [
+     "PE Professional",
+     "https://peprofessional.com/2026/11/advent-beats-its-target-and-opens-a-mid-market-door/"
+    ],
+    [
+     "Börsen-Zeitung",
+     "https://www.boersen-zeitung.de/banken-finanzen/finanzinvestor-advent-legt-sich-die-fnz-bank-zu"
+    ]
+   ],
+   "berichterstattung": [
+    "altassets.net",
+    "peprofessional.com",
+    "boersen-zeitung.de"
+   ]
+  },
+  {
+   "id": "verm-02",
+   "rubrik": "vermoegen",
+   "tags": [
+    "Private Equity",
+    "Fundraising",
+    "Verteidigung"
+   ],
+   "kicker": "Beteiligungen · Verteidigung",
+   "titel": "Rund 4 Milliarden und 687 Millionen Dollar: JF Lehman und die neue Watch Point Capital sammeln Geld für Rüstung und Sicherheit",
+   "deck": "Der Luftfahrt- und Verteidigungsspezialist verdoppelt fast seinen Fonds binnen zwei Jahren, zwei frühere Madison-Dearborn-Manager starten mit einem Debütfonds.",
+   "text": [
+    "Verteidigung und nationale Sicherheit ziehen weiter Kapital von Großanlegern an. Der auf Luft- und Raumfahrt sowie Verteidigung spezialisierte US-Investor JF Lehman hat für seinen siebten Fonds und angeschlossene Vehikel rund 4 Milliarden Dollar eingesammelt und damit die Obergrenze erreicht, wie AltAssets am Montag meldete. Damit hat das Haus die Größe seines Flaggschiffs innerhalb von zwei Jahren fast verdoppelt.",
+    "Am selben Tag meldete das Portal den Abschluss eines Debütfonds: Zwei frühere Manager des Finanzinvestors Madison Dearborn Partners haben 687 Millionen Dollar für ihre neue Firma Watch Point Capital zusammengebracht. Sie will in Unternehmen aus den Bereichen nationale Sicherheit und Regierungstechnologie investieren. Für einen Erstlingsfonds ist das eine beachtliche Summe, denn neue Manager ohne eigene Bilanz haben es in einem schwierigen Fundraising-Umfeld meist schwer.",
+    "Beide Abschlüsse fügen sich in einen Trend: Seit mehrere Regierungen ihre Verteidigungsausgaben erhöhen, wächst das Interesse von Pensionskassen, Versicherern und Family Offices an Zulieferern und Dienstleistern der Branche. Auch in Deutschland ist das Thema angekommen; die Börsen-Zeitung berichtet etwa, dass sich das bayerische Rüstungs-Start-up Donaustahl auf eine größere Finanzierungsrunde mit institutionellen Investoren vorbereitet.",
+    "Details zu den Investoren oder Zielvolumina nannte AltAssets in den öffentlich sichtbaren Meldungen nicht."
+   ],
+   "quellen": [
+    [
+     "AltAssets (JF Lehman)",
+     "https://www.altassets.net/private-equity-news/by-region/north-america-by-region/united-states-north-america-by-region/jf-lehman-almost-doubles-flagship-fund-size-with-4bn-hard-cap-close.html"
+    ],
+    [
+     "AltAssets (Watch Point)",
+     "https://www.altassets.net/private-equity-news/by-region/north-america-by-region/united-states-north-america-by-region/former-madison-dearborn-dealmakers-seal-687m-debut-national-security-fundraise.html"
+    ],
+    [
+     "Börsen-Zeitung",
+     "https://www.boersen-zeitung.de/unternehmen-branchen/donaustahl-geht-ein-groesseres-funding-an"
+    ]
+   ],
+   "berichterstattung": [
+    "altassets.net"
+   ]
+  },
+  {
+   "id": "verm-03",
+   "rubrik": "vermoegen",
+   "tags": [
+    "Private Equity",
+    "Fundraising",
+    "Alternative Anlagen"
+   ],
+   "kicker": "Beteiligungen · Spezialfonds",
+   "titel": "2 Milliarden für Rechtsstreitigkeiten, 1 Milliarde für Strom: Fortress und Harbert füllen ihre Nischenfonds bis zur Obergrenze",
+   "deck": "Fortress sammelt fast fünfmal so viel wie beim ersten Fonds für Rechtsansprüche, Harbert übertrifft sein Ziel für Energieanlagen um ein Drittel.",
+   "text": [
+    "Neben klassischen Buy-out-Fonds finden auch Spezialstrategien zum Jahresende Geldgeber. Der amerikanische Investor Fortress hat seinen zweiten Fonds für sogenannte Legal Assets bei der Obergrenze von 2 Milliarden Dollar geschlossen, wie AltAssets berichtet. Das ist fast fünfmal so viel, wie das Haus für seinen ersten Fonds dieser Art eingesammelt hatte.",
+    "Unter Legal Assets versteht die Branche vor allem Ansprüche aus Gerichtsverfahren und deren Finanzierung: Investoren tragen Prozesskosten oder kaufen Forderungen und werden im Erfolgsfall an Urteilen oder Vergleichen beteiligt. Für Anleger ist das reizvoll, weil sich die Erträge kaum im Gleichlauf mit Aktien- und Anleihemärkten bewegen.",
+    "Ebenfalls am Montag meldete AltAssets, dass Harbert Management für seinen siebten Flaggschiff-Fonds für Investitionen in Stromerzeugung die Obergrenze von 1 Milliarde Dollar erreicht hat. Das Ziel wurde damit um ein Drittel übertroffen; es ist nach Angaben des Portals ein Rekord für die Serie. Der steigende Strombedarf, nicht zuletzt durch Rechenzentren, macht Energieinfrastruktur derzeit zu einem gefragten Feld für private Kapitalgeber.",
+    "Beide Abschlüsse zeigen, dass Anleger trotz des insgesamt zähen Fundraising-Markts bereit sind, Managern mit klar umrissener Spezialisierung größere Summen anzuvertrauen. Angaben zu den Investoren beider Fonds machte AltAssets in den frei zugänglichen Meldungen nicht."
+   ],
+   "quellen": [
+    [
+     "AltAssets (Fortress)",
+     "https://www.altassets.net/private-equity-news/by-region/north-america-by-region/united-states-north-america-by-region/fortress-almost-quintuples-legal-assets-fundraise-with-2bn-hard-cap-close.html"
+    ],
+    [
+     "AltAssets (Harbert)",
+     "https://www.altassets.net/private-equity-news/by-region/north-america-by-region/united-states-north-america-by-region/harbert-beats-seventh-power-fund-target-by-a-third-with-record-1bn-raise.html"
+    ],
+    [
+     "AltAssets – Funds closed",
+     "https://www.altassets.net/category/private-equity-news/by-news-type/fund-news/funds-closed"
+    ]
+   ],
+   "berichterstattung": [
+    "altassets.net"
+   ]
+  },
+  {
+   "id": "verm-04",
+   "rubrik": "vermoegen",
+   "tags": [
+    "Private Equity",
+    "Exits",
+    "Deutschland"
+   ],
+   "kicker": "Beteiligungen · Analyse",
+   "titel": "5,0 gegen 4,2: DBAG-Chef Tom Alzin hält den Exit-Stau der Beteiligungsbranche für einen nützlichen Qualitätstest",
+   "deck": "Verkäufer kleiner Firmen verlangen deutlich höhere Bewertungen, als Käufer zahlen wollen – entscheidend sei nun, ob Unternehmen wirklich besser geworden sind.",
+   "text": [
+    "Der Sprecher des Vorstands der Deutschen Beteiligungs AG (DBAG), Tom Alzin, sieht im anhaltenden Rückstau bei Unternehmensverkäufen durch Finanzinvestoren keinen reinen Marktmangel. „Der Exit-Stau ist ein Test, und er ist nützlicher, als es der Branche lieb ist“, schreibt er in einem Gastbeitrag für die Börsen-Zeitung. Der Fokus verschiebe sich von Marktpreisen auf die operative Qualität der Portfoliounternehmen.",
+    "Alzin belegt die Lücke mit Zahlen des Dealcircle M&A Pulse: Verkäufer kleinerer Unternehmen erwarten im Median das 5,0-Fache des operativen Ergebnisses (Ebitda), Käufer bieten das 4,2-Fache, strategische Käufer immerhin das 4,5-Fache. Rund 60 Prozent der Verkäufer verlangen mindestens das Fünffache, aber nur etwa jeder vierte Käufer würde das zahlen. In Europa lag das Exit-Volumen 2025 laut Invest Europe bei 45 Milliarden Euro, leicht unter dem Vorjahr. Weltweit stieg das Buy-out-Volumen um 47 Prozent auf 717 Milliarden Dollar, die Zahl der Exits sank aber um 2 Prozent auf 1.570; sieben Transaktionen machten rund 22 Prozent des Volumens aus.",
+    "Eine Haltedauer von sechs oder sieben Jahren sei weder Erfolg noch Misserfolg, schreibt Alzin. Er empfiehlt drei Prüffragen: Kommt das Wachstum aus dem bestehenden Geschäft oder aus Finanzierung und Zukäufen? Wird das Unternehmen produktiver? Und trägt das Geschäftsmodell auch im Zeitalter künstlicher Intelligenz? Als Beispiele nennt er DBAG-Beteiligungen wie den Softwaredienstleister freiheit.com, dessen bereinigtes Ebitda von 2022 bis 2025 organisch um rund 18 Prozent pro Jahr wuchs, und den Embedded-Computing-Spezialisten congatec."
+   ],
+   "quellen": [
+    [
+     "Börsen-Zeitung",
+     "https://www.boersen-zeitung.de/banken-finanzen/der-exit-stau-ist-ein-qualitaetstest"
+    ]
+   ],
+   "berichterstattung": [
+    "boersen-zeitung.de"
+   ]
+  },
+  {
+   "id": "verm-05",
+   "rubrik": "vermoegen",
+   "tags": [
+    "Private Equity",
+    "Familienunternehmen",
+    "Deutschland"
+   ],
+   "kicker": "Beteiligungen · Exits",
+   "titel": "Nach rund 18 Monaten zurück in Familienhand: Die Eigentümer der Kaiser-Gruppe kaufen den Armaturenhersteller Schell von Paragon",
+   "deck": "Der Olper Weltmarktführer für Eckventile bleibt eigenständig – ein Beispiel dafür, dass Unternehmerfamilien als Käufer von Finanzinvestoren auftreten.",
+   "text": [
+    "Der Münchner Finanzinvestor Paragon Partners hat den Sanitärarmaturen-Hersteller Schell aus Olpe an die Gesellschafter der familiengeführten Kaiser-Gruppe verkauft. Der Verkauf ist bereits vollzogen, wie Dealroom berichtet; Angaben zum Preis machten die Beteiligten nicht. Paragon hatte Schell erst im Frühjahr 2025 im Rahmen einer Nachfolgeregelung von Andrea und Joachim Schell übernommen und trennt sich nach etwa 18 Monaten wieder.",
+    "Schell stellt Armaturen und Wassermanagement-Systeme her, vertreibt sie über den Fachgroßhandel in mehr als 80 Ländern und beschäftigt rund 450 Menschen. Bei Eckventilen ist das Unternehmen Weltmarktführer. Die Kaiser-Gruppe wurde 1904 in Schalksmühle gegründet, stellt Systeme für die Elektroinstallation her und hat mehr als 600 Beschäftigte in Europa. Geführt wird sie in dritter Generation von Burkard Kaiser. Beide Firmen stammen aus dem Sauerland.",
+    "Schell soll eigenständig bleiben: Marke, Produktionsstandort in Olpe und die Geschäftsführung mit Andrea Bußmann und Andreas Ueberschär bleiben erhalten, eine Verschmelzung mit Kaiser ist nicht geplant. Man komme nicht, um etwas umzubauen, sagte Burkard Kaiser.",
+    "Der Fall passt zu einer Beobachtung der vergangenen Monate: Vermögende Unternehmerfamilien kaufen zunehmend direkt Firmen, statt ihr Geld über Private-Equity-Fonds anzulegen – und treten dabei auch als Abnehmer für Beteiligungen von Finanzinvestoren auf."
+   ],
+   "quellen": [
+    [
+     "Dealroom",
+     "https://dealroom.co/news/179187-kaiser-group-s-family-owners-buy-fittings-maker-schell-from-paragon/"
+    ]
+   ],
+   "berichterstattung": [
+    "dealroom.co"
+   ]
+  },
+  {
+   "id": "koepfe-01",
+   "rubrik": "koepfe",
+   "tags": [
+    "Köpfe",
+    "Kultur",
+    "Musik"
+   ],
+   "kicker": "Köpfe · Musik",
+   "titel": "Frankie Valli: Die Falsettstimme der Four Seasons ist mit 92 Jahren gestorben",
+   "deck": "Mit „Big Girls Don’t Cry“ und „December ’63 (Oh What a Night)“ prägte der Sänger aus Newark die Sechzigerjahre – und sang später den Titelsong zu „Grease“.",
+   "text": [
+    "Frankie Valli, der Leadsänger der Four Seasons, ist tot. Er starb im Alter von 92 Jahren am Sonntag in seinem Zuhause, im Kreis seiner Familie und engster Freunde. Das berichteten US-Medien unter Berufung auf eine Erklärung der Familie und der Four-Seasons-Organisation, wie das ZDF am Montag unter Berufung auf die dpa meldete.",
+    "Valli stammte aus Newark im US-Bundesstaat New Jersey, unweit von New York. Bekannt wurde er durch sein unverwechselbares Falsett, mit dem er sehr hohe Töne erreichte. Mit den Four Seasons, zu denen in den Sechzigerjahren unter anderem Tommy DeVito, Bob Gaudio und Nick Massi gehörten, landete er Hits wie „Big Girls Don’t Cry“ und „December ’63 (Oh What a Night)“. Die Band galt manchen als Gegenstück der Ostküste zu den Beach Boys aus Kalifornien.",
+    "Später startete Valli eine Solokarriere und sang unter anderem den Titelsong des Musicalfilms „Grease“. Auf der Bühne stand er bis ins hohe Alter. In der Erklärung der Familie heißt es, seine Stimme sei für Generationen Teil des Soundtracks ihres Lebens gewesen; er sei Familienmensch, treuer Freund und Mentor gewesen. „Es wird nie wieder einen Frankie Valli geben.“"
+   ],
+   "quellen": [
+    [
+     "ZDFheute (dpa)",
+     "https://www.zdfheute.de/panorama/prominente/frankie-valli-four-seasons-tot-100.html"
+    ]
+   ],
+   "berichterstattung": [
+    "zdfheute.de"
+   ]
+  },
+  {
+   "id": "koepfe-02",
+   "rubrik": "koepfe",
+   "tags": [
+    "Köpfe",
+    "Sport",
+    "Fußball"
+   ],
+   "kicker": "Köpfe · Fußball",
+   "titel": "Thomas Müller: Titel Nummer 36 – der Weltmeister gewinnt mit Vancouver den MLS Cup und zeigt sich mit neuer Begleitung",
+   "deck": "Nach dem 1:0 gegen New England ist der 37-Jährige „ein bisschen überwältigt“ – und an seiner Seite feiert die Französin Eve Rose Bitbol.",
+   "text": [
+    "Thomas Müller hat mit den Vancouver Whitecaps den MLS Cup gewonnen, den ersten Meistertitel der Klubgeschichte in der nordamerikanischen Profiliga. Im Finale im heimischen BC Place besiegte Vancouver am Freitag (Ortszeit) New England Revolution mit 1:0. Den Siegtreffer erzielte der eingewechselte Verteidiger Mathías Laborda nach rund einer Stunde, 54.620 Zuschauer bedeuteten einen Vereinsrekord in der MLS-Ära. Müller selbst scheiterte in der ersten Halbzeit an Torwart Matt Turner. Ein Jahr zuvor hatten die Whitecaps das Finale noch mit 1:3 gegen Inter Miami und Lionel Messi verloren.",
+    "Für den 37-Jährigen ist es nach Zählung der Liga der 36. Titel seiner Karriere. MLS Cup und Weltmeistertitel haben neben ihm nur Messi, Sergio Busquets und Rodrigo De Paul gewonnen. Er sei „ein bisschen überwältigt“ von seinen Gefühlen gewesen, sagte Müller der Liga, damit habe er selbst nicht gerechnet. Die Entwicklung der jungen Spieler zu beobachten, sei fast ein väterliches Gefühl.",
+    "Aufsehen erregte auch, wer mit ihm feierte: Müller kam Hand in Hand mit der Französin Eve Rose Bitbol ins Stadion, nach dem Abpfiff stand sie an seiner Seite auf dem Rasen. Offiziell bestätigt hat Müller eine neue Beziehung nicht; Anfang Dezember hatte er allerdings eine Instagram-Story mit Herz-Gesten der beiden geteilt. Die Trennung von seiner Frau Lisa, mit der er seit 2009 verheiratet war, war im Juni bekannt geworden."
+   ],
+   "quellen": [
+    [
+     "WEB.DE",
+     "https://web.de/magazine/unterhaltung/stars/thomas-mueller-feiert-eve-rose-bitbol-43069984"
+    ],
+    [
+     "t-online",
+     "https://www.t-online.de/unterhaltung/stars/id_101585278/thomas-mueller-haelt-in-vancouver-haendchen-mit-neuer-freundin.html"
+    ]
+   ],
+   "berichterstattung": [
+    "web.de",
+    "t-online.de"
+   ]
+  },
+  {
+   "id": "koepfe-03",
+   "rubrik": "koepfe",
+   "tags": [
+    "Köpfe",
+    "Sport",
+    "Fernsehen",
+    "Großbritannien"
+   ],
+   "kicker": "Köpfe · Fernsehen",
+   "titel": "Tabby Stoecker: Erst Olympiagold im Skeleton, jetzt die Glitzerkugel – die Britin gewinnt „Strictly Come Dancing“",
+   "deck": "Im Finale der BBC-Tanzshow liegen alle drei Paare mit 118 von 120 Punkten gleichauf, das Publikum entscheidet für die Olympiasiegerin.",
+   "text": [
+    "Die Skeleton-Olympiasiegerin Tabby Stoecker hat die diesjährige Ausgabe von „Strictly Come Dancing“ gewonnen, dem britischen Vorbild von „Let’s Dance“. Mit ihrem Profipartner Mark Karmalita setzte sie sich am Samstagabend im Finale der BBC-Show gegen die australische Sängerin Delta Goodrem und den Social-Media-Star John Nellis durch. Alle drei Paare kamen in der Jurywertung auf 118 von 120 möglichen Punkten, den Ausschlag gab die Abstimmung der Zuschauer.",
+    "Stoecker und Karmalita holten mit einem Charleston ihre erste Höchstwertung von 40 Punkten in der Staffel, für den Showdance zu Lordes „Green Light“ und einen Argentinischen Tango zu Ariana Grandes „Hate That I Made You Love Me“ gab es je 39 Punkte. Jurorin Shirley Ballas sagte, bei dem Tango hätten sich ihr die Härchen auf den Armen aufgestellt; Motsi Mabuse befand: „Du bist das, worum es bei Strictly geht.“",
+    "Stoecker war bei der Verkündung den Tränen nahe und sprach von einem Jahr, von dem sie nicht einmal hätte träumen können. Bei den Winterspielen in Mailand und Cortina hatten sie und Matt Weston sich als jüngste britische Olympiasieger im Skeleton in die Geschichtsbücher eingetragen. Es war zugleich die erste Staffel mit dem neuen Moderationstrio Emma Willis, Josh Widdicombe und Johannes Radebe, das Tess Daly und Claudia Winkleman abgelöst hatte."
+   ],
+   "quellen": [
+    [
+     "Irish Examiner (PA)",
+     "https://www.irishexaminer.com/lifestyle/artsandculture/arid-41952586.html"
+    ],
+    [
+     "PinkNews",
+     "https://www.thepinknews.com/2026/12/19/tabby-stoecker-strictly-2026/"
+    ]
+   ],
+   "berichterstattung": [
+    "irishexaminer.com",
+    "thepinknews.com",
+    "irishnews.com",
+    "t-online.de"
+   ]
+  },
+  {
+   "id": "koepfe-04",
+   "rubrik": "koepfe",
+   "tags": [
+    "Köpfe",
+    "Kultur",
+    "USA",
+    "Politik"
+   ],
+   "kicker": "Köpfe · Film",
+   "titel": "Lily Collins: Der „Emily in Paris“-Star sagt laut „Vanity Fair“ einen Auftritt in Washington ab – weil JD Vance kommen sollte",
+   "deck": "Statt eines Podiums mit der Hauptdarstellerin gab es in der französischen Botschafterresidenz eine Rede des Vizepräsidenten über seine Lieblingsserie.",
+   "text": [
+    "Die Schauspielerin Lily Collins hat einem Bericht des Magazins „Vanity Fair“ zufolge kurzfristig ihre Teilnahme an einem Empfang in Washington abgesagt, weil US-Vizepräsident JD Vance dort erscheinen wollte. Der Abend fand in der vergangenen Woche in der Residenz des französischen Botschafters Aurélien Lechevallier statt; Collins sollte an einer Gesprächsrunde über die Netflix-Serie „Emily in Paris“ teilnehmen, in der sie die Hauptrolle spielt.",
+    "Vance war laut dem Bericht ursprünglich nicht eingeladen, sein Team habe bei der Botschaft angefragt, ob er sprechen dürfe. Als Collins davon erfuhr, sagte sie ab, das Podium entfiel. Vance sprach stattdessen rund 15 Minuten über seine Begeisterung für die Serie und für Paris. Eine Person aus Vances Umfeld widersprach gegenüber „The Daily Beast“: Der Vizepräsident habe sich nicht selbst eingeladen, die Einladung sei von der Botschaft gekommen. Die Botschaft bestätigte diese Darstellung inzwischen. Collins’ Management ließ eine Anfrage von „Vanity Fair“ unbeantwortet, von der Schauspielerin selbst gibt es keine Stellungnahme.",
+    "Vance hat sich wiederholt als Fan der Serie geoutet. 2024 nannte er sie im Podcast von Joe Rogan ein Meisterwerk, im September bezeichnete er sie in einem Tiktok-Video als „Shakespeare unserer Zeit“. Die sechste und letzte Staffel erscheint am 24. Dezember bei Netflix."
+   ],
+   "quellen": [
+    [
+     "WEB.DE",
+     "https://web.de/magazine/unterhaltung/stars/lily-collins-jd-vance-event-abgesagt-43068770"
+    ],
+    [
+     "t-online",
+     "https://www.t-online.de/unterhaltung/stars/id_101585152/wegen-vance-netflix-star-lily-collins-fehlt-bei-event-.html"
+    ]
+   ],
+   "berichterstattung": [
+    "web.de",
+    "t-online.de"
+   ]
+  },
+  {
+   "id": "koepfe-05",
+   "rubrik": "koepfe",
+   "tags": [
+    "Köpfe",
+    "Prominente",
+    "Film"
+   ],
+   "kicker": "Köpfe · Film",
+   "titel": "Uwe Ochsenknecht: Nach 17 Jahren gehen der Schauspieler und seine Frau Kiki Viebrock getrennte Wege",
+   "deck": "Der 70-Jährige macht das Liebes-Aus auf Instagram öffentlich – Gründe nennt er nicht, die Kommentarfunktion bleibt gesperrt.",
+   "text": [
+    "Uwe Ochsenknecht und seine Frau Kirsten „Kiki“ Viebrock haben sich getrennt. Der 70 Jahre alte Schauspieler machte das Ende der Beziehung am Wochenende auf Instagram öffentlich. Nach vielen gemeinsamen Jahren gingen er und seine Frau künftig getrennte Wege, schrieb er. Er bedankte sich für die gemeinsame Zeit und bat um Verständnis, dass alles Weitere privat bleibe. Wann sich das Paar getrennt hat und warum, ließ er offen; Kommentare unter dem Beitrag deaktivierte er.",
+    "Die beiden waren rund 17 Jahre ein Paar, davon neun Jahre verheiratet. Kennengelernt hatten sie sich 2009 auf Mallorca, im Juli 2017 heirateten sie standesamtlich im südhessischen Zwingenberg.",
+    "Für Ochsenknecht ist es die zweite Ehe, die zu Ende geht. Von 1993 an war er mit Natascha Ochsenknecht verheiratet, 2012 trennte sich das Paar. Aus der Ehe stammen drei inzwischen erwachsene Kinder, die selbst in der Öffentlichkeit stehen."
+   ],
+   "quellen": [
+    [
+     "WEB.DE",
+     "https://web.de/magazine/unterhaltung/stars/uwe-ochsenknecht-43070002"
+    ],
+    [
+     "t-online",
+     "https://www.t-online.de/unterhaltung/stars/id_101585406/uwe-ochsenknecht-liebes-aus-nach-17-jahren-mit-zuversicht-nach-vorne-.html"
+    ]
+   ],
+   "berichterstattung": [
+    "web.de",
+    "t-online.de"
+   ]
+  },
+  {
+   "id": "gut-01",
+   "rubrik": "gut",
+   "tags": [
+    "Gute Nachricht",
+    "Medizin"
+   ],
+   "kicker": "Gute Nachrichten · Medizin",
+   "titel": "Erstmals ein gezieltes Mittel: Die US-Arzneimittelbehörde lässt Ianalumab gegen schweres Sjögren-Syndrom zu",
+   "deck": "Für Menschen mit der zweithäufigsten rheumatischen Autoimmunerkrankung gab es bisher kein Medikament, das gezielt in den Krankheitsprozess eingreift.",
+   "text": [
+    "Die US-Arzneimittelbehörde FDA hat das Medikament Khondaya (Wirkstoff Ianalumab) des Schweizer Pharmakonzerns Novartis für Erwachsene mit schwerem Sjögren-Syndrom zugelassen. Die Zulassung wurde am 15. Dezember bekannt. Es ist die erste gezielte Therapie für diese Patientengruppe in den USA. Die Krankheit, bei der das Immunsystem vor allem Tränen- und Speicheldrüsen angreift, gilt als zweithäufigste rheumatische Autoimmunerkrankung. In den USA sind mehr als 500.000 Menschen diagnostiziert, bis zu ein Viertel von ihnen hat nach Schätzungen eine schwere Form.",
+    "Ianalumab ist ein vollständig menschlicher Antikörper, der B-Zellen abbaut und zugleich den BAFF-Rezeptor blockiert, über den diese Immunzellen am Leben gehalten werden. Er wird einmal im Monat unter die Haut gespritzt. Grundlage der Zulassung sind die beiden Phase-3-Studien Neptunus-1 und Neptunus-2 mit zusammen fast 800 Teilnehmern. In beiden sank die Krankheitsaktivität mit der monatlichen Dosis stärker als unter Placebo.",
+    "„Zum ersten Mal haben bestimmte Menschen mit Sjögren eine von der FDA zugelassene krankheitsmodifizierende Therapie“, sagte Janet Church, Chefin der amerikanischen Sjögren-Stiftung. Fachmedien weisen allerdings darauf hin, dass der Effekt im Mittel moderat ausfiel und die FDA die Zulassung auf schwere Fälle begrenzt hat. Vor der ersten Spritze sind unter anderem ein Hepatitis-B-Test und eine Vorbehandlung nötig.",
+    "Zulassungsanträge liegen auch in Europa, China und Japan vor. Weitere Studien prüfen den Wirkstoff bei Lupus, Immunthrombozytopenie und systemischer Sklerose."
+   ],
+   "quellen": [
+    [
+     "AJMC",
+     "https://ajmc.com/view/fda-approves-ianalumab-first-treatment-for-severe-sj-gren-disease"
+    ],
+    [
+     "Fierce Pharma",
+     "https://www.fiercepharma.com/pharma/novartis-wins-first-fda-approval-sjogrens-khondaya-catch"
+    ],
+    [
+     "Healio",
+     "https://www.healio.com/news/rheumatology/20261215/fda-approves-ianalumab-as-first-targeted-therapy-for-sjgrens-disease"
+    ]
+   ],
+   "berichterstattung": [
+    "ajmc.com",
+    "fiercepharma.com",
+    "healio.com",
+    "pharmexec.com",
+    "biopharminternational.com",
+    "neurologylive.com",
+    "beckershospitalreview.com",
+    "glance.eyesoneyecare.com",
+    "pharmaphorum.com",
+    "sec.gov"
+   ]
+  },
+  {
+   "id": "gut-02",
+   "rubrik": "gut",
+   "tags": [
+    "Gute Nachricht",
+    "Hilfsbereitschaft",
+    "Deutschland"
+   ],
+   "kicker": "Gute Nachrichten · Hilfsbereitschaft",
+   "titel": "Gut 16 Millionen Euro, so viel wie nie: Das WDR 2 Weihnachtswunder in Mönchengladbach finanziert 48 Hilfsprojekte gegen den Hunger",
+   "deck": "Nach mehr als 100 Stunden Liveprogramm aus dem Glashaus gehen die Spenden an Projekte in mindestens 32 Ländern – und an die Tafeln in Nordrhein-Westfalen.",
+   "text": [
+    "Die Spendenaktion „WDR 2 Weihnachtswunder“ hat in diesem Jahr einen Rekord erzielt. Beim Finale auf dem Europaplatz in Mönchengladbach wurde eine Summe von gut 16 Millionen Euro verkündet, wie das Hilfsbündnis Aktion Deutschland Hilft mitteilte. Im vergangenen Jahr hatte das Finale in Essen rund 15,6 Millionen Euro gemeldet.",
+    "Seit dem 12. Dezember hatten die Moderatoren Sabine Heinrich, Steffi Neu, Jan Malte Andresen und Thomas Bug mehr als 100 Stunden lang live aus einem gläsernen Studio gesendet. Zum Abschluss kamen unter anderen Sarah Engels, Alle Farben und Spieler von Borussia Mönchengladbach vorbei. Mönchengladbach war nach Angaben der Veranstalter die fünfte Gastgeberstadt seit dem Start der Aktion 2022.",
+    "Mit dem Geld setzen die Bündnisorganisationen von Aktion Deutschland Hilft 48 Projekte gegen Hunger in mindestens 32 Ländern um, 23 davon in Afrika; genannt werden unter anderem Sudan, Libanon und Bangladesch. Ein Teil fließt an die Tafeln in Nordrhein-Westfalen, die rund 400.000 Menschen unterstützen. Das Spendenkonto bleibt bis zum 31. Januar geöffnet, die Summe kann also noch wachsen – im Vorjahr stieg sie bis zur Schlussabrechnung auf rund 18,6 Millionen Euro."
+   ],
+   "quellen": [
+    [
+     "Aktion Deutschland Hilft (Presseportal)",
+     "https://presseportal.de/pm/50116/6412647"
+    ],
+    [
+     "MS Aktuell",
+     "https://ms-aktuell.de/welt/weihnachtswunder-finale-16-12-2026/"
+    ]
+   ],
+   "berichterstattung": [
+    "presseportal.de",
+    "ms-aktuell.de",
+    "aktion-deutschland-hilft.de"
+   ]
+  },
+  {
+   "id": "gut-03",
+   "rubrik": "gut",
+   "tags": [
+    "Gute Nachricht",
+    "Saubere Energie",
+    "Indien"
+   ],
+   "kicker": "Gute Nachrichten · Saubere Energie",
+   "titel": "141 Häuser, 282 Kilowatt: Im indischen Dorf Khaira trägt jedes Dach eine Solaranlage – bezahlen mussten die Bewohner dafür nichts",
+   "deck": "Im Bundesstaat Chhattisgarh gilt das Dorf als Vorbild für das staatliche Programm „PM Surya Ghar“; 90 Frauen wurden als Solar-Technikerinnen ausgebildet.",
+   "text": [
+    "Das Dorf Khaira im Distrikt Rajnandgaon im zentralindischen Bundesstaat Chhattisgarh hat alle seine Dächer mit Solaranlagen ausgestattet. Wie das Portal Indian Masterminds berichtet, erhielten alle 141 Haushalte mit zusammen 889 Bewohnern eine Anlage mit je 2 Kilowatt Leistung, insgesamt 282 Kilowatt. Eingeschlossen sind alle 93 Häuser, die über das staatliche Wohnungsbauprogramm für Arme auf dem Land entstanden sind.",
+    "Das Projekt läuft im Rahmen des nationalen Programms „PM Surya Ghar: Muft Bijli Yojana“, das Haushalten kostenlosen Strom vom eigenen Dach verschaffen soll. Die Installation wurde aus CSR-Mitteln, also Sozialbudgets von Unternehmen, bezahlt, die Familien trugen keine Kosten. Überschüssiger Strom wird ins Netz eingespeist und mit der Stromrechnung verrechnet.",
+    "Zum Projekt gehört auch Ausbildung: 90 Frauen aus der Region wurden im Sommer als sogenannte „Surya Sakhis“, Solar-Helferinnen, geschult und sollen Anlagen warten. Distriktverwalter Jitender Yadav nannte Khaira den Ausgangspunkt für weitere Orte; zwölf Dörfer stehen nach seinen Angaben kurz davor, ebenfalls alle Dächer zu belegen. Dass Khaira das erste vollständig solar versorgte Dorf des Programms ist, stellt der Bericht so dar, eine unabhängige Bestätigung dafür liegt nicht vor."
+   ],
+   "quellen": [
+    [
+     "Indian Masterminds",
+     "https://indianmasterminds.com/news/khaira-village-100-percent-rooftop-solar-coverage-chhattisgarh-256590/"
+    ]
+   ],
+   "berichterstattung": [
+    "indianmasterminds.com"
+   ]
+  },
+  {
+   "id": "gut-04",
+   "rubrik": "gut",
+   "tags": [
+    "Gute Nachricht",
+    "Energie"
+   ],
+   "kicker": "Gute Nachrichten · Energie",
+   "titel": "403 Megawatt aus Wind und Sonne: Peru nimmt in der Wüste von Marcona seinen ersten großen Hybrid-Energiepark in Betrieb",
+   "deck": "Zu den beiden Windparks des Wayra-Komplexes kommt ein Solarkraftwerk mit mehr als 130.000 Modulen – genug Strom für rund 230.000 Haushalte.",
+   "text": [
+    "Peru hat seinen ersten großen Energiepark eröffnet, der Wind- und Sonnenstrom an einem Standort verbindet. Im Bezirk Marcona in der Küstenregion Ica wurde Ende November das Solarkraftwerk Wayra Solar eingeweiht. Es ergänzt die schon laufenden Windparks Wayra I und Wayra Extension. Zusammen kommt der Wayra-Komplex nach Angaben der staatlichen Nachrichtenagentur Andina auf eine Leistung von 403,52 Megawatt, davon 94,22 Megawatt aus der Sonne.",
+    "Für das Solarkraftwerk wurden auf 260 Hektar mehr als 130.000 beidseitig aktive Module aufgestellt, die Investition lag bei 71,8 Millionen Dollar. Die Anlage soll rund 256 Gigawattstunden im Jahr liefern, so viel, wie etwa 230.000 peruanische Haushalte verbrauchen, und jährlich mehr als 44.000 Tonnen CO₂ vermeiden. Seit August wird sie schrittweise ans Netz gebracht, der kommerzielle Betrieb ist für Dezember geplant. Beim Bau waren bis zu 450 Menschen im Monat beschäftigt, viele aus der Gegend. Später soll ein Batteriespeicher mit 40 Megawatt dazukommen.",
+    "Die Kombination hat einen praktischen Vorteil: Wind und Sonne liefern zu unterschiedlichen Zeiten, und beide Anlagen teilen sich den Netzanschluss. Peru betreibt inzwischen 22 Solarkraftwerke mit zusammen 1.241 Megawatt. Neue erneuerbare Quellen wie Wind und Sonne decken laut Andina gut zehn Prozent der Stromerzeugung des Landes; in der Planung sind 247 weitere Projekte für erneuerbare Energie und Speicher."
+   ],
+   "quellen": [
+    [
+     "Andina",
+     "https://andina.pe/ingles/inicio.aspx/uc/images/js/img/www.gob.pe/noticia-peru-president-fujimori-inaugurates-first-windsolar-hybrid-energy-complex-1101989.aspx"
+    ],
+    [
+     "pv magazine",
+     "https://www.pv-magazine.com/2026/12/03/peru-inaugurates-94-2-mw-solar-plant-at-403-5-mw-hybrid-complex/"
+    ]
+   ],
+   "berichterstattung": [
+    "andina.pe",
+    "pv-magazine.com"
+   ]
+  },
+  {
+   "id": "gut-05",
+   "rubrik": "gut",
+   "tags": [
+    "Gute Nachricht",
+    "Artenschutz",
+    "USA"
+   ],
+   "kicker": "Gute Nachrichten · Artenschutz",
+   "titel": "58 Kilo, 1,85 Meter: Im ZooTampa kommt zum ersten Mal eine Massai-Giraffe zur Welt – der Bestand der Unterart hat sich in 30 Jahren fast halbiert",
+   "deck": "Für Vater Sekani ist es der erste Nachwuchs; Mutter und Kalb bleiben einige Wochen hinter den Kulissen.",
+   "text": [
+    "Im Zoo von Tampa in Florida ist erstmals eine Massai-Giraffe geboren worden. Das männliche Kalb kam an einem Montagnachmittag zur Welt, wog bei der Geburt rund 58 Kilogramm und war bereits etwa 1,85 Meter groß, wie der Sender Fox 13 unter Berufung auf den Zoo berichtete. Einen Namen hat es noch nicht.",
+    "Die Mutter Lilleeanne ist acht Jahre alt und kam 2020 aus dem Zoo in Phoenix nach Tampa; der 18-jährige Vater Sekani lebt seit 2012 dort, für ihn ist es der erste Nachwuchs. Mit dem Kalb betreut ZooTampa nun fünf Massai-Giraffen. Mutter und Jungtier bleiben zunächst für einige Wochen im Stall, bevor Besucher sie sehen können.",
+    "Die Massai-Giraffe wird von der Weltnaturschutzunion IUCN als stark gefährdet eingestuft; ihr Bestand ist nach Angaben des Zoos in den vergangenen drei Jahrzehnten um fast die Hälfte geschrumpft. Chris Massaro, der zoologische Leiter des Hauses, sprach von einer „wichtigen Geburt für den Artenschutz“."
+   ],
+   "quellen": [
+    [
+     "Fox 13 Tampa Bay",
+     "https://www.fox13news.com/news/meet-zootampas-historic-new-arrival-endangered-giraffe-calf"
+    ]
+   ],
+   "berichterstattung": [
+    "fox13news.com"
+   ]
+  },
+  {
+   "id": "gut-06",
+   "rubrik": "gut",
+   "tags": [
+    "Gute Nachricht",
+    "Rettung",
+    "USA"
+   ],
+   "kicker": "Gute Nachrichten · Rettung",
+   "titel": "Seit Thanksgiving vermisst: Ein Paar auf Geländetour findet in der Wildnis Arizonas einen verirrten Mann – und holt per Textnachricht Hilfe",
+   "deck": "Die Hubschrauberbesatzung des Sheriffs fand die drei in der Dunkelheit an einem Licht; der Mann wurde medizinisch versorgt.",
+   "text": [
+    "Ein Mann, der nach eigenen Worten seit Thanksgiving Ende November in der Wildnis Arizonas umhergeirrt war, ist gerettet worden. Ein Paar, das mit Geländefahrzeugen etwa 16 Kilometer westlich des Ortes Black Canyon City nördlich von Phoenix unterwegs war, stieß auf ihn und alarmierte die Rettungskräfte per Textnachricht an den Notruf 911, wie der Sender WFSB berichtete.",
+    "Eine Hubschrauberbesatzung des Sheriffbüros von Yavapai County suchte das Gelände in der Dunkelheit ab, entdeckte ein Licht, landete und erreichte die drei zu Fuß. Der Mann sei in schlechter Verfassung gewesen und habe geweint, hieß es. Er wurde nach Black Canyon City geflogen und dort von Sanitätern untersucht. Bei der Polizei in Phoenix war er als vermisst gemeldet.",
+    "Das Sheriffbüro dankte dem Paar und den Hubschrauberteams ausdrücklich. Ohne die Aufmerksamkeit der beiden Ausflügler wäre der Mann in dem weitläufigen, kaum besiedelten Gelände womöglich nicht gefunden worden."
+   ],
+   "quellen": [
+    [
+     "WFSB",
+     "https://www.wfsb.com/2026/12/17/tearful-rescue-man-says-he-was-lost-arizona-wilderness-since-thanksgiving/?outputType=amp"
+    ]
+   ],
+   "berichterstattung": [
+    "wfsb.com"
+   ]
+  },
+  {
+   "id": "muc-01",
+   "rubrik": "muenchen",
+   "tags": [
+    "München",
+    "Oper",
+    "Karten",
+    "Opernfestspiele"
+   ],
+   "kicker": "München · Oper · Opernfestspiele",
+   "titel": "Opernfestspiele 2027: Wartenummern ab 13. Januar, Vorverkaufstag an der Kasse am 16. Januar",
+   "deck": "Die Bayerische Staatsoper vollendet im Sommer ihren neuen Ring mit der „Götterdämmerung“; wer günstige Karten will, muss sich schon im Januar kümmern.",
+   "text": [
+    "Die Münchner Opernfestspiele laufen 2027 vom 22. Juni bis 31. Juli, eröffnet am 20. Juni mit einer Festmesse. Den Auftakt machen vom 22. bis 24. Juni drei Abende der Ballettgala „Glanzlichter“ im Prinzregententheater. Höhepunkt ist die Premiere von Wagners „Götterdämmerung“ am 27. Juni im Nationaltheater: Regisseur Tobias Kratzer und Dirigent Vladimir Jurowski schließen damit ihren neuen Münchner „Ring des Nibelungen“ ab, der vom 17. bis 31. Juli in zwei kompletten Zyklen zu sehen ist. Am 16. Juli folgt im Prinzregententheater Brittens „Death in Venice“ in der Regie von Vasily Barkhatov, dirigiert von Edward Gardner.",
+    "Dazu kommen Repertoirevorstellungen von „Carmen“, „Macbeth“, „Madama Butterfly“, „Rigoletto“ und „Pique Dame“ sowie Liederabende, unter anderem mit Christian Gerhaher, Lisette Oropesa, Konstantin Krimmel, Anna Netrebko und Diana Damrau mit Jonas Kaufmann.",
+    "Der Kartenverkauf folgt dem üblichen Stufenplan. Ab Mittwoch, 13. Januar 2027, 9.30 Uhr, vergibt die Staatsoper telefonisch, online oder an der Kasse Wartenummern, eine pro Kunde; die Kundennummer sollte bereitliegen. Am Samstag, 16. Januar, ist der traditionelle Vorverkaufstag – ausschließlich an der Tageskasse am Marstallplatz 5 und nur für die günstigeren Kategorien V bis VIII der Vorstellungen im Nationaltheater. Schriftliche Bestellungen über das Online-Formular bearbeitet das Haus ab Montag, 1. Februar; alle sollen bis Mitte März erledigt sein. Der freie Verkauf online, telefonisch und an der Kasse beginnt am Donnerstag, 25. März. Preise nennen die Ankündigungen nicht.",
+    "Wer keine Karte bekommt: Bei „Oper für alle“ wird „Das Rheingold“ am 17. Juli um 20 Uhr laut Planung kostenlos auf den Max-Joseph-Platz übertragen und zugleich auf STAATSOPER.TV gestreamt."
+   ],
+   "karten": {
+    "vorverkauf": "Wartenummern ab Mi, 13.1.2027, 9.30 Uhr · Vorverkaufstag Sa, 16.1.2027 (Kasse, Kat. V–VIII) · schriftlich ab 1.2. · frei ab Do, 25.3.2027",
+    "termin": "22.6.–31.7.2027; Premiere „Götterdämmerung“ So, 27.6.2027",
+    "ort": "Nationaltheater, Prinzregententheater u. a.",
+    "stelle": "Bayerische Staatsoper (Tageskasse Marstallplatz 5, online, Telefon)",
+    "link": "https://www.staatsoper.de/en/munich-opera-festival-2027"
+   },
+   "quellen": [
+    [
+     "Bayerische Staatsoper",
+     "https://www.staatsoper.de/en/munich-opera-festival-2027"
+    ],
+    [
+     "muc-blog",
+     "https://muc-blog.com/muenchner-opernfestspiele-2027/"
+    ]
+   ],
+   "berichterstattung": [
+    "staatsoper.de",
+    "muc-blog.com",
+    "klassik-begeistert.de",
+    "muenchen.travel",
+    "munich.travel"
+   ]
+  },
+  {
+   "id": "muc-02",
+   "rubrik": "muenchen",
+   "tags": [
+    "München",
+    "Zirkus",
+    "Karten",
+    "Circus Krone"
+   ],
+   "kicker": "München · Kultur · Zirkus",
+   "titel": "Circus Krone startet am ersten Weihnachtstag in die Winterspielzeit – Karten ab 22 Euro",
+   "deck": "Die traditionelle Weihnachtspremiere ist am 25. Dezember; bis 4. April 2027 stehen 161 Vorstellungen im Krone-Bau an der Marsstraße auf dem Plan.",
+   "text": [
+    "Der Circus Krone eröffnet am Freitag, 25. Dezember, mit der traditionellen Weihnachtspremiere seine Winterspielzeit im Krone-Bau an der Marsstraße 43. Gespielt wird bis 4. April 2027, laut München Ticket an 161 Terminen. Angekündigt sind Artistik, Tierlehrer und Clowns; eine Besetzung mit Namen hat der Zirkus noch nicht veröffentlicht. Eine Vorstellung dauert etwa zweieinhalb Stunden einschließlich 20 Minuten Pause, Einlass ist rund eine Stunde vor Beginn.",
+    "Über die Feiertage gibt es täglich zwei bis drei Vorstellungen: am 25. Dezember um 14.30 und 18.30 Uhr, am 26. und 27. Dezember zusätzlich um 10.30 Uhr, vom 28. bis 31. Dezember jeweils um 15 und 19.30 Uhr, an Neujahr um 14.30 und 18.30 Uhr. Am 2. und 3. Januar stehen wieder drei Vorstellungen am Tag an.",
+    "Für die Premiere am 25. Dezember um 14.30 Uhr nennt der muc-blog folgende Preise: Logen 64 Euro, Ringplatz 54 Euro, Parkett und Balkon je 42 Euro, Seitenrang 29 Euro, der unnummerierte 1. Platz 22 Euro. Ermäßigt sind Kinder von 3 bis 11 Jahren, Rentner und Menschen mit Behinderung; Kinder unter drei Jahren haben freien Eintritt, aber keinen eigenen Platz.",
+    "Karten gibt es online über München Ticket; Rollstuhlplätze – der Saal hat vier – vermittelt nur München Ticket Barrierefrei unter 089/54 81 81 82. Die Tages- und Abendkasse öffnet jeweils eineinhalb Stunden vor Beginn. Am Einlass muss der QR-Code des Tickets vorgezeigt werden. Taschen über DIN A4 und Hunde sind nicht erlaubt, Parken auf dem Gelände kostet 4 Euro."
+   ],
+   "karten": {
+    "vorverkauf": "läuft",
+    "termin": "Premiere Fr, 25.12.2026, 14.30 Uhr; Spielzeit bis So, 4.4.2027",
+    "ort": "Circus Krone-Bau, Marsstraße 43",
+    "preise": "22–64 € (Premiere), Ermäßigung für Kinder 3–11, Rentner, Menschen mit Behinderung",
+    "stelle": "München Ticket, Tageskasse",
+    "link": "https://www.muenchenticket.de/event/circus-krone-winterprogramm-2026-27-39357/"
+   },
+   "quellen": [
+    [
+     "Circus Krone",
+     "https://www.circus-krone.com/winterspielzeit-muenchen/"
+    ],
+    [
+     "München Ticket",
+     "https://www.muenchenticket.de/event/circus-krone-winterprogramm-2026-27-39357/"
+    ],
+    [
+     "muc-blog",
+     "https://muc-blog.com/circus-krone-winterprogramm/"
+    ]
+   ],
+   "berichterstattung": [
+    "circus-krone.com",
+    "muenchenticket.de",
+    "muc-blog.com",
+    "in-muenchen.de",
+    "weihnachtszirkusse.de"
+   ]
+  },
+  {
+   "id": "muc-03",
+   "rubrik": "muenchen",
+   "tags": [
+    "München",
+    "Feste",
+    "Karten",
+    "Tollwood"
+   ],
+   "kicker": "München · Feste · Silvester",
+   "titel": "Tollwood-Silvesterparty: Fünf Bühnen, Mitternachtswalzer statt Feuerwerk – Karten für 38,50 Euro",
+   "deck": "Auf der Theresienwiese feiert das Winterfestival am 31. Dezember ab 19 Uhr mit Jamaram, Falschgeld und Club Harry Klein ins Jahr 2027.",
+   "text": [
+    "Nach dem letzten Markttag am 23. Dezember öffnet das Tollwood-Winterfestival auf der Theresienwiese noch einmal für die große Silvesterparty „Hallo 2027!“. Einlass und Beginn sind am Donnerstag, 31. Dezember, um 19 Uhr, Live-Musik gibt es ab 19.30 Uhr, ein festes Ende nicht. Das Gelände ist teilweise bestuhlt.",
+    "Gefeiert wird in mehreren Bereichen. Im Bazar spielen Ezé, Botticelli Baby, um 22 Uhr Jamaram meets Jahcoustix und nach Mitternacht um 0.20 Uhr Falschgeld, dazwischen legt DJ Pascha auf. Im Grand Chapiteau übernimmt der Club Harry Klein mit DJ Karotte, der Band Fliegende Haie und zwei Lipsync-Battles. Im Hexenkessel stehen DJ Dirk Wagner und The Jokers Band auf dem Programm, dazu kommen die Food-Plaza und Stelzentheater im Außengelände. Um Mitternacht gibt es einen gemeinsamen Walzer; Feuerwerk ist auf dem Gelände verboten.",
+    "Karten kosten 38,50 Euro, ermäßigt 33 Euro, das Sozialticket 18 Euro, jeweils inklusive Gebühren; ein freiwilliger Klimabeitrag kann dazukommen. Das Ticket gilt zugleich als MVV-Fahrkarte. Verkauft wird im Tollwood-Webshop und bei München Ticket, auch Eventim führt die Party; Restkarten gibt es am Abend selbst online, an der Festivalkasse und an der Vorverkaufsstelle im Gasteig HP8. Ob die Party ausverkauft ist, meldet Tollwood über Homepage und soziale Medien.",
+    "Zutritt ist ab 18 Jahren; Jüngere ab sechs Jahren nur mit Eltern oder einer erziehungsbeauftragten Person, Kinder unter sechs gar nicht. Es gibt Taschenkontrollen, Glas, Dosen und Behälter über 0,5 Liter sind verboten, Hunde ebenfalls. Tollwood empfiehlt die Anreise mit U4/U5 bis Theresienwiese oder U3/U6 bis Goetheplatz."
+   ],
+   "karten": {
+    "vorverkauf": "läuft; Restkarten am 31.12. online und an der Festivalkasse",
+    "termin": "Do, 31.12.2026, ab 19 Uhr, open end",
+    "ort": "Tollwood-Winterfestival, Theresienwiese",
+    "preise": "38,50 €, ermäßigt 33 €, Sozialticket 18 € (inkl. MVV)",
+    "stelle": "Tollwood-Webshop, München Ticket, Eventim",
+    "link": "https://www.tollwood.de/veranstaltungen/2026/tollwood-silvesterparty-2026/"
+   },
+   "quellen": [
+    [
+     "Tollwood",
+     "https://www.tollwood.de/veranstaltungen/2026/tollwood-silvesterparty-2026/"
+    ],
+    [
+     "muc-blog",
+     "https://muc-blog.com/tollwood-silvesterparty-2026/"
+    ]
+   ],
+   "berichterstattung": [
+    "tollwood.de",
+    "muc-blog.com",
+    "muenchen.de",
+    "in-muenchen.de",
+    "eventim.de",
+    "aktuell.ganz-muenchen.de",
+    "1000thingsmagazine.com",
+    "munich.travel"
+   ]
+  },
+  {
+   "id": "muc-04",
+   "rubrik": "muenchen",
+   "tags": [
+    "München",
+    "FC Bayern",
+    "Karten",
+    "SAP Garden"
+   ],
+   "kicker": "München · Sport · FC Bayern",
+   "titel": "Ribéry und Robben kommen zurück: Legends Cup am 14. März im SAP Garden – Karten ab 29 Euro",
+   "deck": "Zur dritten Auflage des Hallenturniers treten die Bayern-Legenden gegen Dortmund, Stuttgart, Bremen, den HSV und Schalke an.",
+   "text": [
+    "Der FC Bayern richtet am Sonntag, 14. März 2027, zum dritten Mal den Legends Cup aus. Im SAP Garden im Olympiapark spielen die FC Bayern Legends gegen Traditionsmannschaften von Borussia Dortmund, VfB Stuttgart, Werder Bremen, Hamburger SV und FC Schalke 04. Für die Bayern sind unter anderem Franck Ribéry, Arjen Robben und Javi Martínez angekündigt. Einlass ist um 13.30 Uhr, Anstoß um 15 Uhr.",
+    "Gespielt wird auf einem kleinen Kunstrasenfeld mit LED-Banden, angelehnt an die Hallenturniere früherer Jahrzehnte. Eine Partie dauert zehn Minuten, ab dem Halbfinale gibt es zwei Halbzeiten zu je sechs Minuten. Bei der Ausgabe im Januar 2026 kamen nach Angaben von t-online rund 11.000 Zuschauer in die ausverkaufte Halle; den Titel holte damals Borussia Dortmund.",
+    "Karten verkauft der FC Bayern seit der Ankündigung am 7. Dezember über seinen Ticketshop (tickets-bb.fcbayern.com). Laut t-online kosten reguläre Sitzplätze je nach Kategorie 29, 49, 65 oder 79 Euro, Rollstuhlplätze 20 Euro. VIP-Plätze auf Level 2 gibt es für 329 Euro, VIP-Courtside für 399 Euro. Auf der Ticket-Statusseite des Vereins ist für das Turnier der direkte Kauf freigeschaltet – anders als bei den Bundesligaspielen, deren Karten über Anfragen verlost werden."
+   ],
+   "karten": {
+    "vorverkauf": "läuft (direkter Kauf, kein Losverfahren)",
+    "termin": "So, 14.3.2027, Einlass 13.30 Uhr, Beginn 15 Uhr",
+    "ort": "SAP Garden",
+    "preise": "29/49/65/79 €; Rollstuhlplatz 20 €; VIP 329–399 €",
+    "stelle": "Ticketshop FC Bayern (tickets-bb.fcbayern.com)",
+    "link": "https://fcbayern.com/de/news/2026/12/fc-bayern-legends-cup-am-14.-maerz-2027"
+   },
+   "quellen": [
+    [
+     "FC Bayern",
+     "https://fcbayern.com/de/news/2026/12/fc-bayern-legends-cup-am-14.-maerz-2027"
+    ],
+    [
+     "t-online München",
+     "https://muenchen.t-online.de/region/muenchen/id_101565370/fc-bayern-ribery-und-robben-kehren-nach-muenchen-zurueck-legends-cup-2027.html"
+    ],
+    [
+     "FC Bayern: Ticketstatus",
+     "https://fcbayern.com/de/tickets/status-ticketing"
+    ]
+   ],
+   "berichterstattung": [
+    "fcbayern.com",
+    "t-online.de",
+    "sapgarden.com",
+    "hsv.de",
+    "yahoo.com"
+   ]
+  },
+  {
+   "id": "muc-05",
+   "rubrik": "muenchen",
+   "tags": [
+    "München",
+    "Show",
+    "Karten",
+    "Olympiahalle"
+   ],
+   "kicker": "München · Show · Olympiahalle",
+   "titel": "Holiday on Ice zeigt „Mirage“ vom 6. bis 10. Januar in der Olympiahalle – mit Lina und Michael Schulte",
+   "deck": "Die neue Eisshow setzt erstmals auf Stuntskating; neun Vorstellungen in München, Karten ab 42 Euro.",
+   "text": [
+    "Holiday on Ice kommt mit seiner neuen Show „Mirage“ vom 6. bis 10. Januar 2027 in die Münchner Olympiahalle. Die Produktion hatte im November in Grefrath Weltpremiere und tourt bis Ende April durch 21 deutsche Städte. Die Handlung spielt in einem exklusiven Inselresort mit Festivalkulisse und erzählt von einem Star, der merkt, dass Freundschaft mehr zählt als das Rampenlicht. 35 Läuferinnen und Läufer aus zwölf Ländern stehen auf dem Eis, erstmals in einer Holiday-on-Ice-Show spielt Stuntskating eine zentrale Rolle, dazu kommt Luftakrobatik.",
+    "Kreativdirektor ist Robin Cousins, die Dramaturgie stammt von Kate Golledge, die Choreografie von Mark Naylor und Yebin Mok. Eine Vorstellung dauert rund zwei Stunden und 15 Minuten einschließlich Pause.",
+    "In München gibt es neun Vorstellungen: am Mittwoch, 6. Januar (Feiertag), um 16 und 19.30 Uhr, am Freitag, 8. Januar, um 16 und 19.30 Uhr, am Samstag, 9. Januar, um 12.30, 16 und 19.30 Uhr sowie am Sonntag, 10. Januar, um 15 Uhr. Zur Münchner Premiere am 6. Januar um 16 Uhr tritt die Schauspielerin und Sängerin Lina als Gaststar auf, am 10. Januar um 15 Uhr der Sänger Michael Schulte in einem Zusatztermin; die Gaststars sind nur bei diesen ausgewählten Shows dabei.",
+    "Karten gibt es laut IN München ab 42 Euro bei Eventim und über die Ticketseite von Holiday on Ice."
+   ],
+   "karten": {
+    "vorverkauf": "läuft",
+    "termin": "Mi, 6.1. bis So, 10.1.2027 (9 Shows); Lina am 6.1., 16 Uhr; Michael Schulte am 10.1., 15 Uhr",
+    "ort": "Olympiahalle",
+    "preise": "ab 42 €",
+    "stelle": "Eventim, holidayonice.com",
+    "link": "https://www.in-muenchen.de/events/holiday-on-ice.html"
+   },
+   "quellen": [
+    [
+     "Holiday on Ice (Presseportal)",
+     "https://www.presseportal.de/pm/40485/6394230"
+    ],
+    [
+     "Holiday on Ice: Gaststars",
+     "https://holidayonice.com/de/holiday-on-ice-gaststars/"
+    ],
+    [
+     "IN München",
+     "https://www.in-muenchen.de/events/holiday-on-ice.html"
+    ]
+   ],
+   "berichterstattung": [
+    "presseportal.de",
+    "holidayonice.com",
+    "in-muenchen.de",
+    "busplaner.de",
+    "kulturfreak.de",
+    "circusdream.ch",
+    "muc-blog.com",
+    "regioactive.de",
+    "rausgegangen.de"
+   ]
+  }
+ ],
+ "vortrag": {
+  "id": "vortrag",
+  "fachgebiet": "Botanik",
+  "tags": [
+   "Vortrag",
+   "Botanik"
+  ],
+  "titel": "Rot wird er nur im Dunkeln: Warum der Weihnachtsstern die Nächte zählt",
+  "einstieg": "Der Weihnachtsstern auf der Fensterbank ist ein kleiner Uhrmacher: Er färbt sich nur, wenn die Nächte lang genug sind – und ein einziger Lichtschalter kann ihm das ganze Fest verderben.",
+  "text": [
+   "Der Weihnachtsstern, botanisch Euphorbia pulcherrima, stammt aus Mexiko und Mittelamerika, wo er als Strauch mehrere Meter hoch wird; schon die Azteken kultivierten ihn. Seinen englischen Namen Poinsettia verdankt er Joel Poinsett, dem US-Gesandten in Mexiko, der sie 1828 beschrieb. Was wir für rote Blütenblätter halten, sind in Wahrheit umgewandelte Laubblätter, sogenannte Hochblätter. Die eigentlichen Blüten sind die unscheinbaren gelbgrünen Knötchen in der Mitte.",
+   "Damit sich die Hochblätter färben, braucht die Pflanze ein Signal aus der Umwelt: kurze Tage und lange Nächte. Der Weihnachtsstern ist eine Kurztagpflanze. Bekommt er nur noch etwa zehn bis zwölf Stunden Licht am Tag, beginnt er Blüten anzulegen; nach einigen Wochen leuchten die Hochblätter rot. In der Natur passiert das ganz von selbst im Herbst – darum blüht er genau zur Weihnachtszeit.",
+   "Erstaunlich ist, was die Pflanze eigentlich misst. Entscheidend ist nicht die Länge des Tages, sondern die Länge der ununterbrochenen Nacht. Ein Lichtsensor im Blatt, das Farbpigment Phytochrom, wechselt bei Licht in eine andere Form und kehrt im Dunkeln langsam zurück. So „zählt“ die Pflanze die dunklen Stunden. Wird die Nacht auch nur kurz durch Licht unterbrochen, beginnt die Uhr von vorn. Deshalb kann schon eine Straßenlaterne vor dem Fenster oder eine Lampe im Wohnzimmer verhindern, dass ein Weihnachtsstern im nächsten Jahr wieder rot wird. Gärtnereien stülpen ihm im Herbst darum abends einen lichtdichten Karton über.",
+   "Diese Lichtsteuerung heißt Photoperiodismus, und sie ist für viele Pflanzen überlebenswichtig: Sie sorgt dafür, dass alle Exemplare einer Art zur gleichen Zeit blühen und sich bestäuben können, und dass Samen reifen, bevor Kälte oder Trockenheit kommen. Neben Kurztagpflanzen wie Weihnachtsstern, Chrysantheme oder Weihnachtskaktus gibt es Langtagpflanzen wie Spinat, die erst im Sommer blühen. Gärtner und Landwirte nutzen das Wissen gezielt, etwa um Blumen pünktlich zum Fest auf den Markt zu bringen. Wie genau das Lichtsignal im Blatt in den Befehl „Jetzt blühen!“ an der Triebspitze übersetzt wird, ist bis heute Gegenstand der Forschung."
+  ],
+  "merksaetze": [
+   "Die roten „Blüten“ des Weihnachtssterns sind gefärbte Hochblätter, die echten Blüten sitzen klein in der Mitte.",
+   "Als Kurztagpflanze blüht er nur, wenn die Nächte lang genug und ununterbrochen dunkel sind.",
+   "Schon kurzes Licht in der Nacht stört die innere Uhr und kann das Rotwerden verhindern."
+  ],
+  "begriffe": [
+   [
+    "Hochblatt (Braktee)",
+    "umgewandeltes Laubblatt nahe dem Blütenstand, oft auffällig gefärbt"
+   ],
+   [
+    "Kurztagpflanze",
+    "Pflanze, die erst blüht, wenn die tägliche Lichtdauer unter einen bestimmten Wert fällt"
+   ],
+   [
+    "Photoperiodismus",
+    "Steuerung von Entwicklung und Blüte durch das Verhältnis von Tag- und Nachtlänge"
+   ],
+   [
+    "Phytochrom",
+    "lichtempfindliches Pigment, mit dem Pflanzen Hell und Dunkel wahrnehmen"
+   ]
+  ],
+  "quellen": [
+   [
+    "Botanischer Garten der Universität Potsdam: Euphorbia pulcherrima",
+    "https://www.uni-potsdam.de/de/botanischer-garten/aktuelles/pflanze-des-monats/archiv/euphorbia-pulcherrima"
+   ],
+   [
+    "Pharmazeutische Zeitung: Weihnachtsstern",
+    "https://www.pharmazeutische-zeitung.de/magazin-01-2003/"
+   ]
+  ]
+ },
+ "feuilleton": [
+  {
+   "id": "feuil-weisheit",
+   "art": "weisheit",
+   "tags": [
+    "Weisheit"
+   ],
+   "kicker": "Weisheit des Tages",
+   "titel": "Grün im Winter",
+   "zitat": "„O Tannenbaum, o Tannenbaum, / Wie treu sind deine Blätter! / Du grünst nicht nur zur Sommerzeit, / Nein, auch im Winter, wenn es schneit.“",
+   "urheber": "Ernst Anschütz, „O Tannenbaum“ (1824)",
+   "text": "Der Leipziger Lehrer Ernst Anschütz machte aus einem älteren Volkslied ein Weihnachtslied, das bis heute gesungen wird. Botanisch hat er recht: Tannen behalten ihre Nadeln über viele Jahre – eine Treue, die zwei Tage vor Heiligabend gut ins Wohnzimmer passt."
+  },
+  {
+   "id": "feuil-witz",
+   "art": "witz",
+   "tags": [
+    "Humor"
+   ],
+   "kicker": "Witz des Tages",
+   "titel": "Der Weihnachtsstern im Fernsehzimmer",
+   "text": "„Herr Gärtner, mein Weihnachtsstern wird einfach nicht rot.“ – „Wo steht er denn?“ – „Neben dem Fernseher. Wir schauen jeden Abend zusammen Krimis bis Mitternacht.“ – „Dann wundert mich nichts. Der braucht Nachtruhe, keinen Tatort.“"
+  },
+  {
+   "id": "feuil-raetsel",
+   "art": "raetsel",
+   "tags": [
+    "Rätsel"
+   ],
+   "kicker": "Rätsel des Tages",
+   "titel": "Das Rot breitet sich aus",
+   "text": "An einem Weihnachtsstern verdoppelt sich jede Woche die Zahl der rot gefärbten Hochblätter. Nach genau sechs Wochen sind alle Hochblätter rot. Nach wie vielen Wochen war die Hälfte von ihnen rot?",
+   "loesung": "Nach fünf Wochen. Weil sich die Zahl jede Woche verdoppelt, war eine Woche vor dem Ende genau die Hälfte rot. Wer drei Wochen antwortet, hat die Hälfte der Zeit mit der Hälfte der Blätter verwechselt."
+  }
+ ],
+ "muenchen_schlagzeilen": [
+  {
+   "titel": "Silvester: Feuerwerksverbot in der Fußgängerzone, Böllerverbot innerhalb des Mittleren Rings",
+   "satz": "Am Marienplatz, Stachus und Viktualienmarkt ist Feuerwerk vom 31.12., 21 Uhr, bis 1.1., 2 Uhr, tabu; Raketen bleiben im Ring erlaubt.",
+   "quelle": "t-online München",
+   "url": "https://muenchen.t-online.de/region/muenchen/id_101566464/boellerverbot-in-muenchen-diese-zonen-gelten-an-silvester.html"
+  },
+  {
+   "titel": "Umbau am Altstadtring: Tram 18 verliert morgens nur noch 30 bis 40 Sekunden statt sechs Minuten",
+   "satz": "Neue Abbiegespur und sechs optimierte Ampeln an Blumen- und Fraunhoferstraße; die Pünktlichkeit der Linie stieg im November auf 75 Prozent.",
+   "quelle": "Rathaus Umschau",
+   "url": "https://ru.muenchen.de/2026/244/Neue-Abbiegespuren-und-Ampel-Optimierung-Tram-18-und-Busse-puenktlicher-am-Altstadtring-127552"
+  },
+  {
+   "titel": "M-Bäder an Heiligabend und Silvester nur bis 14 Uhr, Neujahr von 12 bis 20 Uhr",
+   "satz": "Das gilt auch für Saunen und die Eisfläche im Prinzregentenstadion; an den Feiertagen ist in allen Saunen gemischter Betrieb.",
+   "quelle": "Rathaus Umschau",
+   "url": "https://ru.muenchen.de/pdf/2026/ru-2026-12-18.pdf"
+  },
+  {
+   "titel": "SWM führen neues Fernwärme-Preissystem ein",
+   "satz": "Kundinnen und Kunden können ab 1. Januar 2027 freiwillig wechseln; die bisherigen Verträge laufen zum 31. Dezember 2027 aus.",
+   "quelle": "Rathaus Umschau",
+   "url": "https://ru.muenchen.de/pdf/2026/ru-2026-12-17.pdf"
+  },
+  {
+   "titel": "FC Bayern geht mit 2:0 gegen Werder Bremen in die Winterpause",
+   "satz": "Luis Díaz und Dayot Upamecano trafen; die Bayern rückten damit bis auf einen Punkt an Tabellenführer Dortmund heran.",
+   "quelle": "BR24 Sport",
+   "url": "https://www.sportschau.de/regional/br/br-aufatmen-vor-der-winterpause-fc-bayern-besiegt-bremen-souveraen-102.html"
+  }
+ ],
+ "vorverkauf": [
+  {
+   "start": "2027-01-04T19:00",
+   "veranstaltung": "Bayerische Staatsoper: <30-Karten für Februar-Vorstellungen",
+   "termin": "Februar 2027",
+   "ort": "Nationaltheater u. a.",
+   "stelle": "<30-App der Staatsoper",
+   "url": "https://www.staatsoper.de/en/lessthan30",
+   "hinweis": "abgeleitet aus der Regel „erster Montag des Vormonats, ab 19 Uhr“; 20 €, im <30-Circle 10 €"
+  },
+  {
+   "start": "2027-01-13T09:30",
+   "veranstaltung": "Münchner Opernfestspiele 2027 – Wartenummern",
+   "termin": "22.6.–31.7.2027",
+   "ort": "Nationaltheater, Prinzregententheater u. a.",
+   "stelle": "Bayerische Staatsoper (online, Telefon, Kasse)",
+   "url": "https://www.staatsoper.de/en/munich-opera-festival-2027",
+   "hinweis": "Wartenummern für den Vorverkaufstag, eine pro Kunde"
+  },
+  {
+   "start": "2027-01-16",
+   "veranstaltung": "Münchner Opernfestspiele 2027 – Vorverkaufstag",
+   "termin": "22.6.–31.7.2027",
+   "ort": "Nationaltheater",
+   "stelle": "Tageskasse Marstallplatz 5",
+   "url": "https://www.staatsoper.de/en/munich-opera-festival-2027",
+   "hinweis": "nur an der Kasse, Kategorien V–VIII der Nationaltheater-Vorstellungen"
+  }
+ ],
+ "aktionen": [
+  {
+   "kategorie": "Sport",
+   "titel": "„Coming Home for Christmas“: Basketball für 19 Euro",
+   "anbieter": "FC Bayern Basketball",
+   "angebot": "Ab 4 Tickets in Kategorie 6 kostet jedes Ticket 19 €, Heimspiel gegen Ludwigsburg",
+   "wann": "Mo, 28.12.2026",
+   "buchen_bis": "2026-12-28",
+   "hinweis": "Gilt nur für das Spiel gegen Ludwigsburg; die Christmas-Packages S, M und L sind ausverkauft, VIP-Christmas-Package (2 VIP-Tickets, 499 €) für 28.12. und 2.1.",
+   "frueh": false,
+   "url": "https://fcbayern.com/basketball/de/news/2026-27/12/fc-bayern-basketball---christmas-packages"
+  },
+  {
+   "kategorie": "Sport",
+   "titel": "Student Hockey Nights im SAP Garden",
+   "anbieter": "EHC Red Bull München",
+   "angebot": "Vergünstigte Tickets für Studierende, Azubis und Schüler über 18 bei zwei Heimspielen",
+   "wann": "Fr, 22.1.2027 (Bremerhaven) und Fr, 29.1.2027 (Iserlohn), jeweils 19.30 Uhr",
+   "buchen_bis": "2027-01-29",
+   "hinweis": "Preis für 2027 nennt die Heimspielseite nicht; das Spiel gegen Straubing am 3.1. hat nur noch VIP-Tickets",
+   "frueh": false,
+   "url": "https://www.redbullmuenchen.de/de/tickets/heimspiele"
+  },
+  {
+   "kategorie": "Restaurants & Bars",
+   "titel": "Silvester-Dinner im Schwarzreiter",
+   "anbieter": "Hotel Vier Jahreszeiten Kempinski München",
+   "angebot": "7-Gänge-Menü mit Premium-Champagnerbegleitung und allen alkoholfreien Getränken, 650 € pro Person",
+   "wann": "Do, 31.12.2026, ab 19 Uhr",
+   "buchen_bis": "2026-12-31",
+   "hinweis": "Festliche Abendgarderobe; Reservierung über OpenTable; günstiger: Silvester in der Schwarzreiter Tagesbar (4 Gänge, Champagner und Kaviar zum Aperitif, DJ ab 21 Uhr, 235 €)",
+   "frueh": false,
+   "url": "https://www.kempinski.com/de/hotel-vier-jahreszeiten/restaurants-bars/culinary-highlights/festive-season/silvester-dinner-champagne"
+  },
+  {
+   "kategorie": "Restaurants & Bars",
+   "titel": "Silvesterparty „Die Goldenen 20er“",
+   "anbieter": "Hotel Vier Jahreszeiten Kempinski München",
+   "angebot": "Seafood-Buffet, Live-Cooking, Trüffelpasta aus dem Parmesanlaib, Jazz- und Charleston-Band, 325 € pro Person inkl. Aperitif und Mitternachtschampagner",
+   "wann": "Do, 31.12.2026, ab 21 Uhr",
+   "buchen_bis": "2026-12-31",
+   "hinweis": "Buchung telefonisch unter 089 2125 2199 oder per Kontaktformular",
+   "frueh": false,
+   "url": "https://www.kempinski.com/de/hotel-vier-jahreszeiten/restaurants-bars/culinary-highlights/festive-season/silvester-party"
+  },
+  {
+   "kategorie": "Restaurants & Bars",
+   "titel": "Weihnachts-Afternoon-Tea im Nymphenburg Zimmer",
+   "anbieter": "Hotel Vier Jahreszeiten Kempinski München",
+   "angebot": "Scones, Sandwiches und weihnachtliche Patisserie, 180 € für 2 Personen inkl. 1 Glas Champagner pro Person",
+   "wann": "Mi–So, 15–17 Uhr, bis 5.1.2027",
+   "buchen_bis": "2027-01-05",
+   "hinweis": "Reservierung über OpenTable oder telefonisch unter 089 2125 1745",
+   "frueh": false,
+   "url": "https://www.kempinski.com/de/hotel-vier-jahreszeiten/restaurants-bars/culinary-highlights/festive-season/weihnachts-afternoon-tea"
+  },
+  {
+   "kategorie": "Kino",
+   "titel": "Silvester-Previews im City Kino",
+   "anbieter": "City Kinos München",
+   "angebot": "Silvesterabend mit Previews im City Kino an der Sonnenstraße",
+   "wann": "Do, 31.12.2026",
+   "buchen_bis": "2026-12-31",
+   "hinweis": "Filmtitel, Uhrzeit und Preis nennt die Specials-Seite noch nicht",
+   "frueh": false,
+   "url": "https://www.city-kinos.de/en/specials/city-kino-new-years-eve-previews"
+  },
+  {
+   "kategorie": "Freizeit & Erlebnis",
+   "titel": "Winter Swell: 30 % auf alle Surf-Sessions",
+   "anbieter": "o2 Surftown MUC",
+   "angebot": "30 % Rabatt auf alle Sessions mit dem Code SWELL30; zusätzlich 40 % auf eine zweite Session am selben Tag (bis 28.2.2027)",
+   "wann": "ab 20.12.2026, Ende nicht genannt",
+   "buchen_bis": "2027-02-28",
+   "hinweis": "Rabatte nicht kombinierbar; zweite Session nur vor Ort am Check-in; Winter-Kit (Neoprenschuhe, Haube, Handschuhe) 10 € pro Session; Frist bezieht sich auf den Zweit-Session-Rabatt",
+   "frueh": false,
+   "url": "https://surftown.de/en/surf/deals"
+  },
+  {
+   "kategorie": "Freizeit & Erlebnis",
+   "titel": "Münchner Eiszauber am Stachus",
+   "anbieter": "Münchner Eiszauber (muenchen.de)",
+   "angebot": "Eislaufen im Zeitblock: 10.30–13 Uhr 8 € (Kinder bis 11: 6 €), abends 19.30–22 Uhr 14 € (Kinder 10 €)",
+   "wann": "täglich 10.30–22 Uhr, bis 10.1.2027",
+   "buchen_bis": "2027-01-10",
+   "hinweis": "Schlittschuh- und Helmverleih gegen Gebühr; Feiertagszeiten nennt die Seite nicht gesondert",
+   "frueh": false,
+   "url": "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/muenchner-eiszauber"
+  },
+  {
+   "kategorie": "Sport",
+   "titel": "Familienticket FC Bayern Basketball",
+   "anbieter": "FC Bayern Basketball",
+   "angebot": "2 Erwachsene + 2 Kinder mit Getränkegutscheinen: 89 € (BMW Park), 99 € (SAP Garden)",
+   "wann": "bei Heimspielen",
+   "regelmaessig": true,
+   "url": "https://fcbayern.com/basketball/de/tickets/ticket-angebote"
+  },
+  {
+   "kategorie": "Theater & Konzerte",
+   "titel": "10-Euro-Tickets unter 30",
+   "anbieter": "Residenztheater",
+   "angebot": "Unter 30, Schüler und Studierende: 10 € in Platzgruppen 4–7, ab 14 Tage vorher",
+   "wann": "laufend",
+   "regelmaessig": true,
+   "url": "https://www.residenztheater.de/en/tickets/young-at-resi"
+  },
+  {
+   "kategorie": "Museen",
+   "titel": "1-Euro-Sonntag",
+   "anbieter": "Staatliche Museen",
+   "angebot": "1 € Eintritt, u. a. Pinakotheken, Brandhorst, Glyptothek, Nationalmuseum",
+   "wann": "jeden Sonntag",
+   "regelmaessig": true,
+   "url": "https://muenchen.de/sehenswuerdigkeiten/museen/guenstige-und-kostenlose-museen-muenchen"
+  },
+  {
+   "kategorie": "Museen",
+   "titel": "Halber Preis am Dienstag",
+   "anbieter": "Kunsthalle München",
+   "angebot": "Dienstags in der Regel halber Eintritt, Feiertage ausgenommen",
+   "wann": "jeden Dienstag",
+   "regelmaessig": true,
+   "url": "https://muenchen.de/sehenswuerdigkeiten/museen/guenstige-und-kostenlose-museen-muenchen"
+  },
+  {
+   "kategorie": "Museen",
+   "titel": "Open Haus im Haus der Kunst",
+   "anbieter": "Haus der Kunst",
+   "angebot": "Letzter Freitag im Monat, 16–22 Uhr, Eintritt frei",
+   "wann": "letzter Freitag im Monat",
+   "regelmaessig": true,
+   "url": "https://muenchen.de/sehenswuerdigkeiten/museen/guenstige-und-kostenlose-museen-muenchen"
+  },
+  {
+   "kategorie": "Museen",
+   "titel": "Friday Late in der Villa Stuck",
+   "anbieter": "Museum Villa Stuck",
+   "angebot": "Erster Freitag im Monat, 18–22 Uhr, Eintritt frei",
+   "wann": "erster Freitag im Monat",
+   "regelmaessig": true,
+   "url": "https://muenchen.de/sehenswuerdigkeiten/museen/guenstige-und-kostenlose-museen-muenchen"
+  },
+  {
+   "kategorie": "Museen",
+   "titel": "extra+ im Lenbachhaus",
+   "anbieter": "Lenbachhaus",
+   "angebot": "Erster Donnerstag im Monat, 18–22 Uhr, in der Regel kostenlos",
+   "wann": "erster Donnerstag im Monat",
+   "regelmaessig": true,
+   "url": "https://muenchen.de/sehenswuerdigkeiten/museen/guenstige-und-kostenlose-museen-muenchen"
+  }
+ ],
+ "gewinnspiele": [
+  {
+   "art": "gewinnspiel",
+   "titel": "Riverdance 30 in der Olympiahalle",
+   "anbieter": "Hallo München",
+   "gewinn": "2 × 2 Karten für So, 28.2.2027, 19 Uhr",
+   "bis": "2026-12-22",
+   "teilnahme": "Online-Formular mit Stichwort „Riverdance“, Schluss Di, 22.12., 12 Uhr",
+   "pruefung": "Münchner Wochenzeitung, eigene Seite, keine Kosten oder Kaufpflicht genannt, AGB und Datenschutz verlinkt; am 21.12. geprüft",
+   "url": "https://www.hallo-muenchen.de/gewinnspiele/jubilaeumstournee-2027-riverdance-30-die-neue-generation-wir-verlosen-tickets-94637251.html"
+  },
+  {
+   "art": "gewinnspiel",
+   "titel": "Muffat Winterfest im Muffatwerk",
+   "anbieter": "IN München",
+   "gewinn": "3 × 2 Karten für den 5.1.2027 (Gästeliste)",
+   "bis": "2026-12-29",
+   "teilnahme": "Online-Formular",
+   "pruefung": "etabliertes Stadtmagazin, eigene Seite, Formular ohne Kosten oder Kaufpflicht, Teilnahmebedingungen verlinkt; am 21.12. geprüft",
+   "url": "https://www.in-muenchen.de/verlosungen/muffat-winterfest-am-5-1-27-im-muffatwerk.html"
+  },
+  {
+   "art": "gewinnspiel",
+   "titel": "Paul Holland im Heppel & Ettlich",
+   "anbieter": "IN München",
+   "gewinn": "3 × 2 Karten für So, 17.1.2027, 20 Uhr (Gästeliste)",
+   "bis": "2027-01-10",
+   "teilnahme": "Online-Formular",
+   "pruefung": "etabliertes Stadtmagazin, eigene Seite, Formular ohne Kosten oder Kaufpflicht, Teilnahmebedingungen verlinkt; am 21.12. geprüft",
+   "url": "https://www.in-muenchen.de/verlosungen/paul-holland-am-17-1-27-im-heppel-ettlich.html"
+  },
+  {
+   "art": "gewinnspiel",
+   "titel": "Helge Schneider in der Isarphilharmonie",
+   "anbieter": "IN München",
+   "gewinn": "3 × 2 Karten für den 9.2.2027, 20 Uhr",
+   "bis": "2027-01-14",
+   "teilnahme": "Online-Formular",
+   "pruefung": "etabliertes Stadtmagazin, eigene Seite, Formular ohne Kosten oder Kaufpflicht, Teilnahmebedingungen verlinkt; am 21.12. geprüft",
+   "url": "https://www.in-muenchen.de/verlosungen/helge-schneider-am-9-2-27-in-der-isarphilharmonie.html"
+  },
+  {
+   "art": "gewinnspiel",
+   "titel": "Editors in der Muffathalle",
+   "anbieter": "IN München",
+   "gewinn": "5 × 2 Karten für den 7.2.2027, 20 Uhr",
+   "bis": "2027-01-14",
+   "teilnahme": "Online-Formular",
+   "pruefung": "etabliertes Stadtmagazin, eigene Seite, Formular ohne Kosten oder Kaufpflicht, Teilnahmebedingungen verlinkt; am 21.12. geprüft",
+   "url": "https://www.in-muenchen.de/verlosungen/editors-am-7-2-27-in-der-muffathalle.html"
+  },
+  {
+   "art": "gewinnspiel",
+   "titel": "Sleeping With Sirens in der TonHalle",
+   "anbieter": "IN München",
+   "gewinn": "5 × 2 Karten für Mo, 22.2.2027, 19.30 Uhr",
+   "bis": "2027-01-14",
+   "teilnahme": "Online-Formular",
+   "pruefung": "etabliertes Stadtmagazin, eigene Seite, Formular ohne Kosten oder Kaufpflicht, Teilnahmebedingungen verlinkt; am 21.12. geprüft",
+   "url": "https://www.in-muenchen.de/verlosungen/sleeping-with-sirens-am-22-2-27-in-der-tonhalle.html"
+  },
+  {
+   "art": "gewinnspiel",
+   "titel": "The Warning im Zenith",
+   "anbieter": "IN München",
+   "gewinn": "5 × 2 Karten für den 18.3.2027, 20 Uhr",
+   "bis": "2027-01-14",
+   "teilnahme": "Online-Formular",
+   "pruefung": "etabliertes Stadtmagazin, eigene Seite, Formular ohne Kosten oder Kaufpflicht, Teilnahmebedingungen verlinkt; am 21.12. geprüft",
+   "url": "https://www.in-muenchen.de/verlosungen/the-warning-am-18-3-27-im-zenith.html"
+  },
+  {
+   "art": "gewinnspiel",
+   "titel": "„Die Csárdásfürstin“ in der Pasinger Fabrik",
+   "anbieter": "IN München",
+   "gewinn": "3 × 2 Karten für den 22.1.2027, 19 Uhr",
+   "bis": "2027-01-14",
+   "teilnahme": "Online-Formular",
+   "pruefung": "etabliertes Stadtmagazin, eigene Seite, Formular ohne Kosten oder Kaufpflicht, Teilnahmebedingungen verlinkt; am 21.12. geprüft",
+   "url": "https://www.in-muenchen.de/verlosungen/csardasfuerstin-pasinger-fabrik-22-januar.html"
+  },
+  {
+   "art": "gewinnspiel",
+   "titel": "Malaka Hostel in der Backstage Halle",
+   "anbieter": "IN München",
+   "gewinn": "2 × 2 Karten für Fr, 22.1.2027, 20 Uhr (Gästeliste)",
+   "bis": "2027-01-15",
+   "teilnahme": "Online-Formular",
+   "pruefung": "etabliertes Stadtmagazin, eigene Seite, Formular ohne Kosten oder Kaufpflicht, Teilnahmebedingungen verlinkt; am 21.12. geprüft",
+   "url": "https://www.in-muenchen.de/verlosungen/malaka-hostel-am-22-1-27-in-der-backstage-halle.html"
+  },
+  {
+   "art": "gewinnspiel",
+   "titel": "Dave Hause & The Mermaid im Technikum",
+   "anbieter": "IN München",
+   "gewinn": "3 × 2 Karten für Do, 28.1.2027, 20 Uhr (Gästeliste)",
+   "bis": "2027-01-21",
+   "teilnahme": "Online-Formular",
+   "pruefung": "etabliertes Stadtmagazin, eigene Seite, Formular ohne Kosten oder Kaufpflicht, Teilnahmebedingungen verlinkt; am 21.12. geprüft",
+   "url": "https://www.in-muenchen.de/verlosungen/dave-hause-the-mermaid-am-28-1-27-im-technikum.html"
+  },
+  {
+   "art": "gewinnspiel",
+   "titel": "Tricky in der Muffathalle",
+   "anbieter": "IN München",
+   "gewinn": "3 × 2 Karten für den 30.1.2027, 20 Uhr (Gästeliste)",
+   "bis": "2027-01-23",
+   "teilnahme": "Online-Formular",
+   "pruefung": "etabliertes Stadtmagazin, eigene Seite, Formular ohne Kosten oder Kaufpflicht, Teilnahmebedingungen verlinkt; am 21.12. geprüft",
+   "url": "https://www.in-muenchen.de/verlosungen/tricky-am-30-1-27-in-der-muffathalle.html"
+  },
+  {
+   "art": "rabatt",
+   "regelmaessig": true,
+   "titel": "Bayerische Staatsoper: Karten unter 30",
+   "anbieter": "Bayerische Staatsoper",
+   "gewinn": "Oper und Ballett für 20 €, im <30-Circle 10 €, inkl. MVV",
+   "teilnahme": "Registrierung mit Altersnachweis in der <30-App; Verkauf am ersten Montag des Vormonats ab 19 Uhr, max. 2 Karten pro Vorstellung",
+   "pruefung": "Veranstalter selbst, eigene Seite; am 21.12. geprüft",
+   "url": "https://www.staatsoper.de/en/lessthan30"
+  }
+ ],
+ "muenchen_stand": "2026-12-21"
+}
