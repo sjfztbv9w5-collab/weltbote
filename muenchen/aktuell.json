@@ -1,50 +1,52 @@
 {
- "stand": "2026-12-24",
+ "stand": "2026-12-27",
  "artikel": [
   {
    "id": "muc-01",
    "rubrik": "muenchen",
    "tags": [
     "München",
-    "Theater",
+    "Konzerte",
     "Karten",
-    "Kammerspiele"
+    "Olympiahalle"
    ],
-   "kicker": "München · Theater · Kammerspiele",
-   "titel": "Kammerspiele: Februar-Vorverkauf startet am 4. Januar – für die „Rosenkriege“-Premiere gibt es nur noch wenige Karten",
-   "deck": "Die Kammerspiele geben jeden Monat am Ersten des Vormonats in den Verkauf; weil der 1. Januar ein Feiertag ist, beginnt der Februar-Vorverkauf am folgenden Montag.",
+   "kicker": "München · Konzerte · Olympiahalle",
+   "titel": "Rush kehren zurück: Geddy Lee und Alex Lifeson spielen am 25. Februar in der Olympiahalle – Karten ab 117,35 Euro",
+   "deck": "Die kanadische Rockband kommt mit der „Fifty Something“-Tour für fünf Deutschland-Konzerte; München ist die zweite Station.",
    "text": [
-    "Wer im Februar in die Münchner Kammerspiele will, kann ab Montag, 4. Januar 2027, Karten kaufen. Das Haus gibt den Vorverkauf für einen Monat jeweils am Ersten des Vormonats frei; fällt dieser Tag auf ein Wochenende oder einen Feiertag, rückt der Start auf den nächsten Werktag. Für Jan-Christoph Gockels Shakespeare-Abend „Die Rosenkriege“ nennt der Spielplan den 4. Januar ausdrücklich als Verkaufsbeginn für die Vorstellungen am Sonntag, 14. Februar, um 16 Uhr und am Sonntag, 28. Februar, um 18 Uhr.",
-    "„Die Rosenkriege“ ist eine Tetralogie nach Shakespeares Königsdramen über den Kampf der Häuser Lancaster und York zwischen 1455 und 1485. Gockel, der zuvor „Wallenstein“ inszeniert hat, arbeitet mit großem Ensemble – darunter Katharina Bach, Annette Paulmann, Thomas Schmauser und Edmund Telgenkämper – und mit Puppen; das Theater verbindet den Stoff mit dem Aufstieg heutiger Autokraten. Premiere ist am Samstag, 23. Januar, um 19 Uhr im Schauspielhaus. Dafür meldet das Haus nur noch wenige Karten. Am 27. Januar und 3. Februar wird mit englischen Übertiteln gespielt.",
-    "Im Februar stehen außerdem „Anarchie in Bayern“ nach Fassbinder, die Abschlussproduktion des Jahrgangs der Otto-Falckenberg-Schule (Premiere 13. Februar), und die Uraufführung „heaven will come“ von Thomas Köck (Premiere 27. Februar) auf dem Plan. Schon im Januar, für den der Verkauf läuft, zeigen die Kammerspiele ab 13. Januar die Uraufführung „The Truest True Crime“ von Anne Jelena Schulte sowie „Danton“ und „Jugend ohne Gott“.",
-    "Karten im Schauspielhaus kosten ab 18 Euro, bei Premieren ab 24 Euro; in der Therese-Giehse-Halle sind es 30 Euro (Premieren 36 Euro), im Werkraum 12 Euro. Schüler, Studierende und Auszubildende unter 30 zahlen mit dem U30-Ticket 12 Euro, ausgenommen Premieren, Konzerte und Sonderveranstaltungen; mit München-Pass kostet jeder Platz 10 Euro. Einmal im Monat gilt ein Theatertag mit 15 Euro auf allen Plätzen. Die Theaterkasse in der Maximilianstraße 26–28 ist an Heiligabend geschlossen und an Silvester von 10.45 bis 16.30 Uhr geöffnet; dienstags ist sie nur per Telefon oder Mail erreichbar."
+    "Eigentlich hatten sich Rush von der Bühne verabschiedet, jetzt sind sie wieder unterwegs: Am Donnerstag, 25. Februar 2027, spielt die kanadische Band in der Münchner Olympiahalle. Beginn ist um 20 Uhr, Einlass laut Olympiapark ab 18.30 Uhr. München ist die zweite von fünf deutschen Stationen der „Fifty Something Euro 2027 Tour“; davor steht Berlin am 21. Februar, danach folgen Köln (28. Februar), Hamburg (2. März) und Stuttgart (4. März).",
+    "Auf der Bühne stehen Bassist und Sänger Geddy Lee und Gitarrist Alex Lifeson. Schlagzeuger Neil Peart ist 2020 gestorben; die Tour erinnert an ihn und feiert mehr als fünf Jahrzehnte Bandgeschichte. Am Schlagzeug sitzt die Schlagzeugerin und Produzentin Anika Nilles, an den Keyboards Loren Gold. Laut connect.de startete die Tour mit vier ausverkauften Konzerten im Kia Forum in Los Angeles, wo Lee und Lifeson erstmals seit elf Jahren wieder ein ganzes Konzert gemeinsam spielten; in Nord- und Mittelamerika seien nach Veranstalterangaben mehr als 500.000 Karten verkauft worden. Die Setlist wechselt aus einem Fundus von rund 40 Songs. Für Europa ist es laut regioactive die erste Tour seit 2013.",
+    "Karten für München gibt es über München Ticket und Eventim, örtlicher Veranstalter ist PRK DreamHaus. Regioactive nennt Preise ab 117,35 Euro. Wer mehr ausgeben will, findet tourweit VIP-Pakete: connect.de nennt etwa „Stick It Out“ für 375,50 Euro, „Closer To The Heart“ für 595 Euro und die „Limelight Front Row VIP Experience“ für 2.750 Euro. Ob das Münchner Konzert ausverkauft ist, geben die Veranstalterseiten nicht an."
    ],
    "karten": {
-    "vorverkauf": "Februar-Vorstellungen ab Mo, 4.1.2027 · Januar läuft",
-    "termin": "„Die Rosenkriege“: Premiere Sa, 23.1.2027, 19 Uhr; u. a. So, 14.2., 16 Uhr, und So, 28.2., 18 Uhr",
-    "ort": "Münchner Kammerspiele, Schauspielhaus",
-    "preise": "Schauspielhaus ab 18 €, Premieren ab 24 €; U30 12 €",
-    "stelle": "Kammerspiele (online, Theaterkasse Maximilianstraße 26–28, Tel. 089 233 966 00)",
-    "link": "https://www.muenchner-kammerspiele.de/en/programm/51854-die-rosenkriege"
+    "vorverkauf": "läuft",
+    "termin": "Do, 25.2.2027, 20 Uhr (Einlass 18.30 Uhr)",
+    "ort": "Olympiahalle",
+    "preise": "ab 117,35 €; VIP-Pakete bis 2.750 €",
+    "stelle": "München Ticket, Eventim",
+    "link": "https://www.olympiapark.de/en/events/rush-n5567"
    },
    "quellen": [
     [
-     "Münchner Kammerspiele – Die Rosenkriege",
-     "https://www.muenchner-kammerspiele.de/en/programm/51854-die-rosenkriege"
+     "Olympiapark München",
+     "https://www.olympiapark.de/en/events/rush-n5567"
     ],
     [
-     "Münchner Kammerspiele – Karteninfo",
-     "https://www.muenchner-kammerspiele.de/en/service/51992-information-about-tickets"
+     "connect",
+     "https://www.connect.de/news/rush-fifty-something-tour-deutschland-2027-live-comeback-hifi-3212705.html"
     ],
     [
-     "Münchner Kammerspiele – Premieren 26/27",
-     "https://www.muenchner-kammerspiele.de/en/programm/stuecke/52441-premieres-26-27"
+     "regioactive",
+     "https://www.regioactive.de/konzert/rush-fifty-something-euro-2027-tour-muenchen-olympiahalle-2027-02-25-tickets-KqNFygDlDb"
     ]
    ],
    "berichterstattung": [
-    "muenchner-kammerspiele.de",
+    "olympiapark.de",
     "in-muenchen.de",
-    "munich.travel"
+    "connect.de",
+    "regioactive.de",
+    "stuttgarter-zeitung.de",
+    "mvp.de"
    ]
   },
   {
@@ -52,47 +54,49 @@
    "rubrik": "muenchen",
    "tags": [
     "München",
-    "Ballett",
-    "Karten",
-    "Staatsoper"
+    "Feste",
+    "Starkbierfest",
+    "Karten"
    ],
-   "kicker": "München · Ballett · Staatsballett",
-   "titel": "Ballettfestwoche 2027: Pina Bauschs „Orpheus und Eurydike“ – schriftliche Bestellungen werden ab 9. Januar bearbeitet",
-   "deck": "Acht Vorstellungen vom 9. bis 16. April im Nationaltheater, Karten von 11 bis 193 Euro; der freie Verkauf beginnt am 9. Februar.",
+   "kicker": "München · Feste · Starkbierzeit",
+   "titel": "Starkbierzeit 2027: Löwenbräukeller zapft schon am 12. Februar an – am Nockherberg sind die Wochenenden weg",
+   "deck": "Drei große Häuser haben ihre Termine; wer am Nockherberg noch einen Platz will, muss unter der Woche oder sonntags kommen.",
    "text": [
-    "Das Bayerische Staatsballett widmet seine Ballettfestwoche 2027 einem einzigen Werk: Pina Bauschs Tanzoper „Orpheus und Eurydike“ nach Christoph Willibald Gluck. Vom 9. bis 16. April steht sie achtmal im Nationaltheater auf dem Spielplan, jeweils um 19.30 Uhr; Premiere ist am Freitag, 9. April. In dieser Spielzeit ist die Produktion nur während der Festwoche zu sehen.",
-    "Orpheus, Eurydike und Amor werden jeweils von einer tanzenden und einer singenden Person verkörpert. Gesungen wird von Avery Amereau (Orpheus), Elene Gvritishvili (Eurydike) und Carine Tinney (Amor), getanzt vom Ensemble des Staatsballetts; Chor und Bayerisches Staatsorchester spielen im Graben. Die musikalische Leitung hat Christopher Moulds, Bühne und Kostüme stammen von Rolf Borzik. Die Produktion entsteht gemeinsam mit der Pina Bausch Foundation; das Staatsballett knüpft damit an „Wings of Memory“ aus dem Jahr 2025 an.",
-    "Für die Karten gilt das zweistufige Verfahren der Staatsoper: Schriftliche Bestellungen werden ab Samstag, 9. Januar 2027, bearbeitet. Dabei wird die Hälfte der verfügbaren Karten vergeben; übersteigt die Nachfrage das Angebot, entscheidet das Los. Online, telefonisch und an der Kasse beginnt der Verkauf für die gesamte Festwoche am Dienstag, 9. Februar. Bei schriftlichen, telefonischen und Online-Bestellungen kommt eine Bearbeitungsgebühr von 2 Euro pro Karte hinzu.",
-    "Die Premiere ist in Preiskategorie M eingestuft: Die Plätze kosten 193, 168, 142, 117, 90, 64, 16 oder 14 Euro. Für die übrigen sieben Vorstellungen gilt Kategorie L mit 163, 142, 117, 91, 64, 39, 15 oder 11 Euro."
+    "Die Starkbierzeit beginnt 2027 früh: Der Löwenbräukeller am Stiglmaierplatz schenkt vom 12. Februar bis 20. März seinen Triumphator aus. Geöffnet ist laut Löwenbräukeller donnerstags von 18 bis 23 Uhr sowie freitags und samstags bis 23.30 Uhr, für Musik sorgt die Oktoberfestband. Tische werden online reserviert. Pro Person fallen 5 Euro für Eintritt und Vorverkauf an, dazu kommt ein Pflichtmenü zwischen 30 und 51 Euro; nur die Brotzeitplatte als fünfte Variante kostet 9 Euro. Gruppen und Firmen buchen per Mail. Bändchen und Gutscheine gibt es am 10. und 11. Februar von 15 bis 20 Uhr am Festsaal-Eingang oder am Veranstaltungstag ab eine Stunde vor Beginn. Reservierungen verfallen 30 Minuten nach der gebuchten Zeit.",
+    "Eine Woche später, am 19. Februar, startet laut IN München der Augustinerkeller an der Arnulfstraße; er feiert bis 20. März, Karten gibt es über seine Website. Einen Preis für 2027 nennt das Stadtmagazin noch nicht, 2026 kostete das Donnerstagsticket 10 Euro. Für Giesinger Bräu, Hofbräukeller, Hirschgarten, Airbräu und weitere Häuser stehen die Termine noch aus.",
+    "Das bekannteste Fest läuft vom 26. Februar bis 21. März im Paulaner am Nockherberg, der Online-Vorverkauf hatte schon im September begonnen. Ein Blick in den offiziellen Ticketshop zeigt: Ausverkauft sind der Auftakt am 26. Februar, beide Schichten am 27. Februar sowie alle weiteren Donnerstage, Freitage und Samstage. Noch nicht als ausverkauft markiert sind die Tage von Montag bis Mittwoch und die Sonntage, darunter der „Rosa Montag“ am 8. März. Wer am Wochenende feiern will, muss also auf den Sonntag oder auf eines der anderen Häuser ausweichen."
    ],
    "karten": {
-    "vorverkauf": "schriftliche Bestellungen: Bearbeitung ab Sa, 9.1.2027 · freier Verkauf ab Di, 9.2.2027",
-    "termin": "9.–16.4.2027, je 19.30 Uhr; Premiere Fr, 9.4.2027",
-    "ort": "Nationaltheater",
-    "preise": "Premiere 14–193 €, übrige Vorstellungen 11–163 €; 2 € Gebühr pro Karte",
-    "stelle": "Bayerische Staatsoper (schriftlich, online, Telefon, Kasse Marstallplatz 5)",
-    "link": "https://www.staatsoper.de/en/ballet-festival-week-2027"
+    "vorverkauf": "läuft (Löwenbräukeller, Nockherberg, Augustinerkeller)",
+    "termin": "Löwenbräukeller 12.2.–20.3.2027 · Augustinerkeller 19.2.–20.3. · Nockherberg 26.2.–21.3.",
+    "ort": "Löwenbräukeller, Augustinerkeller, Paulaner am Nockherberg",
+    "preise": "Löwenbräukeller 5 € plus Menü 9–51 € pro Person",
+    "stelle": "Online-Reservierung der Häuser; Nockherberg über den offiziellen Snapticket-Shop",
+    "link": "https://loewenbraeukeller.com/en/house-events/strong-beer-festival.html"
    },
    "quellen": [
     [
-     "Bayerische Staatsoper – Ballettfestwoche 2027",
-     "https://www.staatsoper.de/en/ballet-festival-week-2027"
+     "Löwenbräukeller",
+     "https://loewenbraeukeller.com/en/house-events/strong-beer-festival.html"
     ],
     [
-     "Bayerische Staatsoper – Orpheus und Eurydike",
-     "https://www.staatsoper.de/en/productions/orpheus-und-eurydikevon-christoph-w-gluck-tanzoper-von-pina-bausch"
+     "IN München",
+     "https://www.in-muenchen.de/stadtleben/starkbierfeste.html"
     ],
     [
-     "Bayerische Staatsoper – Karteninfo",
-     "https://www.staatsoper.de/en/ticket-info"
+     "Paulaner am Nockherberg (Ticketshop)",
+     "https://shop.snapticket.de/seller/schottenhamel-und-lechner-gmbh-hnc4/section/starkbierfest-xooo"
     ]
    ],
    "berichterstattung": [
-    "staatsoper.de",
+    "loewenbraeukeller.com",
     "in-muenchen.de",
-    "rausgegangen.de",
-    "bachtrack.com",
-    "balletherald.com"
+    "paulaner-nockherberg.com",
+    "munich.travel",
+    "muenchen.travel",
+    "muenchen.de",
+    "muc-blog.com",
+    "rausgegangen.de"
    ]
   },
   {
@@ -100,46 +104,50 @@
    "rubrik": "muenchen",
    "tags": [
     "München",
-    "Show",
+    "Konzerte",
     "Karten",
     "Olympiahalle"
    ],
-   "kicker": "München · Show · Olympiahalle",
-   "titel": "Cirque du Soleil bringt „OVO“ Ende Januar in die Olympiahalle – acht Vorstellungen, Karten ab 63,90 Euro",
-   "deck": "Vom 27. bis 31. Januar zeigen 53 Akrobaten und Musiker die Show aus der Welt der Insekten; an drei Tagen gibt es Nachmittagsvorstellungen.",
+   "kicker": "München · Konzerte · Olympiahalle",
+   "titel": "„Der letzte Bus“: Die Fantastischen Vier verabschieden sich am 17. und 18. Januar – beide Münchner Abende ausverkauft",
+   "deck": "Wer keine Karte hat, kann noch auf VIP-Upgrades hoffen oder auf spätere Termine ausweichen; die Abschiedstour läuft bis 2028.",
    "text": [
-    "Der Cirque du Soleil kommt mit seiner Show „OVO“ für fünf Tage nach München. Vom 27. bis 31. Januar 2027 stehen in der Olympiahalle acht Vorstellungen auf dem Plan: am Mittwoch, 27., und Donnerstag, 28. Januar, jeweils um 20 Uhr, am Freitag und Samstag um 16 und 20 Uhr sowie am Sonntag, 31. Januar, um 13 und 17 Uhr. Einlass ist laut Olympiapark jeweils eineinhalb Stunden vor Beginn.",
-    "„OVO“ ist das portugiesische Wort für „Ei“. Die Show spielt in einer Welt der Insekten: Riesengrillen schnellen über Trampoline, Spinnen turnen, und ein geheimnisvolles großes Ei zieht sich als Motiv durch den Abend. Dazu kommt eine Liebesgeschichte zwischen einem Marienkäfer und einer Fliege. Auf der Bühne stehen 53 Akrobaten und Musiker; IN München beschreibt das Gastspiel als Show für die ganze Familie. Eine offizielle Spieldauer nennen die Veranstalterseiten nicht, in den Kalendern ist pro Vorstellung ein Zeitfenster von drei Stunden eingetragen.",
-    "Karten gibt es laut IN München ab 63,90 Euro. Verkauft wird über München Ticket und Eventim; örtlicher Veranstalter ist Live Nation. Laut muenchen.de waren Anfang November (Stand 9.11.) noch Karten im freien Verkauf erhältlich."
+    "Nach mehr als 35 Jahren verabschieden sich Smudo, Thomas D., Michi Beck und And.Ypsilon von der Bühne, und München bekommt zwei Abende: Am Sonntag, 17., und Montag, 18. Januar 2027, spielt die Stuttgarter Hip-Hop-Band in der Olympiahalle. Beginn ist jeweils um 20 Uhr, Einlass ab 18.30 Uhr. Auf dem Programm stehen laut muenchen.de die großen Hits von „Die da?“ bis „MfG“, angekündigt als Abschiedsparty. Veranstalter sind semmel.de und die Promoters Group Munich.",
+    "Beide Münchner Termine sind laut Band ausverkauft, Restkarten werden nicht angeboten. Das gilt für fast die ganze Hallentour im Januar und Februar: Frankfurt, Dortmund, Köln, Hamburg, Leipzig, Zürich, Mannheim, Nürnberg und Salzburg sind ebenfalls ausverkauft. Nicht als ausverkauft markiert ist nur der Wiener Zusatztermin am 7. Februar.",
+    "Wer schon eine Karte hat, kann laut Olympiapark über München Ticket ein Upgrade-Paket dazubuchen. Das VIP-Angebot umfasst einen Platz in der ersten Kategorie, einen eigenen Hallenzugang, Buffet mit Getränken vor der Show, separate Toiletten, Parkplatz und Garderobe. Für Fans aus München und Umgebung gibt es danach noch Gelegenheiten: Im Sommer 2027 folgt eine Open-Air-Tour (Rosenheim am 11. Juli ist allerdings ebenfalls ausverkauft), im Dezember 2027 zwei Abende in Stuttgart und 2028 eine Reihe von „Final Shows“, die am 18. August 2028 in Coburg enden."
    ],
    "karten": {
-    "vorverkauf": "läuft",
-    "termin": "Mi, 27.1. bis So, 31.1.2027 (8 Vorstellungen; 20 Uhr, Fr/Sa auch 16 Uhr, So 13 und 17 Uhr)",
+    "vorverkauf": "ausverkauft",
+    "termin": "So, 17.1., und Mo, 18.1.2027, je 20 Uhr (Einlass 18.30 Uhr)",
     "ort": "Olympiahalle",
-    "preise": "ab 63,90 €",
-    "stelle": "München Ticket, Eventim",
-    "link": "https://www.muenchen.de/veranstaltungen/musical/zirkus/cirque-du-soleil-ovo"
+    "preise": "nicht genannt; VIP-Upgrade für Karteninhaber",
+    "stelle": "München Ticket (Upgrade), Eventim",
+    "link": "https://www.diefantastischenvier.de/live/der-letzte-bus-final-tour"
    },
    "quellen": [
     [
-     "muenchen.de",
-     "https://www.muenchen.de/veranstaltungen/musical/zirkus/cirque-du-soleil-ovo"
-    ],
-    [
-     "IN München",
-     "https://www.in-muenchen.de/events/cirque-du-soleil-ovo.html"
+     "Die Fantastischen Vier",
+     "https://www.diefantastischenvier.de/live/der-letzte-bus-final-tour"
     ],
     [
      "Olympiapark München",
-     "https://www.olympiapark.de/en/events/cirque-du-soleil-n6000"
+     "https://www.olympiapark.de/en/events/die-fantastischen-vier-n5450"
+    ],
+    [
+     "muenchen.de",
+     "https://www.muenchen.de/veranstaltungen/konzerte/die-fantastischen-vier"
     ]
    ],
    "berichterstattung": [
+    "diefantastischenvier.de",
+    "olympiapark.de",
     "muenchen.de",
     "in-muenchen.de",
-    "olympiapark.de",
-    "regioactive.de",
-    "theatresonline.com"
+    "prinz.de",
+    "netzwelt.de",
+    "stuttgarter-zeitung.de",
+    "muc-blog.com",
+    "mvp.de"
    ]
   },
   {
@@ -147,45 +155,46 @@
    "rubrik": "muenchen",
    "tags": [
     "München",
-    "Ausstellung",
+    "Eishockey",
     "Karten",
-    "Familie"
+    "SAP Garden"
    ],
-   "kicker": "München · Kultur · Ausstellung",
-   "titel": "„Die drei ???“ zum Durchlaufen: Begehbares Hörspiel im Utopia startet am 20. Januar – Frühbucher zahlen 26 Euro",
-   "deck": "Mit Kopfhörern folgen Besucher Justus, Peter und Bob durch einen neuen Fall; die Ausstellung läuft bis 10. April.",
+   "kicker": "München · Sport · EHC Red Bull München",
+   "titel": "Red Bulls im Januar: Gegen Straubing gibt es nur noch VIP-Karten, danach zwei Student Hockey Nights und ein Familienspieltag",
+   "deck": "Fünf DEL-Heimspiele bis Ende Januar sind im Verkauf; Mitte des Monats gehört der SAP Garden der Handball-WM.",
    "text": [
-    "In der früheren Reithalle an der Heßstraße, dem heutigen Utopia, öffnet am Mittwoch, 20. Januar 2027, „Die drei ??? – Das begehbare Hörspiel: Ausstellung in Gefahr“. Die Besucher bewegen sich mit Kopfhörern durch die Kulissen eines neuen Falls aus Rocky Beach und folgen dabei Justus, Peter und Bob. Worum es in dem Fall geht, hält der Veranstalter geheim. Laut IN München läuft die Ausstellung bis Samstag, 10. April.",
-    "Ein Rundgang dauert etwa 90 Minuten. Gebucht werden feste Zeitfenster; laut Ticketseite beginnen sie zwischen 10 und 19.30 Uhr im Halbstundentakt, die Verfügbarkeit schwankt je nach Tag. Im Ticket enthalten sind der Eintritt und Begegnungen mit zwei Figuren. Kinder unter 14 Jahren brauchen eine erwachsene Begleitung, die Ausstellung ist barrierefrei.",
-    "Erwachsene zahlen im Vorverkauf den Early-Bird-Preis von 26 Euro, Kinder von 6 bis 17 Jahren 19 Euro, Studierende bis 28 Jahre und Senioren ab 67 Jahren 22,75 Euro, Menschen mit Behinderung 24 Euro; eine Begleitperson mit „B“ im Ausweis hat freien Eintritt. Für Familien – zwei Erwachsene und zwei Kinder oder ein Erwachsener und drei Kinder – kostet jede Karte 16 Euro, Gruppen ab fünf Personen zahlen 22,75 Euro pro Kopf, Schul- und Kitagruppen 9 Euro.",
-    "Verkauft werden die Karten über die Plattform Fever. Vor Ort wird nur bargeldlos bezahlt, der Veranstalter empfiehlt, online zu buchen, um Wartezeiten zu vermeiden. Das Utopia liegt an der Heßstraße 132, die nächste Haltestelle ist Infanteriestraße."
+    "Der EHC Red Bull München startet mit einem Nachmittagsspiel ins neue Jahr: Am Sonntag, 3. Januar 2027, um 14 Uhr empfangen die Red Bulls im SAP Garden die Straubing Tigers. Normale Karten gibt es dafür laut Verein nicht mehr, im Ticketshop sind nur noch VIP-Tickets zu haben. Am Donnerstag, 7. Januar, folgt um 19.30 Uhr das Spiel gegen die Adler Mannheim.",
+    "Danach ist im SAP Garden zunächst Handball dran: Vom 13. bis 18. Januar spielt dort eine Vorrundengruppe der Handball-Weltmeisterschaft. Das nächste Eishockey-Heimspiel steigt am Freitag, 22. Januar, um 19.30 Uhr gegen die Pinguins Bremerhaven, eine Woche später, am Freitag, 29. Januar, kommen die Iserlohn Roosters. Beide Freitagsspiele sind als Student Hockey Night ausgeschrieben. Am Sonntag, 31. Januar, um 14 Uhr ist gegen die Grizzlys Wolfsburg Familienspieltag. Am Donnerstag, 4. Februar, steht gegen die Nürnberg Ice Tigers ein After-Work-Spiel an.",
+    "Der Vorverkauf für diese sechs Spiele läuft seit Ende Oktober. Preise nennt der Verein in seiner Übersicht nicht, sie stehen auf den Ticketseiten der einzelnen Spiele. Das im Herbst angebotene Neujahrs-Bundle, mit dem man vier Januarspiele zum Preis von drei bekam, war vor dem offiziellen Vorverkauf zu haben. Für Gruppen gibt es eigene Gruppentickets."
    ],
    "karten": {
-    "vorverkauf": "läuft (Early-Bird-Preise im Vorverkauf)",
-    "termin": "Mi, 20.1. bis Sa, 10.4.2027; Zeitfenster 10–19.30 Uhr",
-    "ort": "Utopia, Heßstraße 132",
-    "preise": "Erwachsene 26 € (Early Bird), Kinder 6–17 J. 19 €, Familien 16 € pro Person",
-    "stelle": "Fever (feverup.com)",
-    "link": "https://feverup.com/m/697924/en"
+    "vorverkauf": "läuft (Straubing nur noch VIP)",
+    "termin": "So, 3.1., 14 Uhr; Do, 7.1., 19.30 Uhr; Fr, 22.1., und Fr, 29.1., je 19.30 Uhr; So, 31.1., 14 Uhr",
+    "ort": "SAP Garden",
+    "preise": "auf den Ticketseiten der Spiele",
+    "stelle": "Ticketshop EHC Red Bull München",
+    "link": "https://www.redbullmuenchen.de/de/tickets/heimspiele"
    },
    "quellen": [
     [
-     "IN München",
-     "https://www.in-muenchen.de/events/die-drei-das-begehbare-horspiel-ausstellung-in-gefahr.html"
+     "EHC Red Bull München: Heimspiele",
+     "https://www.redbullmuenchen.de/de/tickets/heimspiele"
     ],
     [
-     "Fever – Ticketseite",
-     "https://feverup.com/m/697924/en"
+     "EHC Red Bull München: Vorverkauf nach dem Jahreswechsel",
+     "https://www.redbullmuenchen.de/de/news/ehc-red-bull-muenchen-sechs-heimspiele-nach-dem-jahreswechsel-im-vorverkauf"
     ],
     [
-     "muc-blog",
-     "https://muc-blog.com/veranstaltungen-muenchen-januar-2027/"
+     "Olympiapark München: Handball-WM",
+     "https://www.olympiapark.de/de/veranstaltungen/30-ihf-manner-handball-weltmeisterschaft-n5170"
     ]
    ],
    "berichterstattung": [
+    "redbullmuenchen.de",
+    "sapgarden.com",
     "in-muenchen.de",
-    "feverup.com",
-    "muc-blog.com"
+    "olympiapark.de",
+    "hallo-muenchen.de"
    ]
   },
   {
@@ -193,79 +202,71 @@
    "rubrik": "muenchen",
    "tags": [
     "München",
-    "Sport",
-    "Karten",
-    "Olympiahalle"
+    "FC Bayern",
+    "Fußball",
+    "Karten"
    ],
-   "kicker": "München · Sport · Olympiahalle",
-   "titel": "Night of Freestyle: Motocross-Salti und Schneemobil-Sprünge am 23. Januar in der Olympiahalle",
-   "deck": "Headliner ist Luc Ackermann; Karten gibt es ab 49,15 Euro, im April folgt die Night of the Jumps.",
+   "kicker": "München · Sport · FC Bayern",
+   "titel": "FC Bayern: Ticket-Anfragen für die K.-o.-Runde der Champions League laufen – Pokal-Viertelfinale gegen Augsburg im Februar",
+   "deck": "Für die Heimspiele im Januar bleibt nur der offizielle Zweitmarkt; für Play-off, Achtelfinale und spätere Runden nimmt der Verein schon Anfragen an.",
    "text": [
-    "Am Samstag, 23. Januar 2027, um 18 Uhr gastiert die „Night of Freestyle“ in der Olympiahalle. Die Extremsport-Show bringt Freestyle-Motocross, Mountainbikes, BMX, Schneemobile, Quads, Buggys und Scooter in die Halle; dazu kommen eine Pyro- und eine Lasershow.",
-    "Headliner ist der Freestyle-Motocross-Fahrer Luc Ackermann. Angekündigt sind außerdem Jason van Daele und sein Beifahrer Birgen Beernaert, die 2026 einen Rückwärtssalto im Seitenwagen gezeigt haben; auch ein Rückwärtssalto mit dem Buggy steht im Programm. Jason Cesco und Vinnie Janssens springen zu zweit auf dem Schneemobil, Scooter- und Inlinefahrer starten von einem zwölf Meter hohen Turm.",
-    "Karten gibt es laut mvp.de ab 49,15 Euro bei Eventim, IN München verlinkt zusätzlich München Ticket. Wer die Motorräder lieber im Frühjahr sieht: Am Samstag, 24. April, um 19 Uhr kommt die „Night of the Jumps“ mit der Freestyle-MX-Weltmeisterschaft in die Olympiahalle; Karten dafür verkauft Live Nation über Ticketmaster."
+    "Nach der Winterpause hat der FC Bayern im Januar drei Heimspiele: Am Mittwoch, 13. Januar, um 20.30 Uhr kommt Bayer Leverkusen in die Allianz Arena, am Mittwoch, 27. Januar, um 21 Uhr zum letzten Spieltag der Champions-League-Ligaphase Real Betis, Ende Januar (29. bis 31.) folgt Schalke 04. Die regulären Anfragefristen sind für alle drei abgelaufen. Karten gibt es nur noch über den offiziellen Zweitmarkt des Vereins: für Leverkusen für Mitglieder mit bis zu vier Karten, für Schalke für Mitglieder mit bis zu zwei, für Betis für alle Fans.",
+    "Schon jetzt lässt sich für die Spiele im Frühjahr anfragen. Laut Ticketstatus nimmt der Verein ab sofort Anfragen für ein mögliches Champions-League-Play-off (16. bis 24. Februar), das Achtelfinale (9. bis 17. März) sowie Viertel- und Halbfinale entgegen. Die Gegner stehen noch nicht fest. Offen sind auch die Anfragen für die Bundesligaspiele gegen den SC Freiburg (2. bis 4. März) und Mainz 05 (12. bis 14. März). Die Karten werden aus den Anfragen verlost, wie der Verein allgemein erklärt; eine Frist nennt die Statusseite für diese Spiele nicht.",
+    "Im DFB-Pokal empfängt der FC Bayern im Viertelfinale den FC Augsburg, gespielt wird am 2./3. oder 9./10. Februar. Die Anfragefrist dafür endete am 18. Dezember um 12 Uhr. Für die Bundesligaspiele gegen Elversberg (5. bis 7. Februar) und erneut Augsburg (19. bis 21. Februar) ist der Zweitmarkt für Mitglieder mit bis zu vier Karten vorgesehen. Fragen beantwortet der Ticketservice unter 089 699 31 333."
    ],
    "karten": {
-    "vorverkauf": "läuft",
-    "termin": "Sa, 23.1.2027, 18 Uhr",
-    "ort": "Olympiahalle",
-    "preise": "ab 49,15 €",
-    "stelle": "Eventim, München Ticket",
-    "link": "https://www.in-muenchen.de/events/night-of-freestyle.html"
+    "vorverkauf": "Anfragen für CL-Play-off, Achtelfinale und spätere Runden ab sofort; Januar-Spiele nur Zweitmarkt",
+    "termin": "Leverkusen Mi, 13.1., 20.30 Uhr · Betis Mi, 27.1., 21 Uhr · CL-Play-off 16.–24.2. · Achtelfinale 9.–17.3.2027",
+    "ort": "Allianz Arena",
+    "stelle": "fcbayern.com (Anfrage, Zweitmarkt)",
+    "link": "https://fcbayern.com/de/tickets/status-ticketing"
    },
    "quellen": [
     [
-     "IN München",
-     "https://www.in-muenchen.de/events/night-of-freestyle.html"
+     "FC Bayern: Status Ticketing",
+     "https://fcbayern.com/de/tickets/status-ticketing"
     ],
     [
-     "mvp.de",
-     "https://www.mvp.de/muenchen/veranstaltungen/night-of-freestyle-2027-olympiahalle-muenchen/"
-    ],
-    [
-     "Live Nation – Night of the Jumps",
-     "https://www.livenation.de/event/night-of-the-jumps-freestyle-mx-world-tour-championship-2027-münchen-tickets-edp1669285"
+     "FC Bayern: Ticket-Infos Champions League",
+     "https://fcbayern.com/de/news/ticketing/2026/ticket-anfragen-uefa-champions-league-ligaphase-2026-27"
     ]
    ],
    "berichterstattung": [
-    "in-muenchen.de",
-    "mvp.de",
-    "regioactive.de",
-    "olympiapark.de",
-    "livenation.de"
+    "fcbayern.com",
+    "bayer04.de"
    ]
   }
  ],
  "muenchen_schlagzeilen": [
   {
-   "titel": "Stadtrat legt Regeln für neue Wiesn-Brauereien fest – Giesinger peilt 2028 an",
-   "satz": "Verlangt werden unter anderem Münchner Tiefenwasser, Reinheitsgebot und Festerfahrung; theoretisch ist ein neues Wiesn-Bier schon 2027 möglich.",
-   "quelle": "Sat.1 Bayern",
-   "url": "https://newstime.joyn.de/themen/sat1-bayern/neues-wiesn-bier-muenchner-stadtrat-macht-weg-frei-fuer-andere-brauereien-233171"
+   "titel": "Silvester: In der Altstadt ab 21 Uhr kein Feuerwerk, innerhalb des Mittleren Rings keine Böller",
+   "satz": "Die Verbotszone um Marienplatz, Stachus und Viktualienmarkt gilt bis 2 Uhr; Raketen sind sonst nur am 31.12. und 1.1. erlaubt.",
+   "quelle": "Rathaus Umschau",
+   "url": "https://ru.muenchen.de/2026/243/Feuerwerk-zum-Jahreswechsel-Diese-Regeln-gelten-in-Muenchen-127537"
   },
   {
-   "titel": "Bündnis Kultur will Kulturabgabe für Übernachtungsgäste per Volksbegehren durchsetzen",
-   "satz": "Vorgeschlagen sind zunächst 5 Prozent des Übernachtungspreises; im Januar sollen 25.000 Unterschriften für die Zulassung gesammelt werden.",
+   "titel": "Stadtwerke: Strom wird ab 1. Januar günstiger, Trinkwasser etwas teurer",
+   "satz": "Die gesenkte Stromsteuer spart einem Durchschnittshaushalt 4,84 Euro im Monat; Gas bleibt gleich, Fernwärme bekommt ein neues Preissystem.",
+   "quelle": "SWM",
+   "url": "https://www.swm.de/unternehmen/presse/pressemitteilungen/2026/12-2026/swm-preise-2027"
+  },
+  {
+   "titel": "Neue Kürzungsliste: Stadt streicht Zuschüsse um rund 35 Millionen Euro",
+   "satz": "127 Projekte fallen ganz weg, 126 werden gekürzt; nach Protesten fällt die Summe knapp eine Million Euro geringer aus als im ersten Entwurf.",
    "quelle": "Abendzeitung",
-   "url": "https://www.abendzeitung-muenchen.de/muenchen/muenchner-buendnis-will-kulturabgabe-per-volksentscheid-was-das-bedeuten-wuerde-art-1181215"
+   "url": "https://www.abendzeitung-muenchen.de/muenchen/die-neue-grosse-kuerzungsliste-der-stadt-muenchen-welche-projekte-jetzt-entlastet-sind-und-welche-nicht-art-1175622"
   },
   {
-   "titel": "Alfons-Goppel-Straße: Autos dürfen nur noch von der Maximilianstraße einfahren",
-   "satz": "Dazu kommen ein neuer Zebrastreifen und eine verlegte Busvorfahrt am Marstallplatz mit 20 Minuten Haltezeit; Radler fahren weiter in beide Richtungen.",
-   "quelle": "Rathaus Umschau",
-   "url": "https://ru.muenchen.de/pdf/2026/ru-2026-12-21.pdf"
+   "titel": "Handball-WM: Ab 13. Januar spielt Deutschland seine Vorrunde im SAP Garden",
+   "satz": "Gegner sind Tunesien, Uruguay und Serbien; an sechs Spieltagen bis 18. Januar ist auch eine zweite Gruppe in München zu Gast.",
+   "quelle": "Olympiapark München",
+   "url": "https://www.olympiapark.de/de/veranstaltungen/30-ihf-manner-handball-weltmeisterschaft-n5170"
   },
   {
-   "titel": "Keine Fußgängerzone im Rosental – Stadt will nach dem Stadtmuseum-Umbau neu prüfen",
-   "satz": "Tiefgaragen mit über 220 Stellplätzen, der Bus 62 und die enge Baustellenlage in der Prälat-Zistl-Straße sprechen laut Mobilitätsreferat vorerst dagegen.",
-   "quelle": "Rathaus Umschau",
-   "url": "https://ru.muenchen.de/pdf/2026/ru-2026-12-21.pdf"
-  },
-  {
-   "titel": "FC Bayern hat mehr als 500.000 Mitglieder",
-   "satz": "Präsident Herbert Hainer nannte die Marke in seinem Weihnachtsgruß und kündigte Investitionen an der Säbener Straße, am Campus und in Unterhaching an.",
-   "quelle": "FC Bayern",
-   "url": "https://fcbayern.com/de/news/2026/12/weihnachtsgruesse-von-herbert-hainer"
+   "titel": "Vinzenzmurr öffnet Imbiss im U-Bahnhof Sendlinger Tor – am Wochenende bis Mitternacht",
+   "satz": "Im Sperrengeschoss gibt es Leberkas-, Schnitzel- und Bratwurstsemmeln to go, auch an Silvester bis Mitternacht.",
+   "quelle": "Abendzeitung",
+   "url": "https://www.abendzeitung-muenchen.de/muenchen/toll-fuer-nachtschwaermer-vinzenzmurr-eroeffnet-besondere-filiale-im-herzen-muenchens-art-1181380"
   }
  ],
  "vorverkauf": [
@@ -321,7 +322,7 @@
    "titel": "„Coming Home for Christmas“: Basketball für 19 Euro",
    "anbieter": "FC Bayern Basketball",
    "angebot": "Ab 4 Tickets in Kategorie 6 kostet jedes Ticket 19 €, Heimspiel gegen Ludwigsburg im SAP Garden",
-   "wann": "Mo, 28.12.2026",
+   "wann": "Mo, 28.12.2026, Heimspiel gegen Ludwigsburg",
    "buchen_bis": "2026-12-28",
    "hinweis": "Nur für das Spiel gegen Ludwigsburg; Christmas-Packages S, M und L ausverkauft. VIP-Christmas-Package (2 VIP-Tickets) 499 €, VIP-Family-Package (1 Erwachsener, 1 Kind) 349 €, jeweils für 28.12. und 2.1.",
    "frueh": false,
@@ -356,7 +357,7 @@
    "angebot": "Karten für das Open-Air mit Musik und Feuerwerk ab 29 € im Dezember",
    "wann": "Festival Sa, 17.7.2027, 16–23 Uhr; Early Bird im Dezember",
    "buchen_bis": "2026-12-31",
-   "hinweis": "Musikprogramm noch nicht bekannt; Verkauf über München Ticket; Ende der Early-Bird-Phase aus „im Dezember“ abgeleitet",
+   "hinweis": "Verkauf über München Ticket; muenchen.de nennt kein festes Ende der Early-Bird-Phase, die Frist ist aus „im Dezember“ abgeleitet",
    "frueh": true,
    "url": "https://www.muenchen.de/veranstaltungen/freizeit/muenchner-sommernachtstraum-2027-tickets"
   },
@@ -461,6 +462,15 @@
    "wann": "erster Donnerstag im Monat",
    "regelmaessig": true,
    "url": "https://muenchen.de/sehenswuerdigkeiten/museen/guenstige-und-kostenlose-museen-muenchen"
+  },
+  {
+   "kategorie": "Freizeit & Erlebnis",
+   "titel": "Familientageskarte Eislaufen im Prinzregentenstadion",
+   "anbieter": "Stadtwerke München",
+   "angebot": "Familientageskarte 20,50 € für bis zu 2 Erwachsene und 3 Kinder",
+   "wann": "Eislaufsaison",
+   "regelmaessig": true,
+   "url": "https://www.swm.de/unternehmen/presse/pressemitteilungen/2026/10-2026/start-eislauf-prinze"
   }
  ],
  "gewinnspiele": [
