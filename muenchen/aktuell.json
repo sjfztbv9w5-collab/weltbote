@@ -1,52 +1,50 @@
 {
- "stand": "2026-12-27",
+ "stand": "2026-12-30",
  "artikel": [
   {
    "id": "muc-01",
    "rubrik": "muenchen",
    "tags": [
     "München",
-    "Konzerte",
+    "Kino",
     "Karten",
-    "Olympiahalle"
+    "Festival"
    ],
-   "kicker": "München · Konzerte · Olympiahalle",
-   "titel": "Rush kehren zurück: Geddy Lee und Alex Lifeson spielen am 25. Februar in der Olympiahalle – Karten ab 117,35 Euro",
-   "deck": "Die kanadische Rockband kommt mit der „Fifty Something“-Tour für fünf Deutschland-Konzerte; München ist die zweite Station.",
+   "kicker": "München · Kino · City Kinos",
+   "titel": "Fantasy Filmfest White Nights: Einzelkarten ab 4. Januar – Festivalpässe nur noch bis 6. Januar bestellbar",
+   "deck": "Horror, Thriller und Science-Fiction in den City Kinos: Das Winterfestival dauert 2027 erstmals vier Tage, vom 4. bis 7. Februar.",
    "text": [
-    "Eigentlich hatten sich Rush von der Bühne verabschiedet, jetzt sind sie wieder unterwegs: Am Donnerstag, 25. Februar 2027, spielt die kanadische Band in der Münchner Olympiahalle. Beginn ist um 20 Uhr, Einlass laut Olympiapark ab 18.30 Uhr. München ist die zweite von fünf deutschen Stationen der „Fifty Something Euro 2027 Tour“; davor steht Berlin am 21. Februar, danach folgen Köln (28. Februar), Hamburg (2. März) und Stuttgart (4. März).",
-    "Auf der Bühne stehen Bassist und Sänger Geddy Lee und Gitarrist Alex Lifeson. Schlagzeuger Neil Peart ist 2020 gestorben; die Tour erinnert an ihn und feiert mehr als fünf Jahrzehnte Bandgeschichte. Am Schlagzeug sitzt die Schlagzeugerin und Produzentin Anika Nilles, an den Keyboards Loren Gold. Laut connect.de startete die Tour mit vier ausverkauften Konzerten im Kia Forum in Los Angeles, wo Lee und Lifeson erstmals seit elf Jahren wieder ein ganzes Konzert gemeinsam spielten; in Nord- und Mittelamerika seien nach Veranstalterangaben mehr als 500.000 Karten verkauft worden. Die Setlist wechselt aus einem Fundus von rund 40 Songs. Für Europa ist es laut regioactive die erste Tour seit 2013.",
-    "Karten für München gibt es über München Ticket und Eventim, örtlicher Veranstalter ist PRK DreamHaus. Regioactive nennt Preise ab 117,35 Euro. Wer mehr ausgeben will, findet tourweit VIP-Pakete: connect.de nennt etwa „Stick It Out“ für 375,50 Euro, „Closer To The Heart“ für 595 Euro und die „Limelight Front Row VIP Experience“ für 2.750 Euro. Ob das Münchner Konzert ausverkauft ist, geben die Veranstalterseiten nicht an."
+    "Das Fantasy Filmfest kehrt im Februar mit seiner Winterausgabe nach München zurück. Die „White Nights“ laufen vom 4. bis 7. Februar 2027 in den City Kinos, zeitgleich mit Hamburg. Erstmals erstreckt sich das Festival laut City Kinos über vier Tage. Gezeigt wird eine Auswahl aus Horror, Thriller, Science-Fiction und Genre-Kino, die anderswo oft erst später oder gar nicht ins Kino kommt.",
+    "Zum Programm gehören nach Angaben von Filmstarts zwölf Titel, darunter „In A Violent Nature 2“, „Black Sheeps“, „Colony“, „Full Phil“, „Girl In The Night“, „Grind“, „Vintage Violence“ und „Sick“. Die City Kinos nennen „Wicker“ als Eröffnungsfilm und führen außerdem „Upiro“, „The Spiral“, „Drag“ und „Kick On“ auf.",
+    "Für Vielseher gibt es den Festivalpass, der zu allen Filmen ohne gesonderte Reservierung berechtigt. Bestellt werden kann er laut Fantasy Filmfest nur noch bis zum 6. Januar 2027, solange der Vorrat reicht; abgeholt wird er an einem Festivalschalter im Kino, der etwa eine Stunde vor dem Eröffnungsfilm öffnet. Zurückgeben lässt sich der Pass nicht, außer das Festival wird verschoben. Einlass ist erst ab 18 Jahren, wer jünger aussieht, soll der Bestellung eine Ausweiskopie beilegen.",
+    "Einzelkarten kommen am Montag, 4. Januar, in den Vorverkauf, eine Uhrzeit nennen die Veranstalter nicht. Auch die Preise für Pass und Einzelticket stehen nicht in den Ankündigungen; die City Kinos verweisen auf eine eigene Preisseite für München."
    ],
    "karten": {
-    "vorverkauf": "läuft",
-    "termin": "Do, 25.2.2027, 20 Uhr (Einlass 18.30 Uhr)",
-    "ort": "Olympiahalle",
-    "preise": "ab 117,35 €; VIP-Pakete bis 2.750 €",
-    "stelle": "München Ticket, Eventim",
-    "link": "https://www.olympiapark.de/en/events/rush-n5567"
+    "vorverkauf": "Einzelkarten ab Mo, 4.1.2027 · Festivalpass bis Mi, 6.1.2027 bestellbar",
+    "termin": "Do, 4.2. bis So, 7.2.2027",
+    "ort": "City Kinos",
+    "preise": "nicht veröffentlicht",
+    "stelle": "City Kinos, Fantasy Filmfest (Festivalpass)",
+    "link": "https://www.city-kinos.de/en/specials/fantasy-filmfest-white-nights-2027"
    },
    "quellen": [
     [
-     "Olympiapark München",
-     "https://www.olympiapark.de/en/events/rush-n5567"
+     "City Kinos",
+     "https://www.city-kinos.de/en/specials/fantasy-filmfest-white-nights-2027"
     ],
     [
-     "connect",
-     "https://www.connect.de/news/rush-fifty-something-tour-deutschland-2027-live-comeback-hifi-3212705.html"
+     "Filmstarts",
+     "https://www.filmstarts.de/nachrichten/1000237117.html"
     ],
     [
-     "regioactive",
-     "https://www.regioactive.de/konzert/rush-fifty-something-euro-2027-tour-muenchen-olympiahalle-2027-02-25-tickets-KqNFygDlDb"
+     "Fantasy Filmfest",
+     "https://fantasyfilmfest.com/en/festivalpass/"
     ]
    ],
    "berichterstattung": [
-    "olympiapark.de",
-    "in-muenchen.de",
-    "connect.de",
-    "regioactive.de",
-    "stuttgarter-zeitung.de",
-    "mvp.de"
+    "filmstarts.de",
+    "city-kinos.de",
+    "fantasyfilmfest.com"
    ]
   },
   {
@@ -54,49 +52,46 @@
    "rubrik": "muenchen",
    "tags": [
     "München",
-    "Feste",
-    "Starkbierfest",
+    "Sport",
+    "Tennis",
     "Karten"
    ],
-   "kicker": "München · Feste · Starkbierzeit",
-   "titel": "Starkbierzeit 2027: Löwenbräukeller zapft schon am 12. Februar an – am Nockherberg sind die Wochenenden weg",
-   "deck": "Drei große Häuser haben ihre Termine; wer am Nockherberg noch einen Platz will, muss unter der Woche oder sonntags kommen.",
+   "kicker": "München · Sport · Tennis",
+   "titel": "BMW Open 2027: Zverev, Shelton und Cobolli zugesagt – für einzelne Turniertage gibt es nur noch wenige Karten",
+   "deck": "Das ATP-500-Turnier am Iphitos läuft vom 10. bis 18. April; die Tagespreise steigen mit der Nachfrage.",
    "text": [
-    "Die Starkbierzeit beginnt 2027 früh: Der Löwenbräukeller am Stiglmaierplatz schenkt vom 12. Februar bis 20. März seinen Triumphator aus. Geöffnet ist laut Löwenbräukeller donnerstags von 18 bis 23 Uhr sowie freitags und samstags bis 23.30 Uhr, für Musik sorgt die Oktoberfestband. Tische werden online reserviert. Pro Person fallen 5 Euro für Eintritt und Vorverkauf an, dazu kommt ein Pflichtmenü zwischen 30 und 51 Euro; nur die Brotzeitplatte als fünfte Variante kostet 9 Euro. Gruppen und Firmen buchen per Mail. Bändchen und Gutscheine gibt es am 10. und 11. Februar von 15 bis 20 Uhr am Festsaal-Eingang oder am Veranstaltungstag ab eine Stunde vor Beginn. Reservierungen verfallen 30 Minuten nach der gebuchten Zeit.",
-    "Eine Woche später, am 19. Februar, startet laut IN München der Augustinerkeller an der Arnulfstraße; er feiert bis 20. März, Karten gibt es über seine Website. Einen Preis für 2027 nennt das Stadtmagazin noch nicht, 2026 kostete das Donnerstagsticket 10 Euro. Für Giesinger Bräu, Hofbräukeller, Hirschgarten, Airbräu und weitere Häuser stehen die Termine noch aus.",
-    "Das bekannteste Fest läuft vom 26. Februar bis 21. März im Paulaner am Nockherberg, der Online-Vorverkauf hatte schon im September begonnen. Ein Blick in den offiziellen Ticketshop zeigt: Ausverkauft sind der Auftakt am 26. Februar, beide Schichten am 27. Februar sowie alle weiteren Donnerstage, Freitage und Samstage. Noch nicht als ausverkauft markiert sind die Tage von Montag bis Mittwoch und die Sonntage, darunter der „Rosa Montag“ am 8. März. Wer am Wochenende feiern will, muss also auf den Sonntag oder auf eines der anderen Häuser ausweichen."
+    "Gut drei Monate vor dem ersten Aufschlag hat das Münchner Sandplatzturnier sein erstes Spitzentrio beisammen. Alexander Zverev, laut dpa derzeit die Nummer eins der Weltrangliste, hat für die BMW Open 2027 zugesagt. Das ATP-500-Turnier findet vom 10. bis 18. April 2027 auf der Anlage des MTTC Iphitos statt. Zverev hat in München bereits dreimal gewonnen, 2017, 2018 und 2025; mit einem vierten Titel wäre er Rekordsieger. 2026 war er im Halbfinale an Flavio Cobolli gescheitert.",
+    "Ebenfalls dabei sind Titelverteidiger Ben Shelton aus den USA, der im Finale 2026 Cobolli schlug, und der Italiener Cobolli selbst, der laut tennistourtalk an Position sechs der Weltrangliste steht. Turnierdirektor Patrik Kühnen nannte die drei als frühe Höhepunkte. Der Sieger erhält traditionell ein BMW-Auto; 2027 ist BMW seit 40 Jahren Titelpartner.",
+    "Der Kartenverkauf läuft bereits. Laut Veranstalter gibt es für jeden Turniertag Tageskarten in mehreren Preiskategorien, Kinder und Jugendliche erhalten Ermäßigung. Die Preise können je Tag stufenweise steigen, abhängig von der Nachfrage; der Ticketshop zeigt jeweils den aktuell niedrigsten Preis. Konkrete Beträge nennt die Turnierseite nicht. Nach Angaben von tennistourtalk ist die Nachfrage hoch, für ausgewählte Tage sind nur noch wenige Karten übrig.",
+    "Die Veranstalter warnen ausdrücklich vor nicht autorisierten Plattformen wie Viagogo, Stubhub, Ebay, Kleinanzeigen und Facebook. Der offizielle Wiederverkauf läuft über Clubsale, der im März 2027 öffnen soll und auch für ausverkaufte Tage Karten anbieten kann. Wer nicht hingeht, kann das Turnier bei Joyn verfolgen."
    ],
    "karten": {
-    "vorverkauf": "läuft (Löwenbräukeller, Nockherberg, Augustinerkeller)",
-    "termin": "Löwenbräukeller 12.2.–20.3.2027 · Augustinerkeller 19.2.–20.3. · Nockherberg 26.2.–21.3.",
-    "ort": "Löwenbräukeller, Augustinerkeller, Paulaner am Nockherberg",
-    "preise": "Löwenbräukeller 5 € plus Menü 9–51 € pro Person",
-    "stelle": "Online-Reservierung der Häuser; Nockherberg über den offiziellen Snapticket-Shop",
-    "link": "https://loewenbraeukeller.com/en/house-events/strong-beer-festival.html"
+    "vorverkauf": "läuft; Preise steigen je Tag mit der Nachfrage, einzelne Tage fast ausverkauft",
+    "termin": "Sa, 10.4. bis So, 18.4.2027",
+    "ort": "MTTC Iphitos",
+    "preise": "Tageskarten in mehreren Kategorien, Ermäßigung für Kinder und Jugendliche",
+    "stelle": "offizieller Ticketshop der BMW Open; Wiederverkauf über Clubsale ab März",
+    "link": "https://www.bmwopen.de/en/tickets/"
    },
    "quellen": [
     [
-     "Löwenbräukeller",
-     "https://loewenbraeukeller.com/en/house-events/strong-beer-festival.html"
+     "BMW Open",
+     "https://www.bmwopen.de/en/tickets/"
     ],
     [
-     "IN München",
-     "https://www.in-muenchen.de/stadtleben/starkbierfeste.html"
+     "Volksstimme (dpa)",
+     "https://www.volksstimme.de/panorama/weltranglistenerster-zverev-schlagt-2027-in-munchen-auf-4357730"
     ],
     [
-     "Paulaner am Nockherberg (Ticketshop)",
-     "https://shop.snapticket.de/seller/schottenhamel-und-lechner-gmbh-hnc4/section/starkbierfest-xooo"
+     "tennistourtalk",
+     "https://tennistourtalk.com/?p=139242"
     ]
    ],
    "berichterstattung": [
-    "loewenbraeukeller.com",
-    "in-muenchen.de",
-    "paulaner-nockherberg.com",
-    "munich.travel",
-    "muenchen.travel",
-    "muenchen.de",
-    "muc-blog.com",
-    "rausgegangen.de"
+    "volksstimme.de",
+    "ran.joyn.de",
+    "tennistourtalk.com",
+    "bmwopen.de"
    ]
   },
   {
@@ -108,46 +103,44 @@
     "Karten",
     "Olympiahalle"
    ],
-   "kicker": "München · Konzerte · Olympiahalle",
-   "titel": "„Der letzte Bus“: Die Fantastischen Vier verabschieden sich am 17. und 18. Januar – beide Münchner Abende ausverkauft",
-   "deck": "Wer keine Karte hat, kann noch auf VIP-Upgrades hoffen oder auf spätere Termine ausweichen; die Abschiedstour läuft bis 2028.",
+   "kicker": "München · Konzerte · Olympiapark",
+   "titel": "Mittelerde im Olympiapark: Hobbit-Konzert am 10. Januar, „Die Gefährten“ mit 200 Mitwirkenden am 19. März – Karten ab 89 Euro",
+   "deck": "Howard Shores Filmmusik gibt es zweimal live: als Konzertshow in der Kleinen Olympiahalle und als Film mit Orchester in der Olympiahalle.",
    "text": [
-    "Nach mehr als 35 Jahren verabschieden sich Smudo, Thomas D., Michi Beck und And.Ypsilon von der Bühne, und München bekommt zwei Abende: Am Sonntag, 17., und Montag, 18. Januar 2027, spielt die Stuttgarter Hip-Hop-Band in der Olympiahalle. Beginn ist jeweils um 20 Uhr, Einlass ab 18.30 Uhr. Auf dem Programm stehen laut muenchen.de die großen Hits von „Die da?“ bis „MfG“, angekündigt als Abschiedsparty. Veranstalter sind semmel.de und die Promoters Group Munich.",
-    "Beide Münchner Termine sind laut Band ausverkauft, Restkarten werden nicht angeboten. Das gilt für fast die ganze Hallentour im Januar und Februar: Frankfurt, Dortmund, Köln, Hamburg, Leipzig, Zürich, Mannheim, Nürnberg und Salzburg sind ebenfalls ausverkauft. Nicht als ausverkauft markiert ist nur der Wiener Zusatztermin am 7. Februar.",
-    "Wer schon eine Karte hat, kann laut Olympiapark über München Ticket ein Upgrade-Paket dazubuchen. Das VIP-Angebot umfasst einen Platz in der ersten Kategorie, einen eigenen Hallenzugang, Buffet mit Getränken vor der Show, separate Toiletten, Parkplatz und Garderobe. Für Fans aus München und Umgebung gibt es danach noch Gelegenheiten: Im Sommer 2027 folgt eine Open-Air-Tour (Rosenheim am 11. Juli ist allerdings ebenfalls ausverkauft), im Dezember 2027 zwei Abende in Stuttgart und 2028 eine Reihe von „Final Shows“, die am 18. August 2028 in Coburg enden."
+    "Zum 25. Jahrestag von Peter Jacksons „Herr der Ringe“-Filmen kommt die Musik von Howard Shore gleich zweimal in den Olympiapark. Den Anfang macht am Sonntag, 10. Januar 2027, „Der Herr der Ringe & Der Hobbit – Das Konzert“ in der Kleinen Olympiahalle. Von 18 bis etwa 20.30 Uhr spielen die Cinema Festival Symphonics mit Solisten, Chor und Ensemble Stücke aus beiden Trilogien, begleitet von eigens produzierten Licht- und Leinwandanimationen. Gesungen werden unter anderem „The Last Goodbye“ und „Far over the Misty Mountains Cold“. Karten gibt es über München Ticket und Eventim.",
+    "Größer wird es am Freitag, 19. März 2027, in der Olympiahalle. Bei „Der Herr der Ringe: Die Gefährten – In Concert Live to Film“ läuft der erste Teil der Trilogie auf einer Großleinwand, die Musik kommt live dazu. Laut IN München wirken über 200 Musiker und Sänger mit: das Pilsen Philharmonic Orchestra, der TUM-Chor, der Wolfratshauser Kinderchor und Solisten. Gezeigt wird die englische Originalfassung mit deutschen Untertiteln, der Film ist ab 12 Jahren freigegeben.",
+    "Beginn ist um 18.30 Uhr, der Abend dauert bis etwa 23 Uhr. Karten kosten laut mvp ab 89 Euro und sind über Eventim, München Ticket und Reservix erhältlich. Ob die Termine ausverkauft sind, geben die Veranstalterseiten nicht an.",
+    "Wer beide Abende kombinieren will, sollte den Unterschied kennen: Im Januar ist es eine Konzertshow mit Auszügen und Animationen, im März läuft der komplette Film mit Orchesterbegleitung."
    ],
    "karten": {
-    "vorverkauf": "ausverkauft",
-    "termin": "So, 17.1., und Mo, 18.1.2027, je 20 Uhr (Einlass 18.30 Uhr)",
-    "ort": "Olympiahalle",
-    "preise": "nicht genannt; VIP-Upgrade für Karteninhaber",
-    "stelle": "München Ticket (Upgrade), Eventim",
-    "link": "https://www.diefantastischenvier.de/live/der-letzte-bus-final-tour"
+    "vorverkauf": "läuft",
+    "termin": "So, 10.1.2027, 18 Uhr (Kleine Olympiahalle) · Fr, 19.3.2027, 18.30 Uhr (Olympiahalle)",
+    "ort": "Kleine Olympiahalle / Olympiahalle",
+    "preise": "„Die Gefährten“ ab 89 €",
+    "stelle": "Eventim, München Ticket, Reservix",
+    "link": "https://www.in-muenchen.de/events/der-herr-der-ringe-die-gefahrten.html"
    },
    "quellen": [
     [
-     "Die Fantastischen Vier",
-     "https://www.diefantastischenvier.de/live/der-letzte-bus-final-tour"
+     "IN München (Die Gefährten)",
+     "https://www.in-muenchen.de/events/der-herr-der-ringe-die-gefahrten.html"
     ],
     [
-     "Olympiapark München",
-     "https://www.olympiapark.de/en/events/die-fantastischen-vier-n5450"
+     "IN München (Hobbit-Konzert)",
+     "https://www.in-muenchen.de/events/der-herr-der-ringe-der-hobbit-das-konzert.html"
     ],
     [
-     "muenchen.de",
-     "https://www.muenchen.de/veranstaltungen/konzerte/die-fantastischen-vier"
+     "mvp",
+     "https://www.mvp.de/muenchen/veranstaltungen/der-herr-der-ringe-die-gefaehrten-in-concert-live-to-film-muenchen/"
     ]
    ],
    "berichterstattung": [
-    "diefantastischenvier.de",
-    "olympiapark.de",
-    "muenchen.de",
     "in-muenchen.de",
-    "prinz.de",
-    "netzwelt.de",
-    "stuttgarter-zeitung.de",
-    "muc-blog.com",
-    "mvp.de"
+    "mvp.de",
+    "regioactive.de",
+    "olympiapark.de",
+    "rausgegangen.de",
+    "eventim.de"
    ]
   },
   {
@@ -155,46 +148,45 @@
    "rubrik": "muenchen",
    "tags": [
     "München",
-    "Eishockey",
-    "Karten",
-    "SAP Garden"
+    "Ballett",
+    "Theater",
+    "Karten"
    ],
-   "kicker": "München · Sport · EHC Red Bull München",
-   "titel": "Red Bulls im Januar: Gegen Straubing gibt es nur noch VIP-Karten, danach zwei Student Hockey Nights und ein Familienspieltag",
-   "deck": "Fünf DEL-Heimspiele bis Ende Januar sind im Verkauf; Mitte des Monats gehört der SAP Garden der Handball-WM.",
+   "kicker": "München · Ballett · Gärtnerplatztheater",
+   "titel": "Saloon, Revolverhelden, Karl May: Gärtnerplatztheater zeigt am 29. Januar das Western-Ballett „Far West“ – Vorpremiere schon am 13. Januar",
+   "deck": "Das Duo Antonio De Rosa und Mattia Russo (KOR'SIA) choreografiert eine Uraufführung für 21 Tänzer; drei Abende sind U30-Vorstellungen.",
    "text": [
-    "Der EHC Red Bull München startet mit einem Nachmittagsspiel ins neue Jahr: Am Sonntag, 3. Januar 2027, um 14 Uhr empfangen die Red Bulls im SAP Garden die Straubing Tigers. Normale Karten gibt es dafür laut Verein nicht mehr, im Ticketshop sind nur noch VIP-Tickets zu haben. Am Donnerstag, 7. Januar, folgt um 19.30 Uhr das Spiel gegen die Adler Mannheim.",
-    "Danach ist im SAP Garden zunächst Handball dran: Vom 13. bis 18. Januar spielt dort eine Vorrundengruppe der Handball-Weltmeisterschaft. Das nächste Eishockey-Heimspiel steigt am Freitag, 22. Januar, um 19.30 Uhr gegen die Pinguins Bremerhaven, eine Woche später, am Freitag, 29. Januar, kommen die Iserlohn Roosters. Beide Freitagsspiele sind als Student Hockey Night ausgeschrieben. Am Sonntag, 31. Januar, um 14 Uhr ist gegen die Grizzlys Wolfsburg Familienspieltag. Am Donnerstag, 4. Februar, steht gegen die Nürnberg Ice Tigers ein After-Work-Spiel an.",
-    "Der Vorverkauf für diese sechs Spiele läuft seit Ende Oktober. Preise nennt der Verein in seiner Übersicht nicht, sie stehen auf den Ticketseiten der einzelnen Spiele. Das im Herbst angebotene Neujahrs-Bundle, mit dem man vier Januarspiele zum Preis von drei bekam, war vor dem offiziellen Vorverkauf zu haben. Für Gruppen gibt es eigene Gruppentickets."
+    "Das Ballett des Staatstheaters am Gärtnerplatz reitet in den Wilden Westen. Am Freitag, 29. Januar 2027, um 19.30 Uhr hat „Far West“ Uraufführung, ein Western-Ballett der Choreografen Antonio De Rosa und Mattia Russo vom Künstlerkollektiv KOR'SIA. Das Theater beschreibt es als Abend über einen Wilden Westen, „der so nie existiert hat“: inspiriert vom Italo-Western und von Karl May, mit Saloon, Revolverhelden, Goldsuchern und Gesetzlosen, dazu Figuren wie Billy the Kid und Jesse James. Getanzt wird zu bekannten und unbekannten Western-Melodien.",
+    "Auf der Bühne stehen 21 Tänzerinnen und Tänzer des Hauses. Die musikalische Leitung hat Eduardo Browne, das Bühnenbild stammt von Amber Vandenhoeck, die Kostüme von Luca Guarini. Empfohlen wird das Stück ab 12 Jahren.",
+    "Wer nicht bis zur Premiere warten will: Am Mittwoch, 13. Januar, um 18 Uhr gibt es ein „Premierenfieber“, einen Termin vor der Uraufführung. Nach der Premiere folgen bis Ende Februar sieben weitere Vorstellungen: am 31. Januar, 5. und 12. Februar als U30-Vorstellungen, am 7. Februar um 16 Uhr als Familienvorstellung sowie am 3., 18. und 28. Februar.",
+    "Karten gibt es über den Ticketshop der Bayerischen Staatstheater auf der Seite des Gärtnerplatztheaters. Preise und Platzstatus nennt die Produktionsseite nicht; wer den nächsten Vorverkaufsstart nicht verpassen will, kann sich dort über einen Ticketalarm benachrichtigen lassen."
    ],
    "karten": {
-    "vorverkauf": "läuft (Straubing nur noch VIP)",
-    "termin": "So, 3.1., 14 Uhr; Do, 7.1., 19.30 Uhr; Fr, 22.1., und Fr, 29.1., je 19.30 Uhr; So, 31.1., 14 Uhr",
-    "ort": "SAP Garden",
-    "preise": "auf den Ticketseiten der Spiele",
-    "stelle": "Ticketshop EHC Red Bull München",
-    "link": "https://www.redbullmuenchen.de/de/tickets/heimspiele"
+    "vorverkauf": "läuft (Ticketalarm für weitere Vorverkaufsphasen)",
+    "termin": "Premiere Fr, 29.1.2027, 19.30 Uhr; Premierenfieber Mi, 13.1.2027, 18 Uhr; bis 28.2.",
+    "ort": "Staatstheater am Gärtnerplatz",
+    "preise": "nicht genannt",
+    "stelle": "Ticketshop der Bayerischen Staatstheater",
+    "link": "https://www.gaertnerplatztheater.de/de/produktionen/far-west.html"
    },
    "quellen": [
     [
-     "EHC Red Bull München: Heimspiele",
-     "https://www.redbullmuenchen.de/de/tickets/heimspiele"
+     "Gärtnerplatztheater",
+     "https://www.gaertnerplatztheater.de/de/produktionen/far-west.html"
     ],
     [
-     "EHC Red Bull München: Vorverkauf nach dem Jahreswechsel",
-     "https://www.redbullmuenchen.de/de/news/ehc-red-bull-muenchen-sechs-heimspiele-nach-dem-jahreswechsel-im-vorverkauf"
+     "IN München",
+     "https://www.in-muenchen.de/events/far-west.html"
     ],
     [
-     "Olympiapark München: Handball-WM",
-     "https://www.olympiapark.de/de/veranstaltungen/30-ihf-manner-handball-weltmeisterschaft-n5170"
+     "muenchen.travel",
+     "https://www.munich.travel/artikel/kunst-kultur/theater-premieren-programm"
     ]
    ],
    "berichterstattung": [
-    "redbullmuenchen.de",
-    "sapgarden.com",
+    "gaertnerplatztheater.de",
     "in-muenchen.de",
-    "olympiapark.de",
-    "hallo-muenchen.de"
+    "munich.travel"
    ]
   },
   {
@@ -202,74 +194,88 @@
    "rubrik": "muenchen",
    "tags": [
     "München",
-    "FC Bayern",
-    "Fußball",
-    "Karten"
+    "Konzerte",
+    "Karten",
+    "Olympiahalle"
    ],
-   "kicker": "München · Sport · FC Bayern",
-   "titel": "FC Bayern: Ticket-Anfragen für die K.-o.-Runde der Champions League laufen – Pokal-Viertelfinale gegen Augsburg im Februar",
-   "deck": "Für die Heimspiele im Januar bleibt nur der offizielle Zweitmarkt; für Play-off, Achtelfinale und spätere Runden nimmt der Verein schon Anfragen an.",
+   "kicker": "München · Konzerte · Olympiahalle",
+   "titel": "Five Finger Death Punch feiern 20 Jahre: Am 2. Februar mit Lamb of God in der Olympiahalle",
+   "deck": "Die US-Metalband bringt ihre Jubiläumstour nach München; als Vorbands spielen Lamb of God und Bleed From Within.",
    "text": [
-    "Nach der Winterpause hat der FC Bayern im Januar drei Heimspiele: Am Mittwoch, 13. Januar, um 20.30 Uhr kommt Bayer Leverkusen in die Allianz Arena, am Mittwoch, 27. Januar, um 21 Uhr zum letzten Spieltag der Champions-League-Ligaphase Real Betis, Ende Januar (29. bis 31.) folgt Schalke 04. Die regulären Anfragefristen sind für alle drei abgelaufen. Karten gibt es nur noch über den offiziellen Zweitmarkt des Vereins: für Leverkusen für Mitglieder mit bis zu vier Karten, für Schalke für Mitglieder mit bis zu zwei, für Betis für alle Fans.",
-    "Schon jetzt lässt sich für die Spiele im Frühjahr anfragen. Laut Ticketstatus nimmt der Verein ab sofort Anfragen für ein mögliches Champions-League-Play-off (16. bis 24. Februar), das Achtelfinale (9. bis 17. März) sowie Viertel- und Halbfinale entgegen. Die Gegner stehen noch nicht fest. Offen sind auch die Anfragen für die Bundesligaspiele gegen den SC Freiburg (2. bis 4. März) und Mainz 05 (12. bis 14. März). Die Karten werden aus den Anfragen verlost, wie der Verein allgemein erklärt; eine Frist nennt die Statusseite für diese Spiele nicht.",
-    "Im DFB-Pokal empfängt der FC Bayern im Viertelfinale den FC Augsburg, gespielt wird am 2./3. oder 9./10. Februar. Die Anfragefrist dafür endete am 18. Dezember um 12 Uhr. Für die Bundesligaspiele gegen Elversberg (5. bis 7. Februar) und erneut Augsburg (19. bis 21. Februar) ist der Zweitmarkt für Mitglieder mit bis zu vier Karten vorgesehen. Fragen beantwortet der Ticketservice unter 089 699 31 333."
+    "Metal-Fans haben Anfang Februar einen festen Termin: Am Dienstag, 2. Februar 2027, spielen Five Finger Death Punch in der Münchner Olympiahalle. Beginn ist um 19 Uhr. Die US-Band feiert mit der „20th Anniversary World Tour“ ihr zwanzigjähriges Bestehen; nach dem Amerika-Teil 2026 folgt 2027 die Runde durch Großbritannien und Europa. Laut IN München sollen auch Stücke vom kommenden zehnten Studioalbum zu hören sein.",
+    "Das Vorprogramm ist prominent besetzt. Als Special Guest kommen Lamb of God, dazu spielen Bleed From Within aus Schottland. Die Europatour beginnt laut regioactive am 16. Januar in Manchester und endet am 22. Februar in Helsinki, insgesamt stehen 21 Städte auf dem Plan. In Deutschland spielt die Band außerdem am 26. Januar in Düsseldorf, am 27. Januar in Hamburg, am 4. Februar in Stuttgart und am 16. Februar in Berlin; am 14. Februar ist sie in Wien.",
+    "Karten gibt es über München Ticket und Eventim. Preise nennen die Veranstaltungsseiten nicht, für Berlin werden zusätzlich Premium- und VIP-Tickets angeboten. Ob das Münchner Konzert ausverkauft ist, geht aus den Angaben nicht hervor. Wer kurzfristig noch Karten sucht, sollte nur über die offiziellen Stellen kaufen."
    ],
    "karten": {
-    "vorverkauf": "Anfragen für CL-Play-off, Achtelfinale und spätere Runden ab sofort; Januar-Spiele nur Zweitmarkt",
-    "termin": "Leverkusen Mi, 13.1., 20.30 Uhr · Betis Mi, 27.1., 21 Uhr · CL-Play-off 16.–24.2. · Achtelfinale 9.–17.3.2027",
-    "ort": "Allianz Arena",
-    "stelle": "fcbayern.com (Anfrage, Zweitmarkt)",
-    "link": "https://fcbayern.com/de/tickets/status-ticketing"
+    "vorverkauf": "läuft",
+    "termin": "Di, 2.2.2027, 19 Uhr",
+    "ort": "Olympiahalle",
+    "preise": "nicht genannt",
+    "stelle": "München Ticket, Eventim",
+    "link": "https://www.in-muenchen.de/events/five-finger-death-punch.html"
    },
    "quellen": [
     [
-     "FC Bayern: Status Ticketing",
-     "https://fcbayern.com/de/tickets/status-ticketing"
+     "IN München",
+     "https://www.in-muenchen.de/events/five-finger-death-punch.html"
     ],
     [
-     "FC Bayern: Ticket-Infos Champions League",
-     "https://fcbayern.com/de/news/ticketing/2026/ticket-anfragen-uefa-champions-league-ligaphase-2026-27"
+     "regioactive",
+     "https://www.regioactive.de/konzert/five-finger-death-punch-muenchen-olympiahalle-2027-02-02-tickets-nFp4XXg42G"
     ]
    ],
    "berichterstattung": [
-    "fcbayern.com",
-    "bayer04.de"
+    "in-muenchen.de",
+    "regioactive.de",
+    "eventim.de",
+    "stereoboard.com",
+    "rausgegangen.de",
+    "jambase.com"
    ]
   }
  ],
  "muenchen_schlagzeilen": [
   {
-   "titel": "Silvester: In der Altstadt ab 21 Uhr kein Feuerwerk, innerhalb des Mittleren Rings keine Böller",
-   "satz": "Die Verbotszone um Marienplatz, Stachus und Viktualienmarkt gilt bis 2 Uhr; Raketen sind sonst nur am 31.12. und 1.1. erlaubt.",
-   "quelle": "Rathaus Umschau",
-   "url": "https://ru.muenchen.de/2026/243/Feuerwerk-zum-Jahreswechsel-Diese-Regeln-gelten-in-Muenchen-127537"
+   "titel": "MVV: Ab 1. Januar kosten Bus und Bahn im Schnitt 4,9 Prozent mehr",
+   "satz": "Die Streifenkarte steigt von 18,70 auf 21 Euro, digital 19,50 Euro; die Single-Tageskarte Zone M kostet 10,80 Euro, die Kurzstrecke bleibt bei 2,10 Euro.",
+   "quelle": "MVV",
+   "url": "https://www.mvv-muenchen.de/mvv-im-ueberblick/die-gesellschaft/presse/pressemeldung/neue-fahrpreise-im-mvv-zum-01012027/"
   },
   {
-   "titel": "Stadtwerke: Strom wird ab 1. Januar günstiger, Trinkwasser etwas teurer",
-   "satz": "Die gesenkte Stromsteuer spart einem Durchschnittshaushalt 4,84 Euro im Monat; Gas bleibt gleich, Fernwärme bekommt ein neues Preissystem.",
-   "quelle": "SWM",
-   "url": "https://www.swm.de/unternehmen/presse/pressemitteilungen/2026/12-2026/swm-preise-2027"
+   "titel": "Tram 19: Ab 11. Januar nachts Ersatzbusse zwischen Ostbahnhof und St.-Veit-Straße",
+   "satz": "Grund ist der Bau einer Unterführung für die zweite Stammstrecke am Haidenauplatz; weitere Sperrnächte folgen bis Anfang März.",
+   "quelle": "netz-trends",
+   "url": "https://www.netz-trends.de/muenchen-tram-19-ersatzbus-januar-2027/"
   },
   {
-   "titel": "Neue Kürzungsliste: Stadt streicht Zuschüsse um rund 35 Millionen Euro",
-   "satz": "127 Projekte fallen ganz weg, 126 werden gekürzt; nach Protesten fällt die Summe knapp eine Million Euro geringer aus als im ersten Entwurf.",
-   "quelle": "Abendzeitung",
-   "url": "https://www.abendzeitung-muenchen.de/muenchen/die-neue-grosse-kuerzungsliste-der-stadt-muenchen-welche-projekte-jetzt-entlastet-sind-und-welche-nicht-art-1175622"
+   "titel": "Bewaffneter Überfall auf Verbrauchermarkt in Obermenzing – Polizei sucht Zeugen",
+   "satz": "Ein Unbekannter bedrohte eine Mitarbeiterin mit einer Schusswaffe und erbeutete Bargeld im niedrigen vierstelligen Bereich; sie blieb unverletzt.",
+   "quelle": "Polizei München",
+   "url": "https://www.polizei.bayern.de/aktuelles/pressemitteilungen/113475/index.html"
   },
   {
-   "titel": "Handball-WM: Ab 13. Januar spielt Deutschland seine Vorrunde im SAP Garden",
-   "satz": "Gegner sind Tunesien, Uruguay und Serbien; an sechs Spieltagen bis 18. Januar ist auch eine zweite Gruppe in München zu Gast.",
-   "quelle": "Olympiapark München",
-   "url": "https://www.olympiapark.de/de/veranstaltungen/30-ihf-manner-handball-weltmeisterschaft-n5170"
+   "titel": "Frank Weinbar an der Feldherrnhalle unter neuer Leitung wieder offen – Schwerpunkt Frankenwein",
+   "satz": "Marc Uebelherr setzt in der Residenzstraße 1 auf Silvaner von zehn fränkischen Weingütern; ab Januar startet das zweite „Konzeptkapitel“.",
+   "quelle": "Hogapage",
+   "url": "https://www.hogapage.de/nachrichten/wirtschaft/gastronomie/marc-uebelherr-bringt-fr%C3%A4nkische-weinkultur-an-den-odeonsplatz/"
   },
   {
-   "titel": "Vinzenzmurr öffnet Imbiss im U-Bahnhof Sendlinger Tor – am Wochenende bis Mitternacht",
-   "satz": "Im Sperrengeschoss gibt es Leberkas-, Schnitzel- und Bratwurstsemmeln to go, auch an Silvester bis Mitternacht.",
-   "quelle": "Abendzeitung",
-   "url": "https://www.abendzeitung-muenchen.de/muenchen/toll-fuer-nachtschwaermer-vinzenzmurr-eroeffnet-besondere-filiale-im-herzen-muenchens-art-1181380"
+   "titel": "Basketball: FC Bayern gewinnt Spitzenspiel gegen Ludwigsburg 96:90",
+   "satz": "Andreas Obst traf 20 Punkte; die Münchner führen die BBL mit zwölf Siegen und zwei Niederlagen an.",
+   "quelle": "Sport1",
+   "url": "https://www.sport1.de/news/basketball/bbl/2026/12/bbl-bayern-gewinnen-spitzenspiel-gegen-ludwigsburg"
   }
  ],
  "vorverkauf": [
+  {
+   "start": "2026-12-31T10:00",
+   "veranstaltung": "Residenztheater: Vorstellungen im Februar 2027",
+   "termin": "Februar 2027",
+   "ort": "Residenztheater, Cuvilliéstheater, Marstall",
+   "stelle": "Residenztheater (online, Telefon, Kasse Marstallplatz 5)",
+   "url": "https://www.residenztheater.de/en/tickets",
+   "hinweis": "abgeleitet aus der Regel „am 1. des Vormonats um 10 Uhr, bei Sonn- oder Feiertag am Vortag“; der 1.1. ist Feiertag"
+  },
   {
    "start": "2027-01-04",
    "veranstaltung": "Münchner Kammerspiele: Februar-Vorstellungen (u. a. „Die Rosenkriege“ 14. und 28.2.)",
@@ -287,6 +293,15 @@
    "stelle": "<30-App der Staatsoper",
    "url": "https://www.staatsoper.de/en/lessthan30",
    "hinweis": "abgeleitet aus der Regel „erster Montag des Vormonats, ab 19 Uhr“; 20 €, im <30-Circle 10 €"
+  },
+  {
+   "start": "2027-01-04",
+   "veranstaltung": "Fantasy Filmfest White Nights 2027 – Einzelkarten",
+   "termin": "4.–7.2.2027",
+   "ort": "City Kinos",
+   "stelle": "City Kinos",
+   "url": "https://www.city-kinos.de/en/specials/fantasy-filmfest-white-nights-2027",
+   "hinweis": "Uhrzeit nicht genannt; Festivalpässe schon erhältlich, Bestellschluss 6.1."
   },
   {
    "start": "2027-01-09",
@@ -318,37 +333,25 @@
  ],
  "aktionen": [
   {
+   "kategorie": "Kino",
+   "titel": "Festivalpass Fantasy Filmfest White Nights",
+   "anbieter": "Fantasy Filmfest",
+   "angebot": "Pass für alle Filme der White Nights (4.–7.2.2027, City Kinos) ohne gesonderte Reservierung",
+   "wann": "Bestellung bis Mi, 6.1.2027",
+   "buchen_bis": "2027-01-06",
+   "hinweis": "Nur solange der Vorrat reicht; Preis nicht genannt; Abholung am Festivalschalter im Kino; keine Rückgabe; ab 18 Jahren",
+   "frueh": true,
+   "url": "https://fantasyfilmfest.com/en/festivalpass/"
+  },
+  {
    "kategorie": "Sport",
-   "titel": "„Coming Home for Christmas“: Basketball für 19 Euro",
-   "anbieter": "FC Bayern Basketball",
-   "angebot": "Ab 4 Tickets in Kategorie 6 kostet jedes Ticket 19 €, Heimspiel gegen Ludwigsburg im SAP Garden",
-   "wann": "Mo, 28.12.2026, Heimspiel gegen Ludwigsburg",
-   "buchen_bis": "2026-12-28",
-   "hinweis": "Nur für das Spiel gegen Ludwigsburg; Christmas-Packages S, M und L ausverkauft. VIP-Christmas-Package (2 VIP-Tickets) 499 €, VIP-Family-Package (1 Erwachsener, 1 Kind) 349 €, jeweils für 28.12. und 2.1.",
-   "frueh": false,
-   "url": "https://fcbayern.com/basketball/de/news/2026-27/12/fc-bayern-basketball---christmas-packages"
-  },
-  {
-   "kategorie": "Restaurants & Bars",
-   "titel": "Silvester-Dinner im Schwarzreiter",
-   "anbieter": "Hotel Vier Jahreszeiten Kempinski",
-   "angebot": "7-Gang-Menü mit Premium-Champagnerbegleitung und allen alkoholfreien Getränken, 650 € pro Person",
-   "wann": "Do, 31.12.2026, ab 19 Uhr",
-   "buchen_bis": "2026-12-31",
-   "hinweis": "Festliche Abendgarderobe; Reservierung über OpenTable, Buchungsfrist nicht genannt",
-   "frueh": false,
-   "url": "https://www.kempinski.com/de/hotel-vier-jahreszeiten/restaurants-bars/culinary-highlights/festive-season/silvester-dinner-champagne"
-  },
-  {
-   "kategorie": "Restaurants & Bars",
-   "titel": "Silvesterparty „Goldene Zwanziger“",
-   "anbieter": "Hotel Vier Jahreszeiten Kempinski",
-   "angebot": "Aperitif, Buffet mit Live-Cooking, Trüffelpasta aus dem Parmesanlaib, Mitternachtschampagner, Jazz-Band, 325 € pro Person",
-   "wann": "Do, 31.12.2026, ab 21 Uhr",
-   "buchen_bis": "2026-12-31",
-   "hinweis": "Buchung per Telefon (089 2125 2199) oder Mail; Storno- und Zahlungsbedingungen nicht genannt",
-   "frueh": false,
-   "url": "https://www.kempinski.com/de/hotel-vier-jahreszeiten/restaurants-bars/culinary-highlights/festive-season/silvester-party"
+   "titel": "BMW Open 2027: Tageskarten vor dem nächsten Preisschritt",
+   "anbieter": "BMW Open by Bitpanda",
+   "angebot": "Tageskarten für 10.–18.4.2027 in mehreren Kategorien, Ermäßigung für Kinder und Jugendliche",
+   "wann": "Vorverkauf läuft",
+   "hinweis": "Preise steigen je Tag stufenweise mit der Nachfrage; einzelne Tage laut tennistourtalk fast ausverkauft; Wiederverkauf über Clubsale ab März",
+   "frueh": true,
+   "url": "https://www.bmwopen.de/en/tickets/"
   },
   {
    "kategorie": "Theater & Konzerte",
@@ -476,32 +479,12 @@
  "gewinnspiele": [
   {
    "art": "gewinnspiel",
-   "titel": "EHC Red Bull München: Neujahrs-Doppelpack",
-   "anbieter": "Hallo München",
-   "gewinn": "je 2 × 2 Sitzplatzkarten für Straubing (So, 3.1., 14 Uhr, sonst ausverkauft) oder Mannheim (Do, 7.1., 19.30 Uhr)",
-   "bis": "2026-12-30",
-   "teilnahme": "Online-Formular mit Stichwort „Straubing“ oder „Mannheim“, Schluss Mi, 30.12., 12 Uhr",
-   "pruefung": "Münchner Wochenzeitung, eigene Seite, keine Kosten oder Kaufpflicht genannt, Teilnahme über Formular; am 24.12. geprüft",
-   "url": "https://www.hallo-muenchen.de/gewinnspiele/neujahrs-heimspiel-doppelpack-des-ehc-red-bull-muenchen-wir-verlosen-tickets-gegen-straubing-und-mannheim-94650589.html"
-  },
-  {
-   "art": "gewinnspiel",
-   "titel": "Muffat Winterfest im Muffatwerk",
-   "anbieter": "IN München",
-   "gewinn": "3 × 2 Karten für den 5.1.2027 (Gästeliste)",
-   "bis": "2026-12-29",
-   "teilnahme": "Online-Formular",
-   "pruefung": "etabliertes Stadtmagazin, eigene Seite, Formular ohne Kosten oder Kaufpflicht, Teilnahmebedingungen verlinkt; am 24.12. geprüft",
-   "url": "https://www.in-muenchen.de/verlosungen/muffat-winterfest-am-5-1-27-im-muffatwerk.html"
-  },
-  {
-   "art": "gewinnspiel",
    "titel": "Paul Holland im Heppel & Ettlich",
    "anbieter": "IN München",
    "gewinn": "3 × 2 Karten für So, 17.1.2027, 20 Uhr (Gästeliste)",
    "bis": "2027-01-10",
    "teilnahme": "Online-Formular",
-   "pruefung": "etabliertes Stadtmagazin, eigene Seite, Formular ohne Kosten oder Kaufpflicht, Teilnahmebedingungen verlinkt; am 21.12. geprüft, am 24.12. weiter in der Verlosungsliste",
+   "pruefung": "etabliertes Stadtmagazin, eigene Seite, Formular ohne Kosten oder Kaufpflicht, Teilnahmebedingungen verlinkt; am 30.12. weiter in der Verlosungsliste",
    "url": "https://www.in-muenchen.de/verlosungen/paul-holland-am-17-1-27-im-heppel-ettlich.html"
   },
   {
@@ -511,7 +494,7 @@
    "gewinn": "3 × 2 Karten für den 9.2.2027, 20 Uhr",
    "bis": "2027-01-14",
    "teilnahme": "Online-Formular",
-   "pruefung": "etabliertes Stadtmagazin, eigene Seite, Formular ohne Kosten oder Kaufpflicht, Teilnahmebedingungen verlinkt; am 21.12. geprüft, am 24.12. weiter in der Verlosungsliste",
+   "pruefung": "etabliertes Stadtmagazin, eigene Seite, Formular ohne Kosten oder Kaufpflicht, Teilnahmebedingungen verlinkt; am 30.12. weiter in der Verlosungsliste",
    "url": "https://www.in-muenchen.de/verlosungen/helge-schneider-am-9-2-27-in-der-isarphilharmonie.html"
   },
   {
@@ -521,7 +504,7 @@
    "gewinn": "5 × 2 Karten für den 7.2.2027, 20 Uhr",
    "bis": "2027-01-14",
    "teilnahme": "Online-Formular",
-   "pruefung": "etabliertes Stadtmagazin, eigene Seite, Formular ohne Kosten oder Kaufpflicht, Teilnahmebedingungen verlinkt; am 24.12. geprüft",
+   "pruefung": "etabliertes Stadtmagazin, eigene Seite, Formular ohne Kosten oder Kaufpflicht, Teilnahmebedingungen verlinkt; am 30.12. weiter in der Verlosungsliste",
    "url": "https://www.in-muenchen.de/verlosungen/editors-am-7-2-27-in-der-muffathalle.html"
   },
   {
@@ -531,7 +514,7 @@
    "gewinn": "5 × 2 Karten für Mo, 22.2.2027, 19.30 Uhr",
    "bis": "2027-01-14",
    "teilnahme": "Online-Formular",
-   "pruefung": "etabliertes Stadtmagazin, eigene Seite, Formular ohne Kosten oder Kaufpflicht, Teilnahmebedingungen verlinkt; am 21.12. geprüft, am 24.12. weiter in der Verlosungsliste",
+   "pruefung": "etabliertes Stadtmagazin, eigene Seite, Formular ohne Kosten oder Kaufpflicht, Teilnahmebedingungen verlinkt; am 30.12. weiter in der Verlosungsliste",
    "url": "https://www.in-muenchen.de/verlosungen/sleeping-with-sirens-am-22-2-27-in-der-tonhalle.html"
   },
   {
@@ -541,7 +524,7 @@
    "gewinn": "5 × 2 Karten für den 18.3.2027, 20 Uhr",
    "bis": "2027-01-14",
    "teilnahme": "Online-Formular",
-   "pruefung": "etabliertes Stadtmagazin, eigene Seite, Formular ohne Kosten oder Kaufpflicht, Teilnahmebedingungen verlinkt; am 21.12. geprüft, am 24.12. weiter in der Verlosungsliste",
+   "pruefung": "etabliertes Stadtmagazin, eigene Seite, Formular ohne Kosten oder Kaufpflicht, Teilnahmebedingungen verlinkt; am 30.12. weiter in der Verlosungsliste",
    "url": "https://www.in-muenchen.de/verlosungen/the-warning-am-18-3-27-im-zenith.html"
   },
   {
@@ -551,7 +534,7 @@
    "gewinn": "3 × 2 Karten für den 22.1.2027, 19 Uhr",
    "bis": "2027-01-14",
    "teilnahme": "Online-Formular",
-   "pruefung": "etabliertes Stadtmagazin, eigene Seite, Formular ohne Kosten oder Kaufpflicht, Teilnahmebedingungen verlinkt; am 21.12. geprüft, am 24.12. weiter in der Verlosungsliste",
+   "pruefung": "etabliertes Stadtmagazin, eigene Seite, Formular ohne Kosten oder Kaufpflicht, Teilnahmebedingungen verlinkt; am 30.12. weiter in der Verlosungsliste",
    "url": "https://www.in-muenchen.de/verlosungen/csardasfuerstin-pasinger-fabrik-22-januar.html"
   },
   {
@@ -561,7 +544,7 @@
    "gewinn": "2 × 2 Karten für Fr, 22.1.2027, 20 Uhr (Gästeliste)",
    "bis": "2027-01-15",
    "teilnahme": "Online-Formular",
-   "pruefung": "etabliertes Stadtmagazin, eigene Seite, Formular ohne Kosten oder Kaufpflicht, Teilnahmebedingungen verlinkt; am 21.12. geprüft, am 24.12. weiter in der Verlosungsliste",
+   "pruefung": "etabliertes Stadtmagazin, eigene Seite, Formular ohne Kosten oder Kaufpflicht, Teilnahmebedingungen verlinkt; am 30.12. weiter in der Verlosungsliste",
    "url": "https://www.in-muenchen.de/verlosungen/malaka-hostel-am-22-1-27-in-der-backstage-halle.html"
   },
   {
@@ -571,7 +554,7 @@
    "gewinn": "3 × 2 Karten für Do, 28.1.2027, 20 Uhr (Gästeliste)",
    "bis": "2027-01-21",
    "teilnahme": "Online-Formular",
-   "pruefung": "etabliertes Stadtmagazin, eigene Seite, Formular ohne Kosten oder Kaufpflicht, Teilnahmebedingungen verlinkt; am 21.12. geprüft, am 24.12. weiter in der Verlosungsliste",
+   "pruefung": "etabliertes Stadtmagazin, eigene Seite, Formular ohne Kosten oder Kaufpflicht, Teilnahmebedingungen verlinkt; am 30.12. weiter in der Verlosungsliste",
    "url": "https://www.in-muenchen.de/verlosungen/dave-hause-the-mermaid-am-28-1-27-im-technikum.html"
   },
   {
@@ -581,7 +564,7 @@
    "gewinn": "3 × 2 Karten für den 30.1.2027, 20 Uhr (Gästeliste)",
    "bis": "2027-01-23",
    "teilnahme": "Online-Formular",
-   "pruefung": "etabliertes Stadtmagazin, eigene Seite, Formular ohne Kosten oder Kaufpflicht, Teilnahmebedingungen verlinkt; am 21.12. geprüft, am 24.12. weiter in der Verlosungsliste",
+   "pruefung": "etabliertes Stadtmagazin, eigene Seite, Formular ohne Kosten oder Kaufpflicht, Teilnahmebedingungen verlinkt; am 30.12. weiter in der Verlosungsliste",
    "url": "https://www.in-muenchen.de/verlosungen/tricky-am-30-1-27-in-der-muffathalle.html"
   },
   {
@@ -591,18 +574,8 @@
    "gewinn": "1 Genusspaket: 2 Karten für die Wein-Comedy am Sa, 6.2.2027, 19 Uhr (mit Verkostung und Essen) plus 1 Flasche Wein",
    "bis": "2027-01-14",
    "teilnahme": "Online-Formular",
-   "pruefung": "etabliertes Stadtmagazin, eigene Seite, Formular ohne Kosten oder Kaufpflicht, Teilnahmebedingungen verlinkt; am 24.12. geprüft",
+   "pruefung": "etabliertes Stadtmagazin, eigene Seite, Formular ohne Kosten oder Kaufpflicht, Teilnahmebedingungen verlinkt; am 30.12. weiter in der Verlosungsliste",
    "url": "https://www.in-muenchen.de/verlosungen/wein-comedy-am-6-2-27-bei-garibaldi-nymphenburg.html"
-  },
-  {
-   "art": "gewinnspiel",
-   "titel": "Faschingsbälle im Deutschen Theater",
-   "anbieter": "Hallo München",
-   "gewinn": "je 3 × 2 Flanierkarten für „ball total“ (Fr, 5.2.2027) oder „089 KULT“ (Mo, 8.2.2027), jeweils 20 Uhr",
-   "bis": "2027-01-18",
-   "teilnahme": "Online-Formular mit Stichwort „ball“ oder „Kult“, Schluss Mo, 18.1., 12 Uhr",
-   "pruefung": "Münchner Wochenzeitung, eigene Seite, keine Kosten oder Kaufpflicht genannt, Teilnahme über Formular; am 24.12. geprüft",
-   "url": "https://www.hallo-muenchen.de/muenchen/ballhaus-deutsches-theater-muenchen-freuen-sie-sich-auf-die-faschingszeit-2027-94632783.html"
   },
   {
    "art": "rabatt",
